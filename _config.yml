@@ -39,6 +39,11 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
 
+collections:
+  ru_posts:
+    output: true
+    permalink: /ru/blog/:year/:slug/
+
 defaults:
   - scope:
       path: ""
@@ -46,6 +51,13 @@ defaults:
     values:
       layout: "post"
       nav: "blog"
+  - scope:
+      path: ""
+      type: "ru_posts"
+    values:
+      layout: "post"
+      nav: "blog"
+      lang: "ru"
 
 exclude:
   - README.md

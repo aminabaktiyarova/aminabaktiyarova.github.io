@@ -1,6 +1,7 @@
 {%- comment -%}
-  Russian pages live in ru/ and set lang: ru. Each one has the address of its
-  English page with /ru in front. The language link goes to the same page in
+  Russian pages live in ru/ and set lang: ru. Russian blog posts live in
+  _ru_posts/ under the same file name as the English post. Each one has the
+  address of its English page with /ru in front. The language link goes to the same page in
   the other language, or to the start page when there is none.
 {%- endcomment -%}
 {%- if page.lang == "ru" -%}
@@ -13,6 +14,13 @@
   {%- assign alt_url = page.url | prepend: "/ru" -%}
 {%- endif -%}
 {%- assign alt_page = site.pages | where: "url", alt_url | first -%}
+{%- unless alt_page -%}
+  {%- if ru -%}
+    {%- assign alt_page = site.posts | where: "url", alt_url | first -%}
+  {%- else -%}
+    {%- assign alt_page = site.ru_posts | where: "url", alt_url | first -%}
+  {%- endif -%}
+{%- endunless -%}
 {%- unless alt_page -%}
   {%- if ru -%}
     {%- assign alt_url = "/" -%}

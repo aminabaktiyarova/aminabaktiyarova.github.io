@@ -37,5 +37,9 @@ The Russian pages are in `ru/` and open at `/ru/`. Each one has the address of
 its English page with `/ru` in front, and the RU and EN link in the header
 switches between the two. Russian Shop text is in the `_ru` fields of
 `_data/shop.yml`; item names and prices are shared with the English Shop. A
-change to an English page needs the same change in its `ru/` file. Blog posts
-are in English only and are listed on `/ru/blog/`.
+change to an English page needs the same change in its `ru/` file.
+
+A Russian blog post goes in `_ru_posts/` under the same file name as the English
+post in `_posts/` (for example `2026-11-30-how-i-learned-english.md`). It opens
+at the English address with `/ru` in front, and `/ru/blog/` links to it. An
+English post with no Russian file is listed on `/ru/blog/` in English.

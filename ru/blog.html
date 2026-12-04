@@ -28,8 +28,14 @@ permalink: /ru/blog/
     <ul class="posts" id="posts">
       {% for post in site.posts %}
       {%- assign m = post.date | date: "%-m" | minus: 1 %}
+      {%- assign ru_url = post.url | prepend: "/ru" %}
+      {%- assign ru_post = site.ru_posts | where: "url", ru_url | first %}
       <li data-tags="|{{ post.tags | join: '|' }}|">
+        {% if ru_post -%}
+        <h3><a href="{{ ru_post.url | relative_url }}">{{ ru_post.title }}</a></h3>
+        {%- else -%}
         <h3><a href="{{ post.url | relative_url }}" lang="en">{{ post.title }}</a></h3>
+        {%- endif %}
         <p class="meta">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d" }} {{ months[m] }} {{ post.date | date: "%Y" }}</time>
           {% for t in post.tags %}<button type="button" class="tag" data-tag="{{ t }}">{{ t }}</button>{% endfor %}
