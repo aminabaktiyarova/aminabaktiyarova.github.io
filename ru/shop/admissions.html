@@ -1,0 +1,52 @@
+---
+layout: default
+lang: ru
+title: Менторство по поступлению
+description: >-
+  Консультация по поступлению за рубеж, менторство на неделю или на 4 недели, проверка эссе и документов. Цены в евро и тенге.
+nav: shop
+permalink: /ru/shop/admissions/
+---
+{%- assign shop = site.data.shop -%}
+  <p class="wrap crumbs"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
+  <div class="wrap top">
+    <h1>Менторство по поступлению</h1>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>С чего начать</h2>
+      <p class="intro">Менторство всегда начинается с этой консультации.</p>
+      <ul class="offers">
+        {%- for o in shop.admissions_first %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Менторство</h2>
+      <p class="intro">Я сопровождаю поступление в зарубежные университеты от выбора программ до первых недель после переезда.</p>
+      <ul class="offers">
+        {%- for o in shop.admissions_mentorship %}
+        {% include shop-row.html item=o kind="mentorship" %}
+        {%- endfor %}
+      </ul>
+      <ul class="covers">
+        <li><h4>Стратегия</h4><p>Оценка профиля, короткий список программ под ваш бюджет и оценки, требования с сайтов самих университетов, гранты.</p></li>
+        <li><h4>Подача</h4><p>Эссе и мотивационные письма с несколькими раундами правок, CV, рекомендательные письма, подготовка к интервью, заполнение порталов университетов.</p></li>
+        <li><h4>Документы и экзамены</h4><p>Список документов для каждой программы, порядок перевода, нотариального заверения и апостиля, план сдачи языковых экзаменов.</p></li>
+        <li><h4>После зачисления</h4><p>Сравнение предложений университетов по полной стоимости, шаги и сроки оформления визы, жилье и первые недели после приезда.</p></li>
+      </ul>
+      <p class="after">В оба варианта входят задачи на каждую неделю, пошаговый план до зачисления, общий онлайн-портал для вас и родителей и пособия <a href="{{ '/ru/shop/essay-toolkit/' | relative_url }}">Essay Toolkit</a> и <a href="{{ '/ru/shop/recommendation-letter-toolkit/' | relative_url }}">Recommendation Letter Toolkit</a>. Что в менторство не входит, написано на <a href="{{ '/ru/abc/' | relative_url }}#expect">странице AB:C</a>.</p>
+    </section>
+
+    <section>
+      <h2>Разовые проверки</h2>
+      <ul class="offers">
+        {%- for o in shop.admissions_reviews %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>

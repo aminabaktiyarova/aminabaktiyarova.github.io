@@ -1,0 +1,27 @@
+---
+layout: default
+lang: ru
+title: Школы и компании
+description: >-
+  Семинары и вебинары, аудит и разработка учебных программ, партнерство для школ, языковых центров и образовательных компаний.
+nav: shop
+permalink: /ru/shop/schools/
+---
+{%- assign shop = site.data.shop -%}
+  <p class="wrap crumbs"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
+  <div class="wrap top">
+    <h1>Школы и компании</h1>
+    <p class="lede">Я работаю со школами, языковыми центрами и образовательными компаниями. Условия и цену я присылаю письменно, а работу начинаю после оплаты.</p>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Услуги</h2>
+      <ul class="offers">
+        {%- for o in shop.schools %}
+        {% include shop-row.html item=o kind="school" %}
+        {%- endfor %}
+      </ul>
+      <p class="actions after"><a class="btn" href="mailto:{{ site.email }}">Написать на почту</a><a class="btn" href="{{ site.telegram_direct }}">Написать в Telegram</a></p>
+    </section>
+  </div>

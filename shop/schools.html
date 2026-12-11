@@ -1,0 +1,26 @@
+---
+layout: default
+title: Schools and companies
+description: >-
+  Workshops, webinars, curriculum audits, curriculum design and partnerships for schools, language centers and education companies.
+nav: shop
+permalink: /shop/schools/
+---
+{%- assign shop = site.data.shop -%}
+  <p class="wrap crumbs"><a href="{{ '/shop/' | relative_url }}">Shop</a></p>
+  <div class="wrap top">
+    <h1>Schools and companies</h1>
+    <p class="lede">For schools, language centers and education companies. Each quote is sent in writing, and work starts after payment.</p>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Services</h2>
+      <ul class="offers">
+        {%- for o in shop.schools %}
+        {% include shop-row.html item=o kind="school" %}
+        {%- endfor %}
+      </ul>
+      <p class="actions after"><a class="btn" href="mailto:{{ site.email }}">Email me</a><a class="btn" href="{{ site.telegram_direct }}">Message on Telegram</a></p>
+    </section>
+  </div>

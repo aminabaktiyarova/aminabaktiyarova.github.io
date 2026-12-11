@@ -1,0 +1,94 @@
+---
+layout: default
+---
+{%- comment -%}
+  A handbook or guide. The English page is a file in _products/ and holds
+  the prices, the Tribute link and the cover. The Russian page is the file of
+  the same name in _ru_products/ and holds only the Russian text.
+{%- endcomment -%}
+{%- if page.lang == "ru" -%}
+  {%- assign is_ru = true -%}
+  {%- assign en_url = page.url | remove_first: "/ru" -%}
+  {%- assign c = site.products | where: "url", en_url | first -%}
+  {%- assign shop_url = "/ru/shop/" -%}
+  {%- assign kzt = c.kzt | replace: ",", "&nbsp;" -%}
+{%- else -%}
+  {%- assign is_ru = false -%}
+  {%- assign c = page -%}
+  {%- assign shop_url = "/shop/" -%}
+  {%- assign kzt = c.kzt -%}
+{%- endif -%}
+{%- assign others = site.products | where: "area", c.area | sort: "order" -%}
+<div class="wrap">
+  <p class="crumbs"><a href="{{ shop_url | relative_url }}">Shop</a></p>
+
+  <div class="product">
+    {% include cover.html p=c %}
+    <div class="product-info">
+      <h1>{{ c.title }}</h1>
+      <p class="lede">{{ page.lead }}</p>
+      <p class="price"><span class="eur">{{ c.eur }} EUR</span><span class="kzt">{{ kzt }} KZT</span></p>
+      <p class="actions">
+        <a class="btn buy" href="{% if c.tribute != '' %}{{ c.tribute }}{% else %}{{ site.telegram_direct }}{% endif %}">{% if is_ru %}Купить в Tribute{% else %}Buy on Tribute{% endif %}</a>
+        <a class="btn" href="{{ site.telegram_direct }}">{% if is_ru %}Оплатить через Kaspi{% else %}Pay with Kaspi{% endif %}</a>
+      </p>
+      {%- if is_ru %}
+      <p class="note"><b>За пределами Казахстана.</b> Оплатить в евро можно через Tribute, он добавляет к сумме свою комиссию.</p>
+      <p class="note"><b>В Казахстане.</b> Оплатить в тенге можно через Kaspi. Напишите мне в <a href="{{ site.telegram_direct }}">Telegram</a>, и я пришлю реквизиты.</p>
+      {%- else %}
+      <p class="note"><b>Outside Kazakhstan.</b> Pay in euros on Tribute, which adds its own service fee at checkout.</p>
+      <p class="note"><b>In Kazakhstan.</b> Pay in tenge with Kaspi. Message me on <a href="{{ site.telegram_direct }}">Telegram</a> and I send the details.</p>
+      {%- endif %}
+    </div>
+  </div>
+
+  <section>
+    <h2>{% if is_ru %}Что внутри{% else %}What is inside{% endif %}</h2>
+    <ul class="inside">
+      {%- for line in page.inside %}
+      <li>{{ line }}</li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>{% if is_ru %}О пособии{% else %}Details{% endif %}</h2>
+    <dl class="facts">
+      {%- if is_ru %}
+      <dt>Формат</dt><dd>PDF, {{ c.pages }} {% include pages-ru.html n=c.pages %}</dd>
+      <dt>Язык</dt><dd>{{ page.language }}</dd>
+      {%- if page.test %}<dt>Экзамен</dt><dd>{{ page.test }}</dd>{% endif %}
+      {%- if page.audience %}<dt>Для кого</dt><dd>{{ page.audience }}</dd>{% endif %}
+      {%- if c.cycle %}<dt>Приемная кампания</dt><dd>{{ c.cycle }}</dd>{% endif %}
+      <dt>Как получить файл</dt><dd>При оплате через Tribute файл приходит сразу. При оплате через Kaspi я присылаю файл в Telegram в тот же рабочий день.</dd>
+      <dt>Автор</dt><dd><a href="{{ '/ru/' | relative_url }}">Амина Бактиярова</a></dd>
+      {%- if c.youtube and c.youtube != "" %}<dt>Видео</dt><dd><a href="{{ c.youtube }}">Разбор этой темы на YouTube</a></dd>{% endif %}
+      {%- else %}
+      <dt>Format</dt><dd>PDF, {{ c.pages }} pages</dd>
+      <dt>Language</dt><dd>{{ page.language }}</dd>
+      {%- if page.test %}<dt>Test</dt><dd>{{ page.test }}</dd>{% endif %}
+      {%- if page.audience %}<dt>For</dt><dd>{{ page.audience }}</dd>{% endif %}
+      {%- if c.cycle %}<dt>Cycle</dt><dd>{{ c.cycle }}</dd>{% endif %}
+      <dt>Delivery</dt><dd>Tribute sends the file right after payment. After a Kaspi payment, I send the file in Telegram on the same working day.</dd>
+      <dt>Author</dt><dd><a href="{{ '/' | relative_url }}">Amina Baktiyarova</a></dd>
+      {%- if c.youtube and c.youtube != "" %}<dt>Video</dt><dd><a href="{{ c.youtube }}">The video on this topic on YouTube</a></dd>{% endif %}
+      {%- endif %}
+    </dl>
+  </section>
+
+  {%- assign shown = 0 %}
+  {%- if others.size > 1 %}
+  <div class="shelf-head">
+    <h2>{% if is_ru %}Другие пособия{% else %}More handbooks and guides{% endif %}</h2>
+  </div>
+  <ul class="items">
+    {%- for o in others %}
+    {%- if o.url != c.url and shown < 3 %}
+    {% include product-card.html p=o ru=is_ru %}
+    {%- assign shown = shown | plus: 1 %}
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</div>
+{% include cover-fit.html %}

@@ -1,0 +1,26 @@
+---
+layout: default
+lang: ru
+title: SAT, AP и A-Level
+description: >-
+  Диагностика по SAT, AP или A-Level, звонок на 90 минут и письменный отчет по одному предмету.
+nav: shop
+permalink: /ru/shop/sat/
+---
+{%- assign shop = site.data.shop -%}
+  <p class="wrap crumbs"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
+  <div class="wrap top">
+    <h1>SAT, AP и A-Level</h1>
+    <p class="lede">Эти занятия я провожу по запросу.</p>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>С чего начать</h2>
+      <ul class="offers">
+        {%- for o in shop.other_first %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>

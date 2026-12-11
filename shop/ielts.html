@@ -1,0 +1,45 @@
+---
+layout: default
+title: IELTS lessons
+description: >-
+  IELTS diagnostic consultation, mock test analysis, 4-week packages of live one-to-one lessons, and writing task reviews, with prices in euros and tenge.
+nav: shop
+permalink: /shop/ielts/
+---
+{%- assign shop = site.data.shop -%}
+  <p class="wrap crumbs"><a href="{{ '/shop/' | relative_url }}">Shop</a></p>
+  <div class="wrap top">
+    <h1>IELTS lessons</h1>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>First steps</h2>
+      <p class="intro">Every new IELTS student starts with one of these two.</p>
+      <ul class="offers">
+        {%- for o in shop.ielts_first %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>4-week packages</h2>
+      <p class="intro">Live online lessons of 1.5 hours. The first step tells you which package fits.</p>
+      <ul class="offers">
+        {%- for o in shop.ielts_packages %}
+        {% include shop-row.html item=o kind="package" %}
+        {%- endfor %}
+      </ul>
+      <p class="after">Every package starts with an individual learning plan and includes my resources folder. Packages with lessons also include prepared slides and materials for every lesson, every mock test marked in all four sections with a feedback document, a weekly plan update, and the five <a href="{{ '/shop/' | relative_url }}">IELTS handbooks</a>.</p>
+    </section>
+
+    <section>
+      <h2>Single review</h2>
+      <ul class="offers">
+        {%- for o in shop.ielts_reviews %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>

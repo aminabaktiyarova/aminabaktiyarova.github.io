@@ -1,0 +1,46 @@
+---
+layout: default
+lang: ru
+title: Занятия IELTS
+description: >-
+  Консультация и разбор пробного теста IELTS, индивидуальные программы онлайн-уроков на 4 недели и проверка работ Writing. Цены в евро и тенге.
+nav: shop
+permalink: /ru/shop/ielts/
+---
+{%- assign shop = site.data.shop -%}
+  <p class="wrap crumbs"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
+  <div class="wrap top">
+    <h1>Занятия IELTS</h1>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>С чего начать</h2>
+      <p class="intro">Все новые ученики начинают с одного из двух вариантов ниже.</p>
+      <ul class="offers">
+        {%- for o in shop.ielts_first %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Программы на 4 недели</h2>
+      <p class="intro">Уроки проходят онлайн, каждый длится 1,5 часа. Какая программа вам подходит, станет ясно после консультации или разбора пробного теста.</p>
+      <ul class="offers">
+        {%- for o in shop.ielts_packages %}
+        {% include shop-row.html item=o kind="package" %}
+        {%- endfor %}
+      </ul>
+      <p class="after">Каждая программа начинается с личного плана подготовки, и к ней прилагается моя папка с материалами. В программах с уроками к каждому уроку есть слайды и материалы, каждый пробный тест я проверяю по всем четырем частям и присылаю письменный разбор, план обновляется раз в неделю, а пять <a href="{{ '/ru/shop/' | relative_url }}">пособий по IELTS</a> входят в стоимость.</p>
+    </section>
+
+    <section>
+      <h2>Разовая проверка</h2>
+      <ul class="offers">
+        {%- for o in shop.ielts_reviews %}
+        {% include shop-row.html item=o %}
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>

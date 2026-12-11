@@ -11,7 +11,7 @@ redirect_from:
   - /abc/products/
 ---
   <div class="wrap top">
-    <h1>AB:C</h1>
+    <h1 class="brand">{% include abc-wordmark.html %}</h1>
     <p class="tagline">Achievement Begins with Courage</p>
     <p class="lede">Building an academic career abroad: choosing a path, exams, languages, research, applications and life abroad.</p>
     <p class="creds">IELTS 8.5, with 9.0 in Reading, Listening and Speaking. TESOL Certificate, Arizona State University. Teaching and mentoring applicants since 2021.</p>
@@ -36,7 +36,7 @@ redirect_from:
           <p>University list, essays, recommendation letters, scholarships, the visa and the first year abroad.</p>
         </li>
       </ol>
-      <p class="also">Schools, language centers and companies can book <a href="{{ '/shop/' | relative_url }}#schools">workshops, curriculum audits and curriculum design</a>.</p>
+      <p class="also">Schools, language centers and companies can book <a href="{{ '/shop/schools/' | relative_url }}">workshops, curriculum audits and curriculum design</a>.</p>
     </section>
 
     <section id="how">
@@ -107,8 +107,8 @@ redirect_from:
       </dl>
     </section>
 
-    <section>
+    <div class="end">
       <p class="actions"><a class="btn solid" href="{{ '/shop/' | relative_url }}">See services and prices</a><a class="btn" href="{{ site.telegram_direct }}">Message me on Telegram</a></p>
-    </section>
+    </div>
 
   </div>

@@ -1,0 +1,21 @@
+{%- comment -%}
+  One product in a shelf. include.p is the product's English file in
+  _products/; on Russian pages the text comes from its _ru_products/ file.
+{%- endcomment -%}
+{%- assign c = include.p -%}
+{%- if include.ru -%}
+  {%- assign t_url = c.url | prepend: "/ru" -%}
+  {%- assign t = site.ru_products | where: "url", t_url | first -%}
+  {%- assign kzt = c.kzt | replace: ",", "&nbsp;" -%}
+{%- else -%}
+  {%- assign t = c -%}
+  {%- assign kzt = c.kzt -%}
+{%- endif -%}
+<li class="item" data-area="{{ c.area | slugify }}">
+  <a href="{{ t.url | relative_url }}">
+    {% include cover.html p=c %}
+    <h3 class="item-name">{{ c.title }}</h3>
+    <p class="item-text">{{ t.text }}</p>
+    <p class="item-price"><span class="eur">{{ c.eur }} EUR</span><span class="kzt">{{ kzt }} KZT</span></p>
+  </a>
+</li>

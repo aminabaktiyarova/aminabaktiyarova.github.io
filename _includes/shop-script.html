@@ -1,0 +1,22 @@
+<script>
+(function () {
+  // Links to the old one-page Shop (/shop/#ielts and so on) open the page that now holds those services.
+  var go = { aim: 'admissions/', admissions: 'admissions/', ielts: 'ielts/', sat: 'sat/', schools: 'schools/' };
+  var hash = location.hash.replace('#', '');
+  if (go[hash]) { location.replace('{{ include.base }}/shop/' + go[hash]); return; }
+
+  var bar = document.getElementById('filter');
+  if (!bar) return;
+  var items = Array.prototype.slice.call(document.querySelectorAll('#items > li'));
+  bar.addEventListener('click', function (e) {
+    var btn = e.target.closest('.tag');
+    if (!btn) return;
+    var area = btn.dataset.area;
+    items.forEach(function (li) { li.hidden = !!area && li.dataset.area !== area; });
+    bar.querySelectorAll('.tag').forEach(function (t) {
+      t.classList.toggle('on', t === btn);
+      t.setAttribute('aria-pressed', t === btn ? 'true' : 'false');
+    });
+  });
+})();
+</script>

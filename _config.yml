@@ -43,6 +43,15 @@ collections:
   ru_posts:
     output: true
     permalink: /ru/blog/:year/:slug/
+  # One file per handbook or guide sold in the Shop. The file name is the
+  # address: _products/essay-toolkit.md opens at /shop/essay-toolkit/.
+  products:
+    output: true
+    permalink: /shop/:name/
+  # The Russian text of each product, under the same file name.
+  ru_products:
+    output: true
+    permalink: /ru/shop/:name/
 
 defaults:
   - scope:
@@ -57,6 +66,19 @@ defaults:
     values:
       layout: "post"
       nav: "blog"
+      lang: "ru"
+  - scope:
+      path: ""
+      type: "products"
+    values:
+      layout: "product"
+      nav: "shop"
+  - scope:
+      path: ""
+      type: "ru_products"
+    values:
+      layout: "product"
+      nav: "shop"
       lang: "ru"
 
 exclude:
