@@ -1,0 +1,9 @@
+{%- comment -%} Sets abe_hours and abe_steps for the path data in include.d. {%- endcomment -%}
+{%- assign abe_hours = 0 -%}
+{%- assign abe_steps = 0 -%}
+{%- for st in include.d.stages -%}
+  {%- for s in st.steps -%}
+    {%- assign abe_hours = abe_hours | plus: s.hours -%}
+    {%- assign abe_steps = abe_steps | plus: 1 -%}
+  {%- endfor -%}
+{%- endfor -%}

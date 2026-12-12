@@ -1092,3 +1092,104 @@ html[lang="ru"] .product-info .lede { font-size: 18px; }
   .services .svc-price { grid-column: 1; grid-row: auto; text-align: left; }
   .offers > li { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ===========================================================================
+   AB:E learning paths (December 2026)
+   Same system as the rest of the site: serif text, small-capital labels,
+   hairlines, no colour beyond navy and slate; burgundy only in the colon of
+   the AB:E wordmark.
+   =========================================================================== */
+
+.abe-top + .wrap section:first-child { margin-top: 0; }
+.abe-paths .abe-meta, .abe-stage-meta {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.abe-rules { margin: 0; padding-left: 26px; max-width: var(--measure); }
+.abe-rules li { margin-bottom: 12px; padding-left: 4px; font-size: 18px; line-height: 1.55; }
+.abe-rules li::marker { color: var(--muted); font-family: var(--sans); font-size: 0.8em; font-weight: 500; }
+.abe a:not(.more):not(.btn), .abe-paths p a { border-bottom: 1px solid rgba(13, 30, 60, 0.35); }
+.abe a:not(.more):not(.btn):hover { border-bottom-color: var(--ink); }
+
+.abe-scroll { overflow-x: auto; }
+main section table.abe-table {
+  width: 100%;
+  max-width: none;
+  border-collapse: collapse;
+  border-top: 0;
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 0 0 24px;
+}
+main section table.abe-table th,
+main section table.abe-table td {
+  display: table-cell;
+  width: auto;
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 16px 10px 0;
+  border-bottom: 0;
+  border-top: 1px solid var(--rule);
+}
+main section table.abe-table thead th {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  border-top: 0;
+  padding-top: 0;
+}
+main section table.abe-table tr { display: table-row; padding: 0; border: 0; }
+main section table.abe-table .num { text-align: right; padding-right: 0; padding-left: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+main section table.abe-table td:first-child { white-space: nowrap; }
+main section table.abe-weeks { max-width: 320px; }
+.abe-note { font-size: 16px; line-height: 1.55; color: var(--muted); max-width: var(--measure); }
+
+.abe-stage-title { font-size: 28px; font-weight: 440; font-variation-settings: "opsz" 48; margin: 0; }
+html[lang="ru"] .abe-stage-title { font-size: 26px; }
+.abe-stage-meta { margin: 8px 0 18px; }
+.abe-intro { font-size: 18px; margin: 0 0 32px; max-width: var(--measure); }
+
+.abe-steps { list-style: none; margin: 0; padding: 0; max-width: var(--measure); }
+.abe-steps > li {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: baseline;
+  border-top: 1px solid var(--rule);
+  padding: 22px 0 6px;
+}
+.abe-step-num { margin: 0; font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.abe-steps h4 { font-size: 20px; font-weight: 500; margin: 0 0 6px; }
+.abe-steps p { margin: 0 0 12px; font-size: 18px; line-height: 1.55; }
+.abe-steps .abe-links { font-family: var(--sans); font-size: 15px; line-height: 1.6; }
+.abe-links .by, .abe-links .sep { color: var(--muted); }
+.abe-step-facts {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+html[lang="ru"] .abe-step-facts { grid-template-columns: 56px minmax(0, 1fr); }
+.abe-step-facts dt { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.abe-step-facts dd { margin: 0 0 4px; }
+
+.abe-sources { list-style: none; margin: 0 0 16px; padding: 0; max-width: var(--measure); }
+.abe-sources li { font-size: 16px; line-height: 1.5; margin-bottom: 10px; }
+
+@media (max-width: 599px) {
+  .abe-steps > li { grid-template-columns: 40px minmax(0, 1fr); }
+  main section table.abe-table { font-size: 15px; }
+  main section table.abe-table td:first-child { white-space: normal; }
+}
+
+/* Header menu with AB:E: six links on one line on phones */
+@media (max-width: 599px) {
+  .nav { gap: 8px 13px; }
+  html[lang="ru"] .nav { gap: 8px 9px; font-size: 13px; }
+}

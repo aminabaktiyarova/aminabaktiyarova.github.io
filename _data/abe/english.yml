@@ -1,0 +1,788 @@
+# AB:E English path. Every number and link on /abe/english/ comes from this
+# file; stage and total hours are added up by the layout from the step hours.
+# Text fields carry an English (en) and a Russian (ru) version.
+order: 1
+slug: english
+checked: 2026-12-12
+title:
+  en: English
+  ru: Английский язык
+description:
+  en: A path through the six CEFR levels of English, A1 to C2, on free materials from Cambridge English, the British Council and Voice of America, with an official Cambridge sample test closing every stage.
+  ru: Маршрут по шести уровням английского по шкале CEFR, от A1 до C2, на бесплатных материалах Cambridge English, British Council и Voice of America; каждый этап закрывает официальный пробный тест Cambridge.
+lede:
+  en: General and academic English, taken through the six levels of the Common European Framework of Reference (CEFR) on free materials from Cambridge English, the British Council, Voice of America and several universities. Each stage closes with an official Cambridge sample test.
+  ru: Общий и академический английский по шести уровням общеевропейской шкалы CEFR, на бесплатных материалах Cambridge English, British Council, Voice of America и нескольких университетов. Каждый этап закрывает официальный пробный тест Cambridge.
+summary:
+  en: CEFR A1 to C2 on free materials, with an official Cambridge sample test closing every stage.
+  ru: Уровни CEFR от A1 до C2 на бесплатных материалах; каждый этап закрывает официальный пробный тест Cambridge.
+overview:
+- term:
+    en: Scope
+    ru: Содержание
+  text:
+    en: Listening, reading, writing, speaking, grammar and vocabulary at every CEFR level; academic English enters at C1, where lectures and research writing become the material.
+    ru: Аудирование, чтение, письмо, говорение, грамматика и лексика на каждом уровне CEFR; с C1 добавляется академический английский, и материалом становятся лекции и научные тексты.
+- term:
+    en: Start
+    ru: Начало
+  text:
+    en: Any level, including none; the placement test in Stage 0 sets the first stage.
+    ru: С любого уровня, в том числе с нуля; первый этап определяет входной тест на этапе 0.
+- term:
+    en: Cost
+    ru: Стоимость
+  text:
+    en: Every step runs on free materials. A certificate is optional and paid, and the exams that issue one are listed under Certificates.
+    ru: Все шаги построены на бесплатных материалах. Сертификат не обязателен и оплачивается отдельно; экзамены, которые его выдают, перечислены в разделе «Сертификаты».
+hours_note:
+  en: 'Cambridge English publishes [guided learning hours](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours), the hours of teacher-led study needed to reach each level from zero: 90 to 100 for A1, 180 to 200 for A2, 350 to 400 for B1, 500 to 600 for B2, 700 to 800 for C1 and 1,000 to 1,200 for C2. Cambridge presents them as a guideline, since learning background, intensity of study, age and exposure to English outside lessons all move the figure. Each stage total here takes the upper Cambridge figure for its level, and the step hours are AB:E estimates within those totals.'
+  ru: 'Cambridge English публикует [число часов обучения с преподавателем](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours), которое нужно с нуля до каждого уровня: 90-100 для A1, 180-200 для A2, 350-400 для B1, 500-600 для B2, 700-800 для C1 и 1 000-1 200 для C2. Cambridge называет эти цифры ориентиром, потому что срок зависит от опыта изучения языков, интенсивности занятий, возраста и того, сколько английского человек слышит и читает вне уроков. Часы каждого этапа здесь равны верхней границе Cambridge для его уровня, а часы отдельных шагов оценены AB:E в пределах этих сумм.'
+rules:
+- en: Steps run in the order given. The steps of one stage may run in parallel, and the stage ends when its exit test is passed.
+  ru: Шаги идут в указанном порядке. Шаги одного этапа можно вести параллельно, а этап заканчивается, когда сдан его итоговый тест.
+- en: A step is complete when its exit test is passed without notes, a dictionary or help.
+  ru: Шаг пройден, когда его итоговый тест сдан без записей, словаря и чужой помощи.
+- en: Answers are compared with the key only after the whole task is attempted, and tools that produce answers, chatbots included, come in only after that attempt.
+  ru: Ответы сверяются с ключом только после того, как задание выполнено целиком, а инструменты, которые выдают готовые ответы, включая чат-ботов, подключаются только после собственной попытки.
+- en: 'Every new word, phrase and corrected mistake goes into a spaced repetition deck in [Anki](https://apps.ankiweb.net/) with an example sentence. Spaced review rests on the spacing effect, which the [meta-analysis of Cepeda and colleagues (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) found across studies of verbal recall: material reviewed at intervals is retained longer than material reviewed in one block. Anki is free on computers, on Android and on the web, and its iPhone app is paid. Reviews take about 15 minutes a day and count toward the step hours.'
+  ru: 'Каждое новое слово, выражение и исправленная ошибка попадают в колоду интервального повторения в [Anki](https://apps.ankiweb.net/) вместе с примером. Интервальное повторение опирается на эффект распределенного повторения, который [метаанализ Cepeda и соавторов (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) подтвердил на исследованиях запоминания словесного материала: материал, повторенный с промежутками, сохраняется в памяти дольше, чем выученный за один раз. Anki бесплатен на компьютере, на Android и в браузере, а приложение для iPhone платное. Повторение занимает около 15 минут в день и входит в часы шага.'
+- en: English is heard or read every day, including days without a study session.
+  ru: Английский звучит или читается каждый день, в том числе в дни без занятий.
+- en: Each session goes into a log with the date, the hours, the step and what was covered.
+  ru: 'Каждое занятие записывается в журнал: дата, часы, шаг и что пройдено.'
+stages:
+- n: 0
+  title:
+    en: Placement
+    ru: Входной тест
+  exit:
+    en: Starting stage set
+    ru: Определен начальный этап
+  intro:
+    en: A learner with no English starts at Stage 1. Anyone else takes the free [Test your English](https://www.cambridgeenglish.org/test-your-english/) check from Cambridge English, in its General English version, which gives an instant score and suggests a Cambridge exam; Cambridge describes the score as a guide to level only. The Reading and Listening sample tests of the suggested exam, which form part of the exit tests of Stages 1 to 5, then fix the start. A pass at the stated score moves it to the next stage, and a lower score sets it at that exam's stage.
+    ru: 'Без знания английского начинать нужно с этапа 1. Всем остальным подойдет бесплатный тест [Test your English](https://www.cambridgeenglish.org/test-your-english/) от Cambridge English, версия General English: он сразу дает результат и предлагает экзамен Cambridge, а сам Cambridge считает этот результат лишь ориентиром. Затем выполняются пробные тесты по чтению и аудированию предложенного экзамена, которые входят в итоговые тесты этапов 1-5. Если нужный балл набран, начинать следует со следующего этапа, если нет, с этапа этого экзамена.'
+  steps:
+  - name:
+      en: Placement
+      ru: Входной тест
+    links:
+    - title: Test your English
+      url: https://www.cambridgeenglish.org/test-your-english/
+      by: Cambridge English
+    scope:
+      en: The General English check comes first, then the sample tests of the exam it suggests.
+      ru: Сначала проходится тест General English, затем пробные тесты экзамена, который он предложит.
+    exit:
+      en: Scores recorded and the starting stage set.
+      ru: Баллы записаны, начальный этап определен.
+    hours: 2
+- n: 1
+  title:
+    en: A1 and A2
+    ru: A1 и A2
+  exit:
+    en: A2 Key sample tests at 120 on the Cambridge English Scale in Reading, Writing and Listening, and Speak & Improve at A2
+    ru: 'Пробные тесты A2 Key: не ниже 120 по Cambridge English Scale в чтении, письме и аудировании; Speak & Improve на уровне A2'
+  intro:
+    en: The first stage teaches the sounds of English, the grammar of everyday sentences, the Oxford 3000 words tagged A1 and A2, and the first short texts and spoken answers.
+    ru: Первый этап дает звуки английского, грамматику повседневных предложений, слова уровней A1 и A2 из списка Oxford 3000, первые короткие тексты и устные ответы.
+  steps:
+  - name:
+      en: Sounds of English
+      ru: Звуки английского
+    links:
+    - title: Sounds Right
+      url: https://learnenglishkids.britishcouncil.org/apps/sounds-right
+      by: British Council
+    - title: YouGlish
+      url: https://youglish.com/
+    scope:
+      en: Sounds Right, a free phonemic chart app from the British Council, plays each sound at a tap and three example words from the arrow beside it. Once the chart is learned, every new word is checked on YouGlish, which plays video clips of people saying it.
+      ru: Sounds Right, бесплатное приложение British Council с фонетической таблицей, по нажатию воспроизводит каждый звук, а стрелка рядом включает три слова с этим звуком. Когда таблица выучена, произношение каждого нового слова проверяется на YouGlish, где собраны видеофрагменты с этим словом.
+    exit:
+      en: The symbol and one example word named from memory for every sound on the chart.
+      ru: Для каждого звука таблицы по памяти названы символ и одно слово с этим звуком.
+    hours: 10
+  - name:
+      en: Core course, Level 1
+      ru: Основной курс, уровень 1
+    links:
+    - title: Let's Learn English, Level 1
+      url: https://learningenglish.voanews.com/p/5644.html
+      by: VOA Learning English
+    scope:
+      en: Let's Learn English is a course of 52 lessons for beginners, designed by certified American English teachers around short videos. Each video is watched once without the transcript and once with it, then repeated aloud line by line.
+      ru: Let's Learn English - курс из 52 уроков для начинающих, составленный сертифицированными преподавателями американского английского на основе коротких видео. Каждое видео смотрится один раз без расшифровки и один раз с ней, затем повторяется вслух по фразам.
+    exit:
+      en: All 52 lessons completed, and the videos of Lessons 49 to 52 followed without the transcript.
+      ru: Пройдены все 52 урока; видео уроков 49-52 понятны без расшифровки.
+    hours: 50
+  - name:
+      en: Grammar A1-A2
+      ru: Грамматика A1-A2
+    links:
+    - title: A1-A2 grammar
+      url: https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2
+      by: British Council LearnEnglish
+    scope:
+      en: Each lesson opens with a test, continues with the explanation and closes with a second test.
+      ru: Каждый урок начинается с теста, продолжается объяснением и заканчивается вторым тестом.
+    exit:
+      en: The second test of every lesson at 80% or higher.
+      ru: Второй тест каждого урока выполнен не ниже чем на 80%.
+    hours: 40
+  - name:
+      en: Vocabulary A1-A2
+      ru: Лексика A1-A2
+    links:
+    - title: Oxford 3000
+      url: https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+      by: Oxford Learner's Dictionaries
+    scope:
+      en: Oxford chose the 3,000 core words of the Oxford 3000 by their frequency in the Oxford English Corpus and by how often they appear in Oxford's English courses, and tags each with a CEFR level from A1 to B2. The words tagged A1 and A2 go into Anki, each with its pronunciation and an example sentence from the dictionary entry.
+      ru: Oxford отобрал 3 000 базовых слов списка Oxford 3000 по частотности в Oxford English Corpus и по тому, как часто они встречаются в учебных курсах издательства, и пометил каждое уровнем CEFR от A1 до B2. Слова уровней A1 и A2 заносятся в Anki вместе с произношением и примером из словарной статьи.
+    exit:
+      en: Every A1 and A2 card answered correctly in one review session.
+      ru: За одно повторение все карточки A1 и A2 вспомнены без ошибок.
+    hours: 40
+  - name:
+      en: Listening and reading A1-A2
+      ru: Аудирование и чтение A1-A2
+    links:
+    - title: A1 listening
+      url: https://learnenglish.britishcouncil.org/free-resources/listening/a1
+      by: British Council LearnEnglish
+    - title: A2 listening
+      url: https://learnenglish.britishcouncil.org/free-resources/listening/a2
+      by: British Council LearnEnglish
+    - title: A1 reading
+      url: https://learnenglish.britishcouncil.org/free-resources/reading/a1
+      by: British Council LearnEnglish
+    - title: A2 reading
+      url: https://learnenglish.britishcouncil.org/free-resources/reading/a2
+      by: British Council LearnEnglish
+    scope:
+      en: Each lesson sets a preparation task before its recording or text and two comprehension tasks after it.
+      ru: В каждом уроке записи или тексту предшествует подготовительное задание, а после них идут два задания на понимание.
+    exit:
+      en: Both tasks of every lesson at 80% or higher.
+      ru: Оба задания каждого урока выполнены не ниже чем на 80%.
+    hours: 35
+  - name:
+      en: Writing and speaking A1-A2
+      ru: Письмо и говорение A1-A2
+    links:
+    - title: A1 writing
+      url: https://learnenglish.britishcouncil.org/free-resources/writing/a1
+      by: British Council LearnEnglish
+    - title: A2 writing
+      url: https://learnenglish.britishcouncil.org/free-resources/writing/a2
+      by: British Council LearnEnglish
+    - title: A1 speaking
+      url: https://learnenglish.britishcouncil.org/free-resources/speaking/a1
+      by: British Council LearnEnglish
+    - title: A2 speaking
+      url: https://learnenglish.britishcouncil.org/free-resources/speaking/a2
+      by: British Council LearnEnglish
+    - title: Write & Improve
+      url: https://writeandimprove.com/free
+      by: University of Cambridge
+    - &id001
+      title: Speak & Improve
+      url: https://speakandimprove.com/
+      by: University of Cambridge
+    scope:
+      en: The 24 writing lessons and 10 speaking lessons at A1 and A2 are completed in order. Each A2 writing lesson has a preparation task, a model text with writing tips and three tasks, and each A2 speaking lesson presents useful phrases in a video for listening and repetition. Short texts then go to Write & Improve, and spoken answers to Speak & Improve.
+      ru: По порядку проходятся 24 урока письма и 10 уроков говорения уровней A1 и A2. В каждом уроке письма A2 есть подготовительное задание, образец текста с советами и три задания, а в каждом уроке говорения A2 полезные фразы показаны в видео, их слушают и повторяют. Затем короткие тексты проверяются в Write & Improve, а устные ответы в Speak & Improve.
+    exit:
+      en: Write & Improve places three texts in a row at A2 or higher, and Speak & Improve grades a complete test at A2 or higher.
+      ru: Write & Improve оценивает три текста подряд на A2 или выше, а Speak & Improve оценивает полный тест на A2 или выше.
+    hours: 15
+  - name:
+      en: Exit test A2
+      ru: Итоговый тест A2
+    links:
+    - title: A2 Key preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
+      by: Cambridge English
+    - title: Score conversion guide
+      url: https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf
+      by: Cambridge English
+    - title: 'Assessing writing: A2 Key for Schools'
+      url: https://www.cambridgeenglish.org/Images/600973-teacher-guide-for-writing-a2-key-for-schools.pdf
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The free sample tests in Reading and Writing and in Listening are scored with the answer keys. The Writing paper is marked with the assessment scale and the marked sample answers in Cambridge's guide to assessing writing for A2 Key for Schools, an exam that follows exactly the same format as A2 Key. Every mark is converted to the Cambridge English Scale with the conversion guide. Speaking is graded by a Speak & Improve complete test of five tasks, about 15 minutes long, and the speaking test videos with examiner comments show the Speaking paper.
+      ru: Бесплатные пробные тесты Reading and Writing и Listening проверяются по ключам. Письменная часть оценивается по шкале и размеченным образцам ответов из руководства Cambridge по оценке письма для A2 Key for Schools, экзамена точно того же формата, что и A2 Key. Все баллы переводятся в Cambridge English Scale по таблицам пересчета. Говорение оценивает полный тест Speak & Improve из пяти заданий, около 15 минут, а видео устной части с комментариями экзаменаторов показывают, как проходит Speaking.
+    exit:
+      en: 120 or higher on the Cambridge English Scale in Reading, Writing and Listening, and a Speak & Improve complete test graded A2 or higher.
+      ru: Не ниже 120 по Cambridge English Scale в чтении, письме и аудировании; полный тест Speak & Improve на уровне A2 или выше.
+    hours: 10
+- n: 2
+  title:
+    en: B1
+    ru: B1
+  exit:
+    en: B1 Preliminary sample tests at 140 on the Cambridge English Scale in Reading, Writing and Listening, and Speak & Improve at B1
+    ru: 'Пробные тесты B1 Preliminary: не ниже 140 по Cambridge English Scale в чтении, письме и аудировании; Speak & Improve на уровне B1'
+  intro:
+    en: B1 adds everyday texts and conversations at natural speed, the grammar of B1 and the first weekly writing and speaking with feedback.
+    ru: На уровне B1 добавляются повседневные тексты и разговоры в естественном темпе, грамматика B1 и первая еженедельная практика письма и говорения с обратной связью.
+  steps:
+  - name:
+      en: Core course, Level 2
+      ru: Основной курс, уровень 2
+    links:
+    - title: Let's Learn English, Level 2
+      url: https://learningenglish.voanews.com/p/6765.html
+      by: VOA Learning English
+    scope:
+      en: Level 2 holds 30 lessons and 5 review lessons for intermediate learners, worked in the same order as Level 1.
+      ru: Уровень 2 состоит из 30 уроков и 5 повторительных уроков для среднего уровня; работа идет в том же порядке, что и на уровне 1.
+    exit:
+      en: All 35 lessons of Level 2 completed.
+      ru: Пройдены все 35 уроков.
+    hours: 40
+  - name:
+      en: Grammar B1-B2
+      ru: Грамматика B1-B2
+    links:
+    - title: B1-B2 grammar
+      url: https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2
+      by: British Council LearnEnglish
+    scope:
+      en: The B1-B2 lessons follow the same pattern of test, explanation and second test.
+      ru: 'Уроки B1-B2 построены так же: тест, объяснение и второй тест.'
+    exit:
+      en: The second test of every lesson at 80% or higher.
+      ru: Второй тест каждого урока выполнен не ниже чем на 80%.
+    hours: 50
+  - name:
+      en: Vocabulary B1
+      ru: Лексика B1
+    links:
+    - title: Oxford 3000
+      url: https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+      by: Oxford Learner's Dictionaries
+    scope:
+      en: The Oxford 3000 words tagged B1 go into Anki with pronunciation and an example sentence.
+      ru: Слова уровня B1 из Oxford 3000 заносятся в Anki с произношением и примером.
+    exit:
+      en: Every B1 card answered correctly in one review session.
+      ru: За одно повторение все карточки B1 вспомнены без ошибок.
+    hours: 30
+  - name:
+      en: Listening B1
+      ru: Аудирование B1
+    links:
+    - title: As It Is
+      url: https://learningenglish.voanews.com/z/3521
+      by: VOA Learning English
+    - title: B1 listening
+      url: https://learnenglish.britishcouncil.org/free-resources/listening/b1
+      by: British Council LearnEnglish
+    scope:
+      en: Every B1 listening lesson is completed, and two As It Is stories a week from VOA Learning English are played once without the text and once with it; each story has an audio recording, the full text and a Words in This Story vocabulary list.
+      ru: Проходятся все уроки аудирования B1, а две истории в неделю из программы As It Is на VOA Learning English слушаются один раз без текста и один раз с ним; к каждой истории есть аудиозапись, полный текст и словарик Words in This Story.
+    exit:
+      en: Both tasks of every B1 listening lesson at 80% or higher.
+      ru: Оба задания каждого урока аудирования B1 выполнены не ниже чем на 80%.
+    hours: 35
+  - name:
+      en: Reading B1
+      ru: Чтение B1
+    links:
+    - title: B1 reading
+      url: https://learnenglish.britishcouncil.org/free-resources/reading/b1
+      by: British Council LearnEnglish
+    - title: Linguapress intermediate texts
+      url: https://linguapress.com/intermediate/
+    scope:
+      en: Every B1 reading lesson is completed, and one Linguapress text a week is read without a dictionary; unknown words are guessed from context and checked only after the reading.
+      ru: Проходятся все уроки чтения B1, и раз в неделю без словаря читается один текст Linguapress; незнакомые слова угадываются по контексту и проверяются только после чтения.
+    exit:
+      en: Both tasks of every B1 reading lesson at 80% or higher.
+      ru: Оба задания каждого урока чтения B1 выполнены не ниже чем на 80%.
+    hours: 25
+  - name:
+      en: Writing and speaking B1
+      ru: Письмо и говорение B1
+    links:
+    - title: B1 writing
+      url: https://learnenglish.britishcouncil.org/free-resources/writing/b1
+      by: British Council LearnEnglish
+    - title: B1 speaking
+      url: https://learnenglish.britishcouncil.org/free-resources/speaking/b1
+      by: British Council LearnEnglish
+    - title: Write & Improve
+      url: https://writeandimprove.com/free
+      by: University of Cambridge
+    - *id001
+    scope:
+      en: The B1 writing and speaking lessons come first. Three journal entries of 100 to 150 words a week then go to Write & Improve, a free Cambridge tool that marks words and sentences and estimates the CEFR level of each text in seconds, and a 5-minute recording on the same topic is played back with its mistakes listed. One Speak & Improve complete test a week grades speaking on the CEFR scale.
+      ru: Сначала проходятся уроки письма и говорения B1. Затем три записи в дневнике по 100-150 слов в неделю проверяются в Write & Improve, бесплатном инструменте Cambridge, который отмечает ошибки в словах и предложениях и за несколько секунд оценивает уровень текста по CEFR; на ту же тему записывается пятиминутный устный рассказ, и при прослушивании выписываются ошибки. Раз в неделю полный тест Speak & Improve оценивает говорение по шкале CEFR.
+    exit:
+      en: Write & Improve places three entries in a row at B1 or higher, and Speak & Improve grades two complete tests in a row at B1 or higher.
+      ru: Write & Improve оценивает три записи подряд на B1 или выше, а Speak & Improve оценивает два полных теста подряд на B1 или выше.
+    hours: 15
+  - name:
+      en: Exit test B1
+      ru: Итоговый тест B1
+    links:
+    - title: B1 Preliminary preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/
+      by: Cambridge English
+    - title: Score conversion guide
+      url: https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf
+      by: Cambridge English
+    - title: 'Assessing writing: B1 Preliminary for Schools'
+      url: https://assets.cambridgeenglish.org/schools/CER_6647_V1a_JUL20_Teacher%20Guide%20for%20Writing_B1_Prelim_schools_FINAL.pdf
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The free digital sample tests in Reading, Writing and Listening are scored with the answer keys. The Writing paper is marked with the assessment scale and the marked sample answers in Cambridge's guide to assessing writing for B1 Preliminary for Schools, an exam that follows exactly the same format as B1 Preliminary. Every mark is converted to the Cambridge English Scale with the conversion guide. Speaking is graded by a Speak & Improve complete test of five tasks, about 15 minutes long, and the speaking test videos with examiner comments show the Speaking paper.
+      ru: Бесплатные цифровые пробные тесты Reading, Writing и Listening проверяются по ключам. Письменная часть оценивается по шкале и размеченным образцам ответов из руководства Cambridge по оценке письма для B1 Preliminary for Schools, экзамена точно того же формата, что и B1 Preliminary. Все баллы переводятся в Cambridge English Scale по таблицам пересчета. Говорение оценивает полный тест Speak & Improve из пяти заданий, около 15 минут, а видео устной части с комментариями экзаменаторов показывают, как проходит Speaking.
+    exit:
+      en: 140 or higher on the Cambridge English Scale in Reading, Writing and Listening, and a Speak & Improve complete test graded B1 or higher.
+      ru: Не ниже 140 по Cambridge English Scale в чтении, письме и аудировании; полный тест Speak & Improve на уровне B1 или выше.
+    hours: 5
+- n: 3
+  title:
+    en: B2
+    ru: B2
+  exit:
+    en: B2 First sample tests at 160 on the Cambridge English Scale in Reading, Use of English, Writing and Listening, and Speak & Improve at B2
+    ru: 'Пробные тесты B2 First: не ниже 160 по Cambridge English Scale в чтении, Use of English, письме и аудировании; Speak & Improve на уровне B2'
+  intro:
+    en: B2 work centers on argument in speech and in writing, the full grammar reference and texts written for native readers. The CEFR describes B2 as the level of clear, detailed text and of a viewpoint explained with its advantages and disadvantages.
+    ru: Работа на уровне B2 строится на аргументации в устной и письменной речи, всем грамматическом справочнике и текстах, написанные для носителей языка. Шкала CEFR описывает B2 как уровень ясного подробного текста и точки зрения, обоснованной доводами за и против.
+  steps:
+  - name:
+      en: Grammar reference
+      ru: Грамматический справочник
+    links:
+    - title: English grammar reference
+      url: https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference
+      by: British Council LearnEnglish
+    scope:
+      en: Every section of the reference is worked with its exercises, in the order of the site menu.
+      ru: Все разделы справочника прорабатываются с упражнениями в порядке меню сайта.
+    exit:
+      en: Every exercise at 80% or higher.
+      ru: Каждое упражнение выполнено не ниже чем на 80%.
+    hours: 40
+  - name:
+      en: Vocabulary B2
+      ru: Лексика B2
+    links:
+    - title: Oxford 3000 and 5000
+      url: https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+      by: Oxford Learner's Dictionaries
+    scope:
+      en: The B2 words of the Oxford 3000, and of the 2,000 words that the Oxford 5000 adds for advanced learners, go into Anki.
+      ru: В Anki заносятся слова уровня B2 из Oxford 3000 и из 2 000 слов, которые Oxford 5000 добавляет для продвинутого уровня.
+    exit:
+      en: Every B2 card answered correctly in one review session.
+      ru: За одно повторение все карточки B2 вспомнены без ошибок.
+    hours: 35
+  - name:
+      en: Listening B2
+      ru: Аудирование B2
+    links:
+    - title: B2 listening
+      url: https://learnenglish.britishcouncil.org/free-resources/listening/b2
+      by: British Council LearnEnglish
+    - title: ELLLO
+      url: https://www.elllo.org/
+    scope:
+      en: Every B2 listening lesson is completed, together with ELLLO lessons, most of which come with audio or video, a transcript, vocabulary notes and a quiz. ELLLO records speakers from many countries.
+      ru: Проходятся все уроки аудирования B2 и уроки ELLLO, где к большинству записей есть аудио или видео, расшифровка, пояснения к лексике и тест. ELLLO записывает людей из многих стран.
+    exit:
+      en: Both tasks of every B2 listening lesson at 80% or higher.
+      ru: Оба задания каждого урока аудирования B2 выполнены не ниже чем на 80%.
+    hours: 35
+  - name:
+      en: Reading B2
+      ru: Чтение B2
+    links:
+    - title: B2 reading
+      url: https://learnenglish.britishcouncil.org/free-resources/reading/b2
+      by: British Council LearnEnglish
+    - title: The Conversation
+      url: https://theconversation.com/
+    scope:
+      en: Every B2 reading lesson is completed, and two articles a week come from The Conversation, where academic experts write for the general public and journalists edit the articles. Books for extensive reading are chosen by the threshold that [Day and Bamford cite](https://www2.hawaii.edu/~readfl/rfl/October2002/day/day.html) from Hu and Nation (2000), in which readers needed to know at least 98% of the words of a work of fiction to understand it without help; a book with more unknown words waits for a later stage.
+      ru: 'Проходятся все уроки чтения B2, и две статьи в неделю берутся из The Conversation, где ученые пишут для широкой аудитории, а журналисты редактируют их статьи. Книги для объемного чтения подбираются по порогу, который [приводят Day и Bamford](https://www2.hawaii.edu/~readfl/rfl/October2002/day/day.html) по исследованию Hu и Nation (2000): для чтения художественного текста без помощи читателю нужно знать не менее 98% его слов. Книга с большей долей незнакомых слов откладывается до следующего этапа.'
+    exit:
+      en: Both tasks of every B2 reading lesson at 80% or higher.
+      ru: Оба задания каждого урока чтения B2 выполнены не ниже чем на 80%.
+    hours: 40
+  - name:
+      en: Writing B2
+      ru: Письмо B2
+    links:
+    - title: B2 writing
+      url: https://learnenglish.britishcouncil.org/free-resources/writing/b2
+      by: British Council LearnEnglish
+    - title: Write & Improve
+      url: https://writeandimprove.com/free
+      by: University of Cambridge
+    scope:
+      en: The B2 writing lessons come first, then one writing task a week from the B2 First sample tests, written within the exam time and revised after Write & Improve feedback.
+      ru: Сначала проходятся уроки письма B2, затем раз в неделю одно задание из пробных тестов B2 First пишется за экзаменационное время и исправляется по замечаниям Write & Improve.
+    exit:
+      en: Write & Improve places three tasks in a row at B2 or higher.
+      ru: Write & Improve оценивает три задания подряд на B2 или выше.
+    hours: 30
+  - name:
+      en: Speaking B2
+      ru: Говорение B2
+    links:
+    - title: B2 speaking
+      url: https://learnenglish.britishcouncil.org/free-resources/speaking/b2
+      by: British Council LearnEnglish
+    - title: B2 First preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The B2 speaking lessons come first. The B2 First speaking test is then answered aloud and recorded, and each recording is compared with the official speaking test videos and their examiner comments. One Speak & Improve complete test a week grades speaking on the CEFR scale.
+      ru: Сначала проходятся уроки говорения B2. Затем задания устной части B2 First выполняются вслух под запись, и каждая запись сравнивается с официальными видео экзамена и комментариями экзаменаторов. Раз в неделю полный тест Speak & Improve оценивает говорение по шкале CEFR.
+    exit:
+      en: Speak & Improve grades three complete tests in a row at B2 or higher.
+      ru: Speak & Improve оценивает три полных теста подряд на B2 или выше.
+    hours: 15
+  - name:
+      en: Exit test B2
+      ru: Итоговый тест B2
+    links:
+    - title: B2 First preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/preparation/
+      by: Cambridge English
+    - title: Score conversion guide
+      url: https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf
+      by: Cambridge English
+    - title: 'Assessing writing: B2 First for Schools'
+      url: https://www.cambridgeenglish.org/Images/600975-teacher-guide-for-writing-b2-first-for-schools.pdf
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The free sample tests in Reading and Use of English, Writing and Listening are scored with the answer keys. The Writing paper is marked with the assessment scale and the marked sample answers in Cambridge's guide to assessing writing for B2 First for Schools, an exam that follows exactly the same format as B2 First. Every mark is converted to the Cambridge English Scale with the conversion guide. Speaking is graded by a Speak & Improve complete test of five tasks, about 15 minutes long, and the speaking test videos with examiner comments show the Speaking paper.
+      ru: Бесплатные пробные тесты Reading and Use of English, Writing и Listening проверяются по ключам. Письменная часть оценивается по шкале и размеченным образцам ответов из руководства Cambridge по оценке письма для B2 First for Schools, экзамена точно того же формата, что и B2 First. Все баллы переводятся в Cambridge English Scale по таблицам пересчета. Говорение оценивает полный тест Speak & Improve из пяти заданий, около 15 минут, а видео устной части с комментариями экзаменаторов показывают, как проходит Speaking.
+    exit:
+      en: 160 or higher on the Cambridge English Scale in Reading, Use of English, Writing and Listening, and a Speak & Improve complete test graded B2 or higher.
+      ru: Не ниже 160 по Cambridge English Scale в чтении, Use of English, письме и аудировании; полный тест Speak & Improve на уровне B2 или выше.
+    hours: 5
+- n: 4
+  title:
+    en: C1
+    ru: C1
+  exit:
+    en: C1 Advanced sample tests at 180 on the Cambridge English Scale in Reading, Use of English, Writing and Listening, and Speak & Improve at C1
+    ru: 'Пробные тесты C1 Advanced: не ниже 180 по Cambridge English Scale в чтении, Use of English, письме и аудировании; Speak & Improve на уровне C1'
+  intro:
+    en: C1 brings in university lectures, research writing, the Academic Word List and the advanced grammar of emphasis and inversion. The CEFR places at C1 the flexible and effective use of language for social, academic and professional purposes.
+    ru: На уровне C1 появляются университетские лекции, научное письмо, Academic Word List и продвинутая грамматика эмфазы и инверсии. Шкала CEFR относит к C1 гибкое и эффективное владение языком в социальных, академических и профессиональных целях.
+  steps:
+  - name:
+      en: Grammar C1
+      ru: Грамматика C1
+    links:
+    - title: C1 grammar
+      url: https://learnenglish.britishcouncil.org/free-resources/grammar/c1
+      by: British Council LearnEnglish
+    scope:
+      en: The 14 C1 lessons run from advanced passives to word order in phrasal verbs.
+      ru: 14 уроков уровня C1 охватывают темы от сложных форм пассива до порядка слов во фразовых глаголах.
+    exit:
+      en: The second test of every lesson at 80% or higher.
+      ru: Второй тест каждого урока выполнен не ниже чем на 80%.
+    hours: 20
+  - name:
+      en: Academic vocabulary
+      ru: Академическая лексика
+    links:
+    - title: Oxford 5000
+      url: https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+      by: Oxford Learner's Dictionaries
+    - title: Academic Word List
+      url: https://www.wgtn.ac.nz/lals/resources/academicwordlist/information
+      by: Victoria University of Wellington
+    scope:
+      en: The Oxford 5000 words tagged C1 come first, then the 570 word families of the Academic Word List, which was compiled from academic texts with the 2,000 most frequent words of English left out.
+      ru: Сначала в Anki идут слова уровня C1 из Oxford 5000, затем 570 семейств слов Academic Word List, составленного по академическим текстам без 2 000 самых частотных слов английского.
+    exit:
+      en: Every card answered correctly in one review session.
+      ru: За одно повторение все карточки вспомнены без ошибок.
+    hours: 40
+  - name:
+      en: Lectures
+      ru: Лекции
+    links:
+    - title: C1 listening
+      url: https://learnenglish.britishcouncil.org/free-resources/listening/c1
+      by: British Council LearnEnglish
+    - title: Open Yale Courses
+      url: https://oyc.yale.edu/
+      by: Yale University
+    scope:
+      en: Every C1 listening lesson is completed, then one complete Open Yale course. Open Yale Courses publishes introductory Yale courses with every lecture in video, audio and a full transcript, free and without registration.
+      ru: Проходятся все уроки аудирования C1, затем один полный курс Open Yale Courses. Йельский университет публикует там вводные курсы, где каждая лекция доступна в видео, аудио и с полной расшифровкой, бесплатно и без регистрации.
+    exit:
+      en: Notes written for every lecture of the course, then checked against the transcript.
+      ru: Конспект каждой лекции курса, сверенный затем с расшифровкой.
+    hours: 45
+  - name:
+      en: Reading C1
+      ru: Чтение C1
+    links:
+    - title: C1 reading
+      url: https://learnenglish.britishcouncil.org/free-resources/reading/c1
+      by: British Council LearnEnglish
+    - title: The Conversation
+      url: https://theconversation.com/
+    scope:
+      en: Every C1 reading lesson is completed, and one long analysis a week from The Conversation is summarized in 150 words.
+      ru: Проходятся все уроки чтения C1, и раз в неделю большая аналитическая статья из The Conversation излагается в 150 словах.
+    exit:
+      en: Both tasks of every C1 reading lesson at 80% or higher.
+      ru: Оба задания каждого урока чтения C1 выполнены не ниже чем на 80%.
+    hours: 40
+  - name:
+      en: Academic writing
+      ru: Академическое письмо
+    links:
+    - title: Academic Writing
+      url: https://owl.purdue.edu/owl/general_writing/academic_writing
+      by: Purdue OWL
+    - title: Academic Phrasebank
+      url: https://www.phrasebank.manchester.ac.uk/
+      by: The University of Manchester
+    - title: C1 writing
+      url: https://learnenglish.britishcouncil.org/free-resources/writing/c1
+      by: British Council LearnEnglish
+    scope:
+      en: Purdue OWL Academic Writing gives 12 sections, from the rhetorical situation to active and passive voice, and the Academic Phrasebank arranges the phrases of academic English by the sections of a research paper; the C1 writing lessons complete the material. One argued essay of 250 to 400 words is written each week and revised after Write & Improve feedback.
+      ru: Раздел Academic Writing в Purdue OWL состоит из 12 частей, от риторической ситуации до активного и пассивного залога, а Academic Phrasebank распределяет фразы академического английского по разделам научной статьи; материал дополняют уроки письма C1. Каждую неделю пишется одно аргументативное эссе в 250-400 слов и исправляется по замечаниям Write & Improve.
+    exit:
+      en: Write & Improve places three essays in a row at C1 or higher.
+      ru: Write & Improve оценивает три эссе подряд на C1 или выше.
+    hours: 40
+  - name:
+      en: Speaking C1
+      ru: Говорение C1
+    links:
+    - title: C1 Advanced preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The C1 Advanced speaking test is answered aloud and recorded, then compared with the official videos and examiner comments, and each week one lecture from the lectures step is summarized aloud in a 5-minute recording. One Speak & Improve complete test a week grades speaking on the CEFR scale.
+      ru: Задания устной части C1 Advanced выполняются вслух под запись и сравниваются с официальными видео и комментариями экзаменаторов; раз в неделю записывается пятиминутный пересказ одной лекции из шага «Лекции». Раз в неделю полный тест Speak & Improve оценивает говорение по шкале CEFR.
+    exit:
+      en: Speak & Improve grades three complete tests in a row at C1 or higher.
+      ru: Speak & Improve оценивает три полных теста подряд на C1 или выше.
+    hours: 10
+  - name:
+      en: Exit test C1
+      ru: Итоговый тест C1
+    links:
+    - title: C1 Advanced preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/
+      by: Cambridge English
+    - title: Score conversion guide
+      url: https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf
+      by: Cambridge English
+    - title: 'Assessing writing: C1 Advanced'
+      url: https://www.cambridgeenglish.org/Images/600976-teacher-guide-for-writing-c1-advanced.pdf
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The free sample tests in Reading and Use of English, Writing and Listening are scored with the answer keys. The Writing paper is marked with the assessment scale and the marked sample answers in Cambridge's guide to assessing writing for C1 Advanced. Every mark is converted to the Cambridge English Scale with the conversion guide. Speaking is graded by a Speak & Improve complete test of five tasks, about 15 minutes long, and the speaking test videos with examiner comments show the Speaking paper.
+      ru: Бесплатные пробные тесты Reading and Use of English, Writing и Listening проверяются по ключам. Письменная часть оценивается по шкале и размеченным образцам ответов из руководства Cambridge по оценке письма для C1 Advanced. Все баллы переводятся в Cambridge English Scale по таблицам пересчета. Говорение оценивает полный тест Speak & Improve из пяти заданий, около 15 минут, а видео устной части с комментариями экзаменаторов показывают, как проходит Speaking.
+    exit:
+      en: 180 or higher on the Cambridge English Scale in Reading, Use of English, Writing and Listening, and a Speak & Improve complete test graded C1 or higher.
+      ru: Не ниже 180 по Cambridge English Scale в чтении, Use of English, письме и аудировании; полный тест Speak & Improve на уровне C1 или выше.
+    hours: 5
+- n: 5
+  title:
+    en: C2
+    ru: C2
+  exit:
+    en: C2 Proficiency sample tests at 200 on the Cambridge English Scale in Reading, Use of English, Writing and Listening, and Speak & Improve at C2
+    ru: 'Пробные тесты C2 Proficiency: не ниже 200 по Cambridge English Scale в чтении, Use of English, письме и аудировании; Speak & Improve на уровне C2'
+  intro:
+    en: The last stage is spent on whole literary works, university lectures outside one's own field and long written texts revised under exam conditions. The CEFR defines C2 as the ability to "understand with ease virtually everything heard or read".
+    ru: Последний этап отведен под целые литературные произведения, университетские лекции вне своей специальности и большие письменные тексты, отработанные в экзаменационных условиях. Шкала CEFR определяет C2 как способность без труда понимать практически все услышанное или прочитанное.
+  steps:
+  - name:
+      en: Literature
+      ru: Литература
+    links:
+    - title: Project Gutenberg
+      url: https://www.gutenberg.org/
+    scope:
+      en: Project Gutenberg holds more than 75,000 free eBooks. Twelve complete works of fiction, essays or speeches are read in the original, and unknown words go into Anki with the sentence they came from.
+      ru: В Project Gutenberg более 75 000 бесплатных электронных книг. В оригинале читаются двенадцать целых произведений, прозы, эссе или речей, и незнакомые слова попадают в Anki вместе с предложением, из которого они взяты.
+    exit:
+      en: Twelve works read, each with a written response of 300 words.
+      ru: Прочитаны двенадцать произведений, к каждому написан отзыв в 300 слов.
+    hours: 150
+  - name:
+      en: Lectures outside one's field
+      ru: Лекции вне своей специальности
+    links:
+    - title: Open Yale Courses
+      url: https://oyc.yale.edu/
+      by: Yale University
+    scope:
+      en: Two further complete courses, in subjects outside one's own field, are followed without the transcript.
+      ru: Еще два полных курса по предметам вне своей специальности слушаются без расшифровки.
+    exit:
+      en: Notes for every lecture, checked against the transcript afterwards.
+      ru: Конспект каждой лекции, сверенный затем с расшифровкой.
+    hours: 80
+  - name:
+      en: Vocabulary from reading
+      ru: Лексика из чтения
+    links:
+    - title: Anki
+      url: https://apps.ankiweb.net/
+    - title: Oxford Learner's Dictionaries
+      url: https://www.oxfordlearnersdictionaries.com/
+    scope:
+      en: The cards from the literature and lecture steps are reviewed with their register and collocations checked in the dictionary entry.
+      ru: Карточки из шагов с литературой и лекциями повторяются, а стилистическая окраска и сочетаемость каждого слова проверяются по словарной статье.
+    exit:
+      en: The deck reviewed every day for the length of the stage.
+      ru: Колода повторяется каждый день до конца этапа.
+    hours: 50
+  - name:
+      en: Writing C2
+      ru: Письмо C2
+    links:
+    - title: C2 Proficiency preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/preparation/
+      by: Cambridge English
+    - title: Academic Phrasebank
+      url: https://www.phrasebank.manchester.ac.uk/
+      by: The University of Manchester
+    - title: Write & Improve
+      url: https://writeandimprove.com/free
+      by: University of Cambridge
+    - title: 'Assessing writing: C2 Proficiency'
+      url: https://cambridgeenglish.org/images/600977-teacher-guide-for-writing-c2-proficiency.pdf
+      by: Cambridge English
+    scope:
+      en: One writing task a week from the C2 Proficiency sample tests is written within the exam time, marked with the assessment scale and marked sample answers in Cambridge's guide to assessing writing for C2 Proficiency, and revised after Write & Improve feedback.
+      ru: Раз в неделю одно задание из пробных тестов C2 Proficiency пишется за экзаменационное время, оценивается по шкале и размеченным образцам ответов из руководства Cambridge по оценке письма для C2 Proficiency и исправляется по замечаниям Write & Improve.
+    exit:
+      en: Twenty timed tasks written, marked with the C2 Proficiency guide and revised.
+      ru: Двадцать заданий написаны на время, оценены по руководству для C2 Proficiency и исправлены.
+    hours: 70
+  - name:
+      en: Speaking C2
+      ru: Говорение C2
+    links:
+    - title: C2 Proficiency preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/preparation/
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The C2 Proficiency speaking test is answered aloud and recorded, then compared with the official videos and examiner comments, and each week a 10-minute talk on a book or lecture from this stage is recorded. One Speak & Improve complete test a week grades speaking on the CEFR scale.
+      ru: Задания устной части C2 Proficiency выполняются вслух под запись и сравниваются с официальными видео и комментариями экзаменаторов; раз в неделю записывается десятиминутное выступление о книге или лекции этого этапа. Раз в неделю полный тест Speak & Improve оценивает говорение по шкале CEFR.
+    exit:
+      en: Speak & Improve grades three complete tests in a row at C2 or higher.
+      ru: Speak & Improve оценивает три полных теста подряд на C2 или выше.
+    hours: 40
+  - name:
+      en: Exit test C2
+      ru: Итоговый тест C2
+    links:
+    - title: C2 Proficiency preparation
+      url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/preparation/
+      by: Cambridge English
+    - title: Score conversion guide
+      url: https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf
+      by: Cambridge English
+    - title: 'Assessing writing: C2 Proficiency'
+      url: https://cambridgeenglish.org/images/600977-teacher-guide-for-writing-c2-proficiency.pdf
+      by: Cambridge English
+    - *id001
+    scope:
+      en: The free sample tests in Reading and Use of English, Writing and Listening are scored with the answer keys. The Writing paper is marked with the assessment scale and the marked sample answers in Cambridge's guide to assessing writing for C2 Proficiency. Every mark is converted to the Cambridge English Scale with the conversion guide. Speaking is graded by a Speak & Improve complete test of five tasks, about 15 minutes long, and the speaking test videos with examiner comments show the Speaking paper.
+      ru: Бесплатные пробные тесты Reading and Use of English, Writing и Listening проверяются по ключам. Письменная часть оценивается по шкале и размеченным образцам ответов из руководства Cambridge по оценке письма для C2 Proficiency. Все баллы переводятся в Cambridge English Scale по таблицам пересчета. Говорение оценивает полный тест Speak & Improve из пяти заданий, около 15 минут, а видео устной части с комментариями экзаменаторов показывают, как проходит Speaking.
+    exit:
+      en: 200 or higher on the Cambridge English Scale in Reading, Use of English, Writing and Listening, and a Speak & Improve complete test graded C2 or higher.
+      ru: Не ниже 200 по Cambridge English Scale в чтении, Use of English, письме и аудировании; полный тест Speak & Improve на уровне C2 или выше.
+    hours: 10
+extra:
+- heading:
+    en: Certificates
+    ru: Сертификаты
+  body:
+    en: 'The Cambridge exam of each stage certifies its level: A2 Key, B1 Preliminary, B2 First, C1 Advanced and C2 Proficiency. IELTS [links bands 7 to 8 with C1 and band 9 approximately with C2](https://ielts.org/news-and-insights/everything-you-need-to-know-about-ielts-and-the-cefr). Exam fees are set by each test center.'
+    ru: 'Уровень каждого этапа подтверждает экзамен Cambridge: A2 Key, B1 Preliminary, B2 First, C1 Advanced и C2 Proficiency. По данным IELTS, [баллы 7-8 соответствуют уровню C1, а балл 9 примерно соответствует C2](https://ielts.org/news-and-insights/everything-you-need-to-know-about-ielts-and-the-cefr). Стоимость экзаменов устанавливает каждый экзаменационный центр.'
+sources:
+- title: 'Common Reference Levels: global scale (CEFR, Table 1)'
+  url: https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale
+  by: Council of Europe
+- title: Guided learning hours
+  by: Cambridge English
+  url: https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours
+- title: Converting practice test scores to Cambridge English Scale scores
+  by: Cambridge English
+  url: https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf
+- title: A2 Key, B1 Preliminary, B2 First, C1 Advanced and C2 Proficiency preparation pages
+  by: Cambridge English
+  url: https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/preparation/
+- title: Everything you need to know about IELTS and the CEFR
+  by: IELTS
+  url: https://ielts.org/news-and-insights/everything-you-need-to-know-about-ielts-and-the-cefr
+- title: Let's Learn English, Level 1 and Level 2
+  by: VOA Learning English
+  url: https://learningenglish.voanews.com/p/5644.html
+- title: How to use the LearnEnglish grammar section
+  by: British Council
+  url: https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/how-use-learnenglish-grammar-section
+- title: Sounds Right
+  by: British Council
+  url: https://learnenglishkids.britishcouncil.org/apps/sounds-right
+- title: The Oxford 3000 and 5000
+  by: Oxford Learner's Dictionaries
+  url: https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+- title: The Academic Word List
+  by: Victoria University of Wellington
+  url: https://www.wgtn.ac.nz/lals/resources/academicwordlist/information
+- title: Richard Day and Julian Bamford, Top Ten Principles for Teaching Extensive Reading, Reading in a Foreign Language 14(2), 2002
+  by: University of Hawaii
+  url: https://www2.hawaii.edu/~readfl/rfl/October2002/day/day.html
+- title: Write & Improve
+  by: University of Cambridge
+  url: https://writeandimprove.com/free
+- title: Academic Writing
+  by: Purdue OWL
+  url: https://owl.purdue.edu/owl/general_writing/academic_writing
+- title: Academic Phrasebank
+  by: The University of Manchester
+  url: https://www.phrasebank.manchester.ac.uk/
+- title: Open Yale Courses
+  by: Yale University
+  url: https://oyc.yale.edu/
+- title: Nicholas Cepeda and colleagues, Distributed practice in verbal recall tasks, Psychological Bulletin 132(3), 2006
+  url: https://pubmed.ncbi.nlm.nih.gov/16719566/
+  by: PubMed
+- title: Speak & Improve
+  url: https://speakandimprove.com/
+  by: University of Cambridge
+- title: 'Assessing writing for Cambridge English Qualifications: guides for teachers (A2 Key for Schools, B1 Preliminary for Schools, B2 First for Schools, C1 Advanced, C2 Proficiency)'
+  url: https://www.cambridgeenglish.org/Images/600976-teacher-guide-for-writing-c1-advanced.pdf
+  by: Cambridge English
+- title: 'Cambridge English for Schools exams: frequently asked questions'
+  url: https://support.cambridgeenglish.org/hc/en-gb/articles/202838376-Cambridge-English-for-Schools-Exams-Frequently-Asked-Questions
+  by: Cambridge English
+- title: As It Is
+  url: https://learningenglish.voanews.com/z/3521
+  by: VOA Learning English

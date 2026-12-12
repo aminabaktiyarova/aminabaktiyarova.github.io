@@ -56,6 +56,25 @@ Tribute link, its button opens a Telegram chat instead.
 Telegram, YouTube and email live in `_config.yml`. Change them there and every
 page updates.
 
+## AB:E
+
+`/abe/` lists the learning paths, and each path has its own page:
+`/abe/english/` and `/abe/mathematics/`. Everything on a path page comes from
+one file in `_data/abe/`, for example `_data/abe/english.yml`: the text in
+English (`en`) and Russian (`ru`), every stage, every step with its links,
+scope, exit test and hours, and the sources. Stage hours, totals and the weeks
+table are added up from the step hours, so changing one step updates every
+number. Change `checked` to the date the links were last checked.
+
+### Adding a path
+
+1. Copy a file in `_data/abe/` under the new name, for example
+   `_data/abe/biology.yml`, and replace its content. Set `slug` to the file name (`biology`) and
+   `order` to the place on `/abe/`.
+2. Copy `abe/english.html` to `abe/biology.html` and `ru/abe/english.html` to
+   `ru/abe/biology.html`, and change `path`, `title`, `description` and
+   `permalink` in each.
+
 ## Photos
 
 `assets/photos/`. The row on the About page shows them in filename order.

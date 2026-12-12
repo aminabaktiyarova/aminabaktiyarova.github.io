@@ -2,19 +2,54 @@
 layout: default
 title: AB:E
 description: >-
-  AB:E will publish a record of study in healthcare, math and data science.
+  AB:E publishes learning paths built from free, openly available resources, with an exit test for every step; the published paths cover English and mathematics.
 nav: abe
 permalink: /abe/
 ---
   <div class="wrap top">
-    <h1>AB:E</h1>
-    <p class="lede">AB:E opens soon.</p>
+    <h1 class="brand">{% include abe-wordmark.html %}</h1>
+    <p class="lede">AB:E publishes learning paths assembled from free, openly available resources. Each path fixes the order of study, the resource for every step, its hours and the test that closes it.</p>
   </div>
 
   <div class="wrap">
-    <section>
-      <p>AB:E will publish a record of study in healthcare, math and data science, together with the research projects in progress.</p>
-      <p>The launch will be announced on the Telegram channel first.</p>
+
+    <section id="paths">
+      <h2>Paths</h2>
+      <ul class="entries abe-paths">
+        {%- assign paths = "" | split: "" -%}
+        {%- for p in site.data.abe -%}{%- assign paths = paths | push: p[1] -%}{%- endfor -%}
+        {%- assign paths = paths | sort: "order" -%}
+        {%- for d in paths %}
+        {%- include abe-totals.html d=d %}
+        <li>
+          <h3><a href="{{ '/abe/' | append: d.slug | append: '/' | relative_url }}">{{ d.title.en }}</a></h3>
+          <p>{{ d.summary.en }}</p>
+          <p class="abe-meta">{% include abe-num.html n=abe_hours %} hours · {{ d.stages.size }} stages · {{ abe_steps }} steps</p>
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section id="standard">
+      <h2>Standard</h2>
+      <dl class="terms">
+        <dt>Resources</dt>
+        <dd>Every resource on these paths is free to use, and most come from universities, examination boards, broadcasters, nonprofit education projects and open textbook projects. Paid books and exams appear only as options.</dd>
+        <dt>Order</dt>
+        <dd>Steps run in a fixed order, and a placement test sets the first step.</dd>
+        <dt>Exit tests</dt>
+        <dd>Every step ends with a test that has a published answer key, official solutions, a published scale or an automatic grade from a University of Cambridge tool, and a step counts as complete only when its test is passed without notes or help.</dd>
+        <dt>Hours</dt>
+        <dd>The hours are the provider's published figure where one exists, such as the guided learning hours of Cambridge English or the hours MIT expects for a course. Where a provider publishes none, AB:E gives its own estimate and marks it as such.</dd>
+        <dt>Sources</dt>
+        <dd>Every figure names its source, and each path states the date on which its links and figures were last checked.</dd>
+      </dl>
+    </section>
+
+    <section id="updates">
+      <h2>Updates</h2>
+      <p>New paths appear first on the Telegram channel.</p>
       <p><a class="more" href="{{ site.telegram_channel }}">Telegram channel</a></p>
     </section>
+
   </div>
