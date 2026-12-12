@@ -2,7 +2,7 @@
 layout: default
 title: Blog
 description: >-
-  Posts on studying abroad, IELTS and English, research, and whatever else is worth writing down.
+  Posts on research, exams, applications and study abroad.
 nav: blog
 permalink: /blog/
 redirect_from:
@@ -33,7 +33,7 @@ redirect_from:
       <li data-tags="|{{ post.tags | join: '|' }}|">
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p class="meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
           {% for t in post.tags %}<button type="button" class="tag" data-tag="{{ t }}">{{ t }}</button>{% endfor %}
         </p>
       </li>

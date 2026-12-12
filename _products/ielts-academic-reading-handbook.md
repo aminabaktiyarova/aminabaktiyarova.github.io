@@ -1,12 +1,12 @@
 ---
 title: "IELTS Academic Reading Handbook"
-description: "A 58-page handbook with a method for every IELTS Academic Reading question type, from a teacher with 9.0 in Reading."
+description: "A 58-page handbook with a method for every IELTS Academic Reading question type, by a teacher with 9.0 in Reading."
 area: IELTS
 stage: Build
 order: 2
 cover_title: "The IELTS Academic Reading Handbook"
-cover_sub: "A complete system for reading comprehension"
-lead: "A 58-page handbook with a method for every IELTS Academic Reading question type, from a teacher with 9.0 in Reading."
+cover_sub: "A method for every question type, with practice passages"
+lead: "A 58-page handbook with a method for every IELTS Academic Reading question type, by a teacher with 9.0 in Reading."
 text: "Skimming, scanning and close reading, a method for each question type, and three practice passages."
 pages: 58
 language: English

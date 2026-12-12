@@ -5,7 +5,7 @@ area: IELTS
 stage: Build
 order: 5
 cover_title: "The IELTS Vocabulary and Grammar Handbook"
-cover_sub: "A complete system for Lexical Resource and Grammatical Range"
+cover_sub: "Lexical Resource and Grammatical Range"
 lead: "A 59-page handbook on the grammar and vocabulary that Band 7 and 8 answers are built on."
 text: "The grammar and vocabulary the other four handbooks assume, starting with a ten-minute diagnostic."
 pages: 59

@@ -14,14 +14,14 @@
 
 ielts_first:
   - name: IELTS diagnostic consultation
-    text: For students new to IELTS. A 90-minute call working through beginner tasks out loud, then notes and a rough plan by the end of the next working day.
-    text_ru: Для тех, кто только начинает готовиться к IELTS. За 90 минут звонка мы вслух разбираем задания начального уровня, а к концу следующего рабочего дня я присылаю заметки и примерный план подготовки.
+    text: A 90-minute call for students new to IELTS, working through beginner tasks out loud. Notes and a rough plan follow by the end of the next working day.
+    text_ru: Звонок на 90 минут для тех, кто только начинает готовиться к IELTS, с разбором заданий начального уровня вслух. Заметки и примерный план подготовки приходят до конца следующего рабочего дня.
     eur: "33"
     kzt: "17,000"
     tribute: "https://t.me/tribute/app?startapp=pI9z"
   - name: IELTS mock test analysis
-    text: For students who know the format. A full Academic mock test taken at home, then results for each section and a study plan by the end of the next working day.
-    text_ru: Для тех, кто уже знаком с форматом. Вы дома проходите полный пробный тест Academic, а к концу следующего рабочего дня я присылаю результаты по каждой части и план подготовки.
+    text: A full Academic mock test taken at home, for students who know the format. Results for each section and a study plan follow by the end of the next working day.
+    text_ru: Полный пробный тест Academic дома для тех, кто уже знаком с форматом. Результаты по каждой части и план подготовки приходят до конца следующего рабочего дня.
     eur: "40"
     kzt: "20,500"
     tribute: "https://t.me/tribute/app?startapp=pI9C"
@@ -94,8 +94,8 @@ ielts_reviews:
 
 admissions_first:
   - name: Admissions consultation
-    text: A 90-minute call on where you want to apply, how your profile reads to an admissions committee, budget, funding and timeline. A written summary with next steps follows by the end of the next working day.
-    text_ru: На звонке длиной 90 минут мы обсуждаем, куда вы хотите поступать, как ваш профиль оценит приемная комиссия, бюджет, гранты и сроки. К концу следующего рабочего дня я присылаю письменные итоги и следующие шаги.
+    text: A 90-minute call on target universities, how an admissions committee will read the profile, budget, funding and timeline. A written summary with next steps follows by the end of the next working day.
+    text_ru: Звонок на 90 минут о выбранных университетах, о том, как приемная комиссия прочтет профиль, о бюджете, финансировании и сроках. Письменные итоги и следующие шаги приходят до конца следующего рабочего дня.
     eur: "38"
     kzt: "19,500"
     tribute: "https://t.me/tribute/app?startapp=pI9E"
@@ -136,8 +136,8 @@ admissions_reviews:
     kzt: "8,000"
     tribute: "https://t.me/tribute/app?startapp=pIa7"
   - name: Application set review
-    text: Up to 5 application documents read together, with feedback on each and on how they work as a set, within 3 working days.
-    text_ru: Я читаю до 5 документов для поступления вместе и за 3 рабочих дня присылаю комментарии к каждому документу и ко всему комплекту.
+    text: Up to 5 application documents read as a set, with comments on each one and on how they work together, within 3 working days.
+    text_ru: Чтение до 5 документов для поступления как одного комплекта с комментариями к каждому документу и к комплекту в целом за 3 рабочих дня.
     eur: "50"
     kzt: "25,500"
     tribute: "https://t.me/tribute/app?startapp=pIa8"
@@ -147,7 +147,7 @@ schools:
     text: One session for staff or students, on IELTS or admissions.
     price: 50 EUR per session hour
     kzt: 25,500 KZT per session hour
-    text_ru: Одно занятие по IELTS или поступлению для ваших сотрудников или учеников.
+    text_ru: Одно занятие по IELTS или поступлению для сотрудников или учеников.
     price_ru: 50 EUR за час занятия
     kzt_ru: 25&nbsp;500 KZT за час занятия
   - name: Curriculum audit
@@ -158,10 +158,10 @@ schools:
     price_ru: От 245 EUR
     kzt_ru: От 125&nbsp;000 KZT
   - name: Curriculum design or coordination
-    text: Building or restructuring a course or program, estimated after a scoping call.
+    text: A new course or program, or a restructured one, priced after a scoping call.
     price: 15 to 20 EUR per hour
     kzt: 8,000 to 10,500 KZT per hour
-    text_ru: Разработка новой учебной программы или переработка существующей. Стоимость я называю после первого звонка.
+    text_ru: Разработка новой учебной программы или переработка существующей. Стоимость определяется после первого звонка.
     price_ru: От 15 до 20 EUR в час
     kzt_ru: От 8&nbsp;000 до 10&nbsp;500 KZT в час
   - name: Partnerships
@@ -175,7 +175,7 @@ schools:
 other_first:
   - name: SAT, AP or A-Level diagnostic
     text: A 90-minute call and a written report, one per subject. Tutoring after it is quoted per subject.
-    text_ru: Звонок на 90 минут и письменный отчет по одному предмету. Стоимость занятий после диагностики я называю отдельно для каждого предмета.
+    text_ru: Звонок на 90 минут и письменный отчет по одному предмету. Стоимость занятий после диагностики рассчитывается отдельно для каждого предмета.
     eur: "33"
     kzt: "17,000"
     tribute: ""

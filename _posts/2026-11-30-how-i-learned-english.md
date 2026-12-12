@@ -1,38 +1,37 @@
 ---
-title: How I Learned English from Zero to C2
+title: How I Reached C2 in English
 date: 2026-11-30
 tags: [english, ielts]
 description: >-
-  How I went from almost no English in Grade 6 to IELTS Academic 8.5, with study
-  hours by level, the IELTS format and marking, methods for each skill and free
-  resources.
+  My path to IELTS Academic 8.5, with study hours by CEFR level, the IELTS
+  format and marking, methods for each skill and free resources.
 ---
 
-In Grade 6 I knew almost no English. Seven years later, in 2023, I scored 8.5 on IELTS Academic, with 9.0 in Listening, Reading and Speaking and 7.0 in Writing, and IELTS [recognizes band scores of 8.5 and higher as C2](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr). I got there with school classes, English books, podcasts and YouTube every day, and free IELTS materials.
+In grade 6 I knew almost no English. Seven years later, in 2023, I scored 8.5 on IELTS Academic, with 9.0 in Listening, Reading and Speaking and 7.0 in Writing, and IELTS [recognizes band scores of 8.5 and higher as C2](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr). I got there with school classes, English books, podcasts and YouTube every day, and free IELTS materials.
 
 ## Starting with almost no English
 
-Russian has been my main language since childhood, and English is my third language. I went to a small rural school with few English teachers, so by Grade 6 I could barely put an English sentence together.
+Russian has been my main language since childhood, and English is my third language. I went to a small rural school with few English teachers, so by grade 6 I could barely put an English sentence together.
 
-That year I applied to [Nazarbayev Intellectual Schools](https://www.nis.edu.kz/en/) (NIS). The entrance exams included an English test, so I taught myself the basics on my own before it. That was not enough, and my English score came out low. My scores in the other subjects were high enough that NIS admitted me anyway, on the condition that I spend the summer before Grade 7 in its English classes for students with weak English. I took those classes in the summer of 2016 and started Grade 7 at NIS that September.
+That year I applied to [Nazarbayev Intellectual Schools](https://www.nis.edu.kz/en/) (NIS). The entrance exams included an English test, so I taught myself the basics on my own before it. That was not enough, and my English score came out low. My scores in the other subjects were high enough that NIS admitted me anyway, on the condition that I spend the summer before grade 7 in its English classes for students with weak English. I took those classes in the summer of 2016 and started grade 7 at NIS that September.
 
 ## Learning English through literature
 
-For my first two years at NIS, English was one school subject among many, and I studied it the way I studied the rest, for good grades. That changed in Grade 9. My class curator recommended me to the school administration as a strong literature student, and in 2019 the school selected me for a Stanford University summer program in creative writing and paid all the costs. I spent that summer writing poetry, and poetry became my main interest. The program was the first one I took with a foreign university, and by the end of it I knew that studying abroad was possible for me.
+For my first two years at NIS, English was one school subject among many, studied for good grades, until grade 9, when my class curator recommended me to the school administration as a strong literature student. In 2019 the school selected me for a Stanford University summer program in creative writing and paid all the costs. I spent that summer writing poetry, and poetry became my main interest. The program was the first one I took with a foreign university, and by the end of it I knew that studying abroad was possible for me.
 
 For that my English had to get much better, so from then on I used English every day, for school and for fun, and most of it came through literature. I read books in English, wrote essays about them and watched YouTube reviews of the books I had just finished. Over the next two years I joined two more English-taught programs on full scholarships, at the University of Massachusetts in 2020 and at Johns Hopkins University in 2021.
 
 ## My daily English habits
 
-Most of my English came from daily habits. I listened to English every day, to podcasts, YouTube videos, films and interviews, while I cleaned, cooked and commuted. I did not translate every word or try to understand every sentence, and over time English became the default sound around me. Reading went in stages. I started with fiction and literature I liked, then moved on to essays, news articles and academic texts, and for IELTS Academic Reading I read New Scientist, National Geographic and BBC News.
+Most of my English came from daily habits. I listened to English every day, to podcasts, YouTube videos, films and interviews, while I cleaned, cooked and commuted. I did not translate every word or try to understand every sentence, and over time English became what I heard for most of the day. My reading went in stages: fiction and literature I liked, then essays, news articles and academic texts, and for IELTS Academic Reading, New Scientist, National Geographic and BBC News.
 
-I practiced the skills together. During Listening practice I replayed short parts of the audio and repeated them aloud, copying the speaker's intonation and rhythm, and that later made my Speaking sound more natural. I read classic literature, news and science articles aloud and looked up the pronunciation of every word I did not know. I also watched videos and TV shows with native speakers and copied the way they pronounced things.
+I practiced the skills together, and during Listening practice I replayed short parts of the audio and repeated them aloud, copying the speaker's intonation and rhythm, and that later made my Speaking sound more natural. I read classic literature, news and science articles aloud and looked up the pronunciation of every word I did not know. I also watched videos and TV shows with native speakers and copied the way they pronounced things.
 
 New words went into a vocabulary notebook, together with synonyms, phrases and arguments from my reading. I practiced their spelling and then used them in two journals. Almost every evening I recorded a video journal of 5 to 10 minutes about my day, a book or whatever was on my mind, then watched it back and wrote down my mistakes. In the writing journal I picked a random topic each evening and wrote one to two pages, and later I reread the pages, corrected them and listed the mistakes I kept repeating.
 
-## Preparing for IELTS in Grade 11
+## Preparing for IELTS in grade 11
 
-At NIS, IELTS was compulsory in Grade 12, and the school paid the fee. I started preparing a year ahead, in Grade 11, in 2020. I had my school English classes, textbooks I worked through at home, and a couple of mock exams run by my teachers, and I scored above 7.5 overall on every mock. When I had a question about the exam, I searched r/IELTS on Reddit, and when I found no answer there, I asked it myself.
+At NIS, IELTS was compulsory in grade 12, and the school paid the fee. I started preparing a year ahead, in grade 11, in 2020. I had my school English classes, textbooks I worked through at home, and a couple of mock exams run by my teachers, and I scored above 7.5 overall on every mock. When I had a question about the exam, I searched r/IELTS on Reddit, and when I found no answer there, I asked it myself.
 
 I used practice tests in the same cycle the whole time. I took a full test and looked for the question types and mistakes where I lost points. Then I spent about two weeks on the technique for those and took the next test to check whether the mistakes had stopped. If they had not, I stayed on that problem, and if they had, I moved on to the next one. On my mock tests I scored 40 out of 40 in Listening and Reading.
 
@@ -40,7 +39,7 @@ For Speaking, I talked through IELTS Speaking cards alone and timed Part 2, whic
 
 ## My two IELTS exams
 
-I took IELTS Academic on paper at the start of Grade 12, in 2021, and scored 8.0 overall. I used that score to apply to universities in the US, Germany, Russia and Türkiye, got acceptance letters in all four countries, and chose Germany, where I now study in an English-taught program.
+I took IELTS Academic on paper at the start of grade 12, in 2021, and scored 8.0 overall. I used that score to apply to universities in four countries, received acceptance letters in all four, and studied in Germany.
 
 After my first year of university, in the summer of 2023, I took the exam again, on paper and in Kazakhstan. I registered only a few weeks before the test date, so I spent those weeks on Speaking and on practice tests to refresh the format, and I did little Writing practice.
 
@@ -54,7 +53,7 @@ Listening, Reading and Writing came out the same both times. Speaking rose from 
 
 ## Speaking from 7.5 to 9.0
 
-In 2021 I was nervous. It was my first official IELTS exam, I rushed, and I stuttered. I wanted to sound impressive, so I forced idioms and formal words into answers where they did not fit, and I made grammar and vocabulary mistakes without noticing them.
+In 2021, at my first official IELTS exam, I was nervous, I rushed and I stuttered. I wanted to sound impressive, so I forced idioms and formal words into answers where they did not fit, and I made grammar and vocabulary mistakes without noticing them.
 
 In 2023 I knew what to expect and walked in calm. I answered the way I would in an interview, directly and without rushing, and when I slipped in a sentence, I corrected myself and kept going. Much of that calm came from the video journal. It had made speaking English out loud normal for me, and I was less afraid of hearing my own voice and my own mistakes.
 
@@ -83,7 +82,7 @@ English levels run from A1 to C2 on the Common European Framework of Reference (
 | C2 | 1,000 to 1,200 | C2 Proficiency |
 {: .data}
 
-Each level takes about 200 more hours than the one below it, so at 10 hours a week one level takes about 20 weeks. IELTS [recognizes band scores of 8.5 and higher as C2](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr) and treats band 8 as borderline between C1 and C2. To find your starting point, take the free [Test your English](https://www.cambridgeenglish.org/test-your-english/) check from Cambridge, which gives an instant score and suggests a Cambridge exam. Cambridge says the score is a guide and not proof of your level.
+From A2 to C1, each level takes 150 to 200 more hours than the one below it, and C2 takes 300 to 400 more than C1; at 10 hours a week, 200 hours take 20 weeks. IELTS [recognizes band scores of 8.5 and higher as C2](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr) and treats band 8 as borderline between C1 and C2. To find your starting point, take the free [Test your English](https://www.cambridgeenglish.org/test-your-english/) check from Cambridge, which gives an instant score and suggests a Cambridge exam. Cambridge calls the score a guide to level only.
 
 ## The IELTS Academic test
 

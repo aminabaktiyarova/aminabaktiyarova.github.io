@@ -1,24 +1,23 @@
 ---
-title: "Research in High School: Lessons from My First Project and Advice for Applicants"
+title: "Research in High School and University Applications"
 date: 2026-11-09
 tags: [research, applications]
 description: >-
-  Eight changes I would make to my 2019 school chemistry project, the routes
-  into research for students outside the US, and how research is read in a
-  university application.
+  Eight changes to a 2019 school chemistry project, the routes into research
+  for students outside the US, and how admissions readers assess research.
 ---
 
-In grade 10 I spent most of a school year on a chemistry project about removing textile dyes from wastewater, and in 2019 it won a second-degree diploma at an international student research competition. In 2026 I reread that paper against the standards of peer-reviewed water treatment journals and found that it lacked most of what a publishable study reports. I have mentored applicants from Kazakhstan and Central Asia since 2021, and this post is written for students like them who are considering a research project before applying to universities abroad.
+In grade 10 I spent most of a school year on a chemistry project about removing textile dyes from wastewater, and in 2019 it received a second-degree diploma at an international student research competition. In 2026 I reread the paper against the standards of peer-reviewed water treatment journals; it lacked most of what a publishable study reports.
 
-## My first project
+## The 2019 project
 
 The project compared three ways of removing dyes from four model wastewaters, each made from one class of commercial dye (direct, acid, disperse and reactive): coagulation with iron(III) and aluminum salts, sorption onto sulfonated coal, and the two applied in sequence. A school chemistry teacher and a faculty member of a university chemistry department supervised the work. The paper reported color removal of 66 to 67% for coagulation, 80% for sorption and 98.6% for the two combined.
 
-In September 2026 I wrote a methodological review of the paper against 13 criteria used in the water treatment literature; the review and the original paper are on my [research page](/research/self-audit/). The 2019 design supports one conclusion, that coagulation followed by sorption removed more color than either step alone in all four dye classes. The percentages themselves come from uncalibrated readings taken once per condition, so they show the scale of the effect and cannot serve as performance figures.
+In September 2026 I wrote a methodological review of the paper against 13 criteria used in the water treatment literature; the review and the original paper are on the [research page](/research/self-audit/). The 2019 design supports one conclusion, that coagulation followed by sorption removed more color than either step alone in all four dye classes. The percentages themselves come from uncalibrated readings taken once per condition, so they show the scale of the effect and cannot serve as performance figures.
 
-## What I would do differently
+## Changes to the 2019 design
 
-Each change below comes from a gap the 2026 review found in my 2019 paper, and each applies to a first project in any experimental field.
+The changes come from gaps that the 2026 review found in the paper and apply to a first project in any experimental field.
 
 1. **Calibrate the measurement before collecting data.** I reported optical density at a wavelength the paper never states. A calibration curve from five to seven standards of known concentration converts every reading into mg/L, which another laboratory can compare with its own results.
 
@@ -28,7 +27,7 @@ Each change below comes from a gap the 2026 review found in my 2019 paper, and e
 
 4. **Vary the factor the paper calls important.** My paper has a section on the effect of pH on coagulation, and in it pH is only recorded before and after treatment. A jar test across pH 3 to 10 at a fixed dose would have located the working pH for each metal.
 
-5. **Put numbers on the adjectives in the aim.** My aim called the sorbent low-cost. The dose I recorded, 7.9 to 8.8 g per 100 mL of water, equals about 80 kg of sorbent per cubic meter treated, and the paper contains no price calculation.
+5. **Quantify the claims in the aim.** My aim called the sorbent low-cost. The dose I recorded, 7.9 to 8.8 g per 100 mL of water, equals about 80 kg of sorbent per cubic meter treated, and the paper contains no price calculation.
 
 6. **Read current journal articles.** My 25 sources were Russian-language monographs and handbooks, several published between 1973 and 1996. The kinetic and isotherm models that researchers use to compare sorbents do not appear in the paper.
 
@@ -49,9 +48,9 @@ A high school student outside the US can reach a first project through a school 
 | Independent computational project on open data       | No laboratory or fee; data and code can be published openly                   | Needs self-discipline and an outside reader to check the methods                                            | Public datasets and literature databases in the Resources table                                                                                                                                            |
 {: .data}
 
-Whatever the route, a project is strongest in an application when the student chose or shaped the question, can explain the method step by step, and has a supervisor who can describe the student's part in the work. My own route was the first one. The university supervisor gave access to a department laboratory, and three measurements in the 2026 redesign (surface area by nitrogen adsorption, residual metals by atomic absorption, and isotherms in a thermostatted shaker) need equipment that a school laboratory does not have.
+Whatever the route, an admissions reader looks for a question the student chose or shaped, a method the student can explain step by step, and a supervisor who can describe the student's part in the work. My own route was the first one, and the university supervisor gave access to a department laboratory, and three measurements in the 2026 redesign (surface area by nitrogen adsorption, residual metals by atomic absorption, and isotherms in a thermostatted shaker) need equipment that a school laboratory does not have.
 
-## How research is read in an application
+## Research in an application
 
 Research gives an admissions reader three kinds of evidence that a transcript does not contain: months of sustained work on one question, a method the student can explain in an interview, and a letter from a supervisor outside the classroom. It is read alongside grades, test scores and English results and does not replace them.
 
@@ -69,11 +68,11 @@ In a US application, research appears in these places:
 
 The wording of a research claim is checked by people who know the field. "Published" means a peer-reviewed journal; a preprint, a school journal and competition proceedings are each named as what they are. An award is listed with its exact name, level and year, and a percentage measured once is reported as a single measurement. My own paper's 98.6% removal figure is an example of a number that reads as a performance result and comes from one uncalibrated reading per condition.
 
-## Notes for international applicants
+## Rules for international applicants
 
 - **Eligibility.** Some US summer research programs [accept only US citizens and permanent residents](https://www.immerse.education/knowledge-base/15-pre-college-programs-for-international-high-school-students). RSI selects international students through procedures set country by country: its organizer, the Center for Excellence in Education, [chooses the participating countries each year](https://www.cee.org/sites/default/files/documents/apply_to_rsi.pdf), and [roughly a third](https://www.cee.org/sites/default/files/RSIapp/apply_to_rsi1.4.pdf) of participants come from outside the US. The Summer Science Program [accepts international applicants](https://ssp.org/faqs/), does not consider SAT, ACT or AP scores, asks international applicants for English proficiency scores, and offers financial aid to international students.
 
-- **The national route.** Kazakhstan has taken part in Regeneron ISEF as a [national partner since 1999](https://24.kz/ru/news/obrazovanie-i-nauka/768928-kazakhstanskij-shkolnik-poluchil-nagradu-na-prestizhnom-konkurse-v-ssha), and [seven Kazakhstani students](https://www.inform.kz/ru/kazahstanskie-shkolniki-primut-uchastie-vo-vsemirnoy-inzhenernoy-vistavke-v-ssha-5a055eeb) competed at ISEF 2026 in Phoenix. The [Kazakhstani Junior Water Prize](https://www.weproject.media/articles/detail/voda-nauka-budushchee-itogi-respublikanskogo-konkursa-kazakhstani-junior-water-prize/?amp=y), is the national stage of the Stockholm Junior Water Prize; in 2026, its fifth year, more than 70 projects were submitted and 10 teams reached the final.
+- **The national route.** Kazakhstan has taken part in Regeneron ISEF as a [national partner since 1999](https://24.kz/ru/news/obrazovanie-i-nauka/768928-kazakhstanskij-shkolnik-poluchil-nagradu-na-prestizhnom-konkurse-v-ssha), and [seven Kazakhstani students](https://www.inform.kz/ru/kazahstanskie-shkolniki-primut-uchastie-vo-vsemirnoy-inzhenernoy-vistavke-v-ssha-5a055eeb) competed at ISEF 2026 in Phoenix. The [Kazakhstani Junior Water Prize](https://www.weproject.media/articles/detail/voda-nauka-budushchee-itogi-respublikanskogo-konkursa-kazakhstani-junior-water-prize/?amp=y) is the national stage of the Stockholm Junior Water Prize; in 2026, its fifth year, more than 70 projects were submitted and 10 teams reached the final.
 
 - **Bolashak.** Since 2026, Kazakhstan's Bolashak scholarship has a [bachelor's category](https://rus.azattyq-ruhy.kz/news/105092-v-kazakhstane-nachalsia-priem-zaiavok-na-programmy-bolashak-i-nauchnye-stazhirovki) for students who placed first to third at international olympiads in school subjects or at international science project competitions, with 20 bachelor's scholarships in 2026.
 
@@ -85,7 +84,7 @@ The wording of a research claim is checked by people who know the field. "Publis
 
 - **Publication guaranteed for a fee.** A student journal with peer review decides after review. The [Journal of Emerging Investigators](https://emerginginvestigators.org/submissions/pay-and-submit/pay), which publishes research by middle and high school students, charges a $49 submission fee, offers a limited number of fee scholarships, and states that payment does not guarantee publication.
 
-- **A mentor who writes the paper.** Essays and interviews ask the student about the method, and the mentor's letter describes the student's part. A student who cannot explain why each step was done will show it in the first follow-up question.
+- **A mentor who writes the paper.** Essays and interviews ask the student about the method, and the mentor's letter describes the student's part. The first follow-up question shows whether the student can explain why each step was done.
 
 - **Inflated wording.** "Published" for a preprint, "award" for a participation certificate, "solution" for a laboratory result in a model system. My 2019 paper recommended the process for industrial effluent after testing only prepared dye solutions in clean water.
 

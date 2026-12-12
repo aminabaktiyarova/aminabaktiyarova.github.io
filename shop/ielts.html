@@ -15,7 +15,7 @@ permalink: /shop/ielts/
   <div class="wrap">
     <section>
       <h2>First steps</h2>
-      <p class="intro">Every new IELTS student starts with one of these two.</p>
+      <p class="intro">Every new IELTS student starts with one of these two, because no lesson is planned before the level is measured.</p>
       <ul class="offers">
         {%- for o in shop.ielts_first %}
         {% include shop-row.html item=o %}
@@ -25,13 +25,13 @@ permalink: /shop/ielts/
 
     <section>
       <h2>4-week packages</h2>
-      <p class="intro">Live online lessons of 1.5 hours. The first step tells you which package fits.</p>
+      <p class="intro">Each lesson is 1.5 hours online, and the first step shows which package fits.</p>
       <ul class="offers">
         {%- for o in shop.ielts_packages %}
         {% include shop-row.html item=o kind="package" %}
         {%- endfor %}
       </ul>
-      <p class="after">Every package starts with an individual learning plan and includes my resources folder. Packages with lessons also include prepared slides and materials for every lesson, every mock test marked in all four sections with a feedback document, a weekly plan update, and the five <a href="{{ '/shop/' | relative_url }}">IELTS handbooks</a>.</p>
+      <p class="after">Every package starts with an individual learning plan and includes a resources folder. Packages with lessons also include prepared slides and materials for every lesson, every mock test marked in all four sections with a feedback document, a weekly plan update, and the five <a href="{{ '/shop/' | relative_url }}">IELTS handbooks</a>.</p>
     </section>
 
     <section>

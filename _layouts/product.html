@@ -33,17 +33,17 @@ layout: default
         <a class="btn" href="{{ site.telegram_direct }}">{% if is_ru %}Оплатить через Kaspi{% else %}Pay with Kaspi{% endif %}</a>
       </p>
       {%- if is_ru %}
-      <p class="note"><b>За пределами Казахстана.</b> Оплатить в евро можно через Tribute, он добавляет к сумме свою комиссию.</p>
-      <p class="note"><b>В Казахстане.</b> Оплатить в тенге можно через Kaspi. Напишите мне в <a href="{{ site.telegram_direct }}">Telegram</a>, и я пришлю реквизиты.</p>
+      <p class="note"><b>За пределами Казахстана.</b> Оплата в евро принимается через Tribute, который добавляет свою комиссию при оформлении.</p>
+      <p class="note"><b>В Казахстане.</b> Оплата в тенге принимается через Kaspi. За реквизитами напишите мне в <a href="{{ site.telegram_direct }}">Telegram</a>.</p>
       {%- else %}
       <p class="note"><b>Outside Kazakhstan.</b> Pay in euros on Tribute, which adds its own service fee at checkout.</p>
-      <p class="note"><b>In Kazakhstan.</b> Pay in tenge with Kaspi. Message me on <a href="{{ site.telegram_direct }}">Telegram</a> and I send the details.</p>
+      <p class="note"><b>In Kazakhstan.</b> Pay in tenge with Kaspi. Message me on <a href="{{ site.telegram_direct }}">Telegram</a> for the payment details.</p>
       {%- endif %}
     </div>
   </div>
 
   <section>
-    <h2>{% if is_ru %}Что внутри{% else %}What is inside{% endif %}</h2>
+    <h2>{% if is_ru %}Содержание{% else %}Contents{% endif %}</h2>
     <ul class="inside">
       {%- for line in page.inside %}
       <li>{{ line }}</li>
@@ -60,7 +60,7 @@ layout: default
       {%- if page.test %}<dt>Экзамен</dt><dd>{{ page.test }}</dd>{% endif %}
       {%- if page.audience %}<dt>Для кого</dt><dd>{{ page.audience }}</dd>{% endif %}
       {%- if c.cycle %}<dt>Приемная кампания</dt><dd>{{ c.cycle }}</dd>{% endif %}
-      <dt>Как получить файл</dt><dd>При оплате через Tribute файл приходит сразу. При оплате через Kaspi я присылаю файл в Telegram в тот же рабочий день.</dd>
+      <dt>Получение файла</dt><dd>После оплаты через Tribute файл приходит сразу, а после оплаты через Kaspi файл приходит в Telegram в тот же рабочий день.</dd>
       <dt>Автор</dt><dd><a href="{{ '/ru/' | relative_url }}">Амина Бактиярова</a></dd>
       {%- if c.youtube and c.youtube != "" %}<dt>Видео</dt><dd><a href="{{ c.youtube }}">Разбор этой темы на YouTube</a></dd>{% endif %}
       {%- else %}
@@ -69,7 +69,7 @@ layout: default
       {%- if page.test %}<dt>Test</dt><dd>{{ page.test }}</dd>{% endif %}
       {%- if page.audience %}<dt>For</dt><dd>{{ page.audience }}</dd>{% endif %}
       {%- if c.cycle %}<dt>Cycle</dt><dd>{{ c.cycle }}</dd>{% endif %}
-      <dt>Delivery</dt><dd>Tribute sends the file right after payment. After a Kaspi payment, I send the file in Telegram on the same working day.</dd>
+      <dt>Delivery</dt><dd>Tribute sends the file immediately after payment; after a Kaspi payment, the file arrives in Telegram on the same working day.</dd>
       <dt>Author</dt><dd><a href="{{ '/' | relative_url }}">Amina Baktiyarova</a></dd>
       {%- if c.youtube and c.youtube != "" %}<dt>Video</dt><dd><a href="{{ c.youtube }}">The video on this topic on YouTube</a></dd>{% endif %}
       {%- endif %}
