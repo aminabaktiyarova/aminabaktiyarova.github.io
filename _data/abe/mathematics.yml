@@ -27,30 +27,30 @@ overview:
     en: Start
     ru: Начало
   text:
-    en: Any level; the placement test in Stage 0 sets the first step.
-    ru: С любого уровня; первый шаг определяет входной тест на этапе 0.
+    en: The path can be started at any level, and the placement test in Stage 0 shows which step to start at.
+    ru: Начать можно с любого уровня; входной тест на этапе 0 показывает, с какого шага начинать.
 - term:
     en: Cost
     ru: Стоимость
   text:
-    en: Every step runs on free materials, and the printed textbooks are optional.
-    ru: Все шаги построены на бесплатных материалах; печатные учебники не обязательны.
+    en: All materials on this path are free to use, and the printed textbooks are optional.
+    ru: Все материалы маршрута бесплатны, а печатные учебники не обязательны.
 hours_note:
   en: 'MIT states that it expects its students to spend about 150 hours on each of the four OCW Scholar courses in this path: 18.01SC, 18.02SC, 18.03SC and 18.06SC. The other figures are AB:E estimates for a learner working alone.'
   ru: 'MIT указывает, что ожидает от своих студентов около 150 часов работы над каждым из четырех курсов OCW Scholar в этом маршруте: 18.01SC, 18.02SC, 18.03SC и 18.06SC. Остальные цифры оценены AB:E для самостоятельной работы.'
 rules:
-- en: Steps run in the order given, and each step assumes the ones before it; only the placement test may move the starting point.
-  ru: Шаги идут в указанном порядке, и каждый опирается на предыдущие; сдвинуть точку старта может только входной тест.
-- en: Every exercise is attempted in full on paper before the solution is opened, and tools that produce answers, chatbots and equation solvers included, come in only after that attempt.
-  ru: Каждое упражнение сначала решается целиком на бумаге и только потом сверяется с решением, а инструменты, которые выдают готовые ответы, включая чат-ботов и программы для решения уравнений, подключаются только после собственной попытки.
-- en: A step is complete when its exit test is passed at the stated mark, without notes or help.
-  ru: Шаг пройден, когда его итоговый тест сдан на указанный балл без записей и чужой помощи.
-- en: Each topic is studied in the course and in the textbook chapter on it, and the textbook exercises are checked against the book's answer key.
-  ru: Каждая тема изучается по курсу и по соответствующей главе учебника, а упражнения учебника сверяются с ответами в книге.
-- en: 'Every definition, theorem, formula and corrected mistake goes into a spaced repetition deck in [Anki](https://apps.ankiweb.net/). Spaced review rests on the spacing effect, which the [meta-analysis of Cepeda and colleagues (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) found across studies of verbal recall: material reviewed at intervals is retained longer than material reviewed in one block. Anki is free on computers, on Android and on the web, and its iPhone app is paid. Reviews take about 15 minutes a day and count toward the step hours.'
-  ru: 'Каждое определение, теорема, формула и исправленная ошибка попадают в колоду интервального повторения в [Anki](https://apps.ankiweb.net/). Интервальное повторение опирается на эффект распределенного повторения, который [метаанализ Cepeda и соавторов (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) подтвердил на исследованиях запоминания словесного материала: материал, повторенный с промежутками, сохраняется в памяти дольше, чем выученный за один раз. Anki бесплатен на компьютере, на Android и в браузере, а приложение для iPhone платное. Повторение занимает около 15 минут в день и входит в часы шага.'
-- en: Each session goes into a log with the date, the hours, the step and what was covered.
-  ru: 'Каждое занятие записывается в журнал: дата, часы, шаг и что пройдено.'
+- en: Follow the steps in the order given; each step assumes the ones before it. Only the placement test can change where to start.
+  ru: Проходите шаги в указанном порядке; каждый опирается на предыдущие. Изменить точку старта может только входной тест.
+- en: Attempt every exercise in full on paper before opening the solution. Use chatbots, equation solvers and other tools that give answers only after your own attempt.
+  ru: Решайте каждое упражнение целиком на бумаге и только потом открывайте решение. Чат-боты, программы для решения уравнений и другие инструменты, которые выдают готовые ответы, используйте только после собственной попытки.
+- en: Take every exit test without notes or help, and pass it at the stated mark.
+  ru: Сдавайте каждый итоговый тест без записей и чужой помощи на указанный балл.
+- en: Study each topic in the course and in the matching textbook chapter, and check the textbook exercises against the answers in the book.
+  ru: Изучайте каждую тему по курсу и по соответствующей главе учебника, а упражнения учебника сверяйте с ответами в книге.
+- en: 'Put every definition, theorem, formula and corrected mistake into a spaced repetition deck in [Anki](https://apps.ankiweb.net/). The method relies on the spacing effect: material reviewed at intervals is remembered longer than material reviewed in one block, as the [meta-analysis by Cepeda and colleagues (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) showed across studies of verbal recall. Anki is free on computers, on Android and on the web; the iPhone app is paid. Reviews take about 15 minutes a day and count toward the step hours.'
+  ru: 'Заносите каждое определение, теорему, формулу и исправленную ошибку в колоду интервального повторения в [Anki](https://apps.ankiweb.net/). Метод опирается на эффект распределенного повторения: материал, который повторяют с промежутками, запоминается дольше, чем выученный за один раз, что показал [метаанализ Cepeda и соавторов (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) по исследованиям запоминания словесного материала. Anki бесплатен на компьютере, на Android и в браузере, приложение для iPhone платное. Повторение занимает около 15 минут в день и входит в часы шага.'
+- en: 'Keep a log of every session: the date, the hours, the step and what was covered.'
+  ru: 'Записывайте каждое занятие в журнал: дата, часы, шаг и что пройдено.'
 stages:
 - n: 0
   title:
@@ -60,8 +60,8 @@ stages:
     en: First step set
     ru: Определен первый шаг
   intro:
-    en: Khan Academy marks each skill of a course as attempted, familiar, proficient or mastered, and every course ends with a course challenge that tests the whole course. Placement begins with the Pre-algebra course challenge, taken on a free account. A score of 90% or higher leads to the Algebra 1 challenge and on, course by course in the order of the steps below, until a score falls under 90%; that course is the first step. A score under 90% in Pre-algebra leads down to the Arithmetic challenge, and the first unit it does not mark as mastered is the starting point.
-    ru: Khan Academy отмечает каждый навык курса как начатый, знакомый, освоенный или усвоенный полностью, и в конце каждого курса есть итоговое испытание (course challenge) по всему курсу. Входной тест начинается с испытания по Pre-algebra в бесплатном аккаунте. При результате 90% и выше следует испытание по Algebra 1, а за ним испытания следующих курсов в порядке шагов ниже, пока результат не окажется ниже 90%; этот курс и становится первым шагом. Если по Pre-algebra получилось меньше 90%, проходится испытание по Arithmetic, и начинать нужно с первого раздела, который не отмечен как усвоенный.
+    en: Khan Academy rates each skill in a course as attempted, familiar, proficient or mastered, and ends every course with a course challenge covering the whole course. Make a free account and take the Pre-algebra course challenge. At 90% or higher, take the Algebra 1 challenge, then the next course in the order of the steps below, until a score falls below 90%; that course is the first step. Below 90% in Pre-algebra, take the Arithmetic challenge and start at the first unit it does not mark as mastered.
+    ru: Khan Academy оценивает каждый навык курса как начатый, знакомый, освоенный или усвоенный полностью, и каждый курс заканчивается итоговым испытанием (course challenge) по всему курсу. Заведите бесплатный аккаунт и пройдите испытание по Pre-algebra. При результате 90% и выше пройдите испытание по Algebra 1, затем по следующим курсам в порядке шагов ниже, пока результат не окажется ниже 90%; этот курс и будет первым шагом. Если по Pre-algebra получилось меньше 90%, пройдите испытание по Arithmetic и начните с первого раздела, который не отмечен как усвоенный.
   steps:
   - name:
       en: Course challenges
@@ -74,8 +74,8 @@ stages:
       url: https://www.khanacademy.org/math/arithmetic
       by: Khan Academy
     scope:
-      en: The course challenges are taken in the order described above.
-      ru: Итоговые испытания курсов проходятся в описанном выше порядке.
+      en: Take the course challenges in the order described above.
+      ru: Пройдите итоговые испытания курсов в описанном выше порядке.
     exit:
       en: Scores recorded and the first step set.
       ru: Результаты записаны, первый шаг определен.
@@ -88,8 +88,8 @@ stages:
     en: Pre-algebra course challenge at 90% or higher
     ru: Итоговое испытание Pre-algebra не ниже 90%
   intro:
-    en: Stage 1 teaches whole numbers, fractions, decimals, ratios, percentages, exponents and the first equations.
-    ru: На этапе 1 изучаются натуральные числа, дроби, десятичные дроби, отношения, проценты, степени и первые уравнения.
+    en: Stage 1 covers whole numbers, fractions, decimals, ratios, percentages, exponents and first equations.
+    ru: Этап 1 охватывает натуральные числа, дроби, десятичные дроби, отношения, проценты, степени и первые уравнения.
   steps:
   - name:
       en: Arithmetic
@@ -99,8 +99,8 @@ stages:
       url: https://www.khanacademy.org/math/arithmetic
       by: Khan Academy
     scope:
-      en: The course holds 19 units and 203 skills, and work begins at the first unit the placement test did not mark as mastered.
-      ru: Курс состоит из 19 разделов и 203 навыков; работа начинается с первого раздела, который входной тест не отметил как усвоенный.
+      en: The course has 19 units and 203 skills. Start at the first unit the placement test did not mark as mastered.
+      ru: В курсе 19 разделов и 203 навыка. Начните с первого раздела, который входной тест не отметил как усвоенный.
     exit:
       en: Arithmetic course challenge at 90% or higher.
       ru: Итоговое испытание Arithmetic не ниже 90%.
@@ -116,8 +116,8 @@ stages:
       url: https://openstax.org/details/books/prealgebra-2e
       by: OpenStax
     scope:
-      en: Its 15 units and 179 skills run from factors and multiples to systems of equations, alongside the matching chapters of Prealgebra 2e.
-      ru: Его 15 разделов и 179 навыков охватывают темы от делителей и кратных до систем уравнений и проходятся вместе с соответствующими главами Prealgebra 2e.
+      en: The course has 15 units and 179 skills, from factors and multiples to systems of equations. Study it with the matching chapters of Prealgebra 2e.
+      ru: В курсе 15 разделов и 179 навыков, от делителей и кратных до систем уравнений. Проходите его вместе с соответствующими главами Prealgebra 2e.
     exit:
       en: Pre-algebra course challenge at 90% or higher.
       ru: Итоговое испытание Pre-algebra не ниже 90%.
@@ -130,8 +130,8 @@ stages:
     en: Course challenges in Algebra 1, both geometry courses and Algebra 2 at 90% or higher
     ru: Итоговые испытания Algebra 1, обоих курсов геометрии и Algebra 2 не ниже 90%
   intro:
-    en: This stage teaches linear and quadratic equations, functions and their graphs, plane and solid geometry, and the polynomial, rational, exponential and logarithmic functions.
-    ru: На этом этапе изучаются линейные и квадратные уравнения, функции и их графики, планиметрия и стереометрия, многочлены, рациональные, показательные и логарифмические функции.
+    en: Stage 2 covers linear and quadratic equations, functions and their graphs, plane and solid geometry, and polynomial, rational, exponential and logarithmic functions.
+    ru: Этап 2 охватывает линейные и квадратные уравнения, функции и их графики, планиметрию и стереометрию, многочлены, рациональные, показательные и логарифмические функции.
   steps:
   - name:
       en: Algebra 1
@@ -144,8 +144,8 @@ stages:
       url: https://openstax.org/details/books/elementary-algebra-2e
       by: OpenStax
     scope:
-      en: Seventeen units and 182 skills are worked alongside the matching chapters of Elementary Algebra 2e.
-      ru: Семнадцать разделов и 182 навыка проходятся вместе с соответствующими главами Elementary Algebra 2e.
+      en: The course has 17 units and 182 skills. Study it with the matching chapters of Elementary Algebra 2e.
+      ru: В курсе 17 разделов и 182 навыка. Проходите его вместе с соответствующими главами Elementary Algebra 2e.
     exit:
       en: Algebra 1 course challenge at 90% or higher.
       ru: Итоговое испытание Algebra 1 не ниже 90%.
@@ -161,8 +161,8 @@ stages:
       url: https://www.khanacademy.org/math/geometry
       by: Khan Academy
     scope:
-      en: Basic geometry and measurement, with 14 units and 127 skills, comes first, then High school geometry, with 9 units and 90 skills.
-      ru: Сначала проходится Basic geometry and measurement, 14 разделов и 127 навыков, затем High school geometry, 9 разделов и 90 навыков.
+      en: Take Basic geometry and measurement first (14 units, 127 skills), then High school geometry (9 units, 90 skills).
+      ru: Сначала пройдите Basic geometry and measurement (14 разделов, 127 навыков), затем High school geometry (9 разделов, 90 навыков).
     exit:
       en: Both course challenges at 90% or higher.
       ru: Оба итоговых испытания не ниже 90%.
@@ -178,8 +178,8 @@ stages:
       url: https://openstax.org/details/books/intermediate-algebra-2e
       by: OpenStax
     scope:
-      en: The course holds 12 units and 113 skills and runs alongside the matching chapters of Intermediate Algebra 2e.
-      ru: Курс состоит из 12 разделов и 113 навыков и проходится вместе с соответствующими главами Intermediate Algebra 2e.
+      en: The course has 12 units and 113 skills. Study it with the matching chapters of Intermediate Algebra 2e.
+      ru: В курсе 12 разделов и 113 навыков. Проходите его вместе с соответствующими главами Intermediate Algebra 2e.
     exit:
       en: Algebra 2 course challenge at 90% or higher.
       ru: Итоговое испытание Algebra 2 не ниже 90%.
@@ -192,8 +192,8 @@ stages:
     en: Course challenges in Trigonometry, Precalculus and Statistics and probability at 90% or higher
     ru: Итоговые испытания Trigonometry, Precalculus и Statistics and probability не ниже 90%
   intro:
-    en: The topics here are trigonometric functions and identities, complex numbers, vectors, matrices, sequences and limits, and descriptive and inferential statistics.
-    ru: 'Темы этапа: тригонометрические функции и тождества, комплексные числа, векторы, матрицы, последовательности и пределы, описательная и выводная статистика.'
+    en: Stage 3 covers trigonometric functions and identities, complex numbers, vectors, matrices, sequences and limits, and descriptive and inferential statistics.
+    ru: Этап 3 охватывает тригонометрические функции и тождества, комплексные числа, векторы, матрицы, последовательности и пределы, описательную и выводную статистику.
   steps:
   - name:
       en: Trigonometry
@@ -206,8 +206,8 @@ stages:
       url: https://openstax.org/details/books/algebra-and-trigonometry-2e
       by: OpenStax
     scope:
-      en: Its 4 units and 36 skills are worked alongside the trigonometry chapters of Algebra and Trigonometry 2e.
-      ru: Его 4 раздела и 36 навыков проходятся вместе с главами о тригонометрии из Algebra and Trigonometry 2e.
+      en: The course has 4 units and 36 skills. Study it with the trigonometry chapters of Algebra and Trigonometry 2e.
+      ru: В курсе 4 раздела и 36 навыков. Проходите его вместе с главами о тригонометрии из Algebra and Trigonometry 2e.
     exit:
       en: Trigonometry course challenge at 90% or higher.
       ru: Итоговое испытание Trigonometry не ниже 90%.
@@ -223,8 +223,8 @@ stages:
       url: https://openstax.org/details/books/precalculus-2e
       by: OpenStax
     scope:
-      en: The course holds 10 units and 131 skills and runs alongside the matching chapters of Precalculus 2e.
-      ru: Курс состоит из 10 разделов и 131 навыка и проходится вместе с соответствующими главами Precalculus 2e.
+      en: The course has 10 units and 131 skills. Study it with the matching chapters of Precalculus 2e.
+      ru: В курсе 10 разделов и 131 навык. Проходите его вместе с соответствующими главами Precalculus 2e.
     exit:
       en: Precalculus course challenge at 90% or higher.
       ru: Итоговое испытание Precalculus не ниже 90%.
@@ -240,8 +240,8 @@ stages:
       url: https://openstax.org/details/books/introductory-statistics-2e
       by: OpenStax
     scope:
-      en: Sixteen units and 152 skills are worked alongside the matching chapters of Introductory Statistics 2e.
-      ru: Шестнадцать разделов и 152 навыка проходятся вместе с соответствующими главами Introductory Statistics 2e.
+      en: The course has 16 units and 152 skills. Study it with the matching chapters of Introductory Statistics 2e.
+      ru: В курсе 16 разделов и 152 навыка. Проходите его вместе с соответствующими главами Introductory Statistics 2e.
     exit:
       en: Statistics and probability course challenge at 90% or higher.
       ru: Итоговое испытание Statistics and probability не ниже 90%.
@@ -254,8 +254,8 @@ stages:
     en: Final exams of 18.01SC and 18.02SC at 80% or higher
     ru: Итоговые экзамены 18.01SC и 18.02SC не ниже 80%
   intro:
-    en: Calculus begins with derivatives, integrals and series in one variable and moves on to vectors, partial derivatives and multiple, line and surface integrals. From this stage on, the exit tests are MIT final exams graded with MIT's solutions.
-    ru: Анализ начинается с производных, интегралов и рядов функций одной переменной и переходит к векторам, частным производным, кратным, криволинейным и поверхностным интегралам. С этого этапа итоговыми тестами становятся экзамены MIT, проверенные по решениям MIT.
+    en: Stage 4 covers derivatives, integrals and series in one variable, then vectors, partial derivatives, and multiple, line and surface integrals. From this stage on, the exit tests are MIT final exams, graded with MIT's solutions.
+    ru: Этап 4 охватывает производные, интегралы и ряды функций одной переменной, затем векторы, частные производные, кратные, криволинейные и поверхностные интегралы. С этого этапа итоговыми тестами становятся экзамены MIT, которые проверяются по решениям MIT.
   steps:
   - name:
       en: Single-variable calculus
@@ -274,8 +274,8 @@ stages:
       url: https://openstax.org/details/books/calculus-volume-2
       by: OpenStax
     scope:
-      en: 'Essence of Calculus, a series of visual introductions to derivatives, integrals and limits, comes first. 18.01SC, which MIT built for independent study, then covers five units: differentiation, applications of differentiation, the definite integral and its applications, techniques of integration, and exploring the infinite. Its prerequisites are high school algebra and trigonometry, which Stages 2 and 3 supply, and Calculus Volumes 1 and 2 add further exercises.'
-      ru: 'Сначала идет Essence of Calculus, серия наглядных введений в производные, интегралы и пределы. Затем 18.01SC, курс MIT для самостоятельного изучения, из пяти разделов: дифференцирование, приложения производной, определенный интеграл и его приложения, методы интегрирования и бесконечность (последовательности и ряды). Для него нужны школьная алгебра и тригонометрия, которые дают этапы 2 и 3, а дополнительные упражнения есть в Calculus Volume 1 и 2.'
+      en: 'Start with Essence of Calculus, a series of visual introductions to derivatives, integrals and limits. Then take 18.01SC, an MIT course built for independent study, in five units: differentiation, applications of differentiation, the definite integral and its applications, techniques of integration, and exploring the infinite. It requires high school algebra and trigonometry, which Stages 2 and 3 cover. Use Calculus Volumes 1 and 2 for extra exercises.'
+      ru: 'Начните с Essence of Calculus, серии наглядных введений в производные, интегралы и пределы. Затем пройдите 18.01SC, курс MIT для самостоятельного изучения, из пяти разделов: дифференцирование, приложения производной, определенный интеграл и его приложения, методы интегрирования и бесконечность (последовательности и ряды). Для него нужны школьная алгебра и тригонометрия, которые дают этапы 2 и 3. Дополнительные упражнения берите из Calculus Volume 1 и 2.'
     exit:
       en: The 18.01SC final exam in three hours, as MIT advises, graded with MIT's solutions at 80% or higher.
       ru: Итоговый экзамен 18.01SC за три часа, как советует MIT, проверенный по решениям MIT, не ниже 80%.
@@ -291,8 +291,8 @@ stages:
       url: https://openstax.org/details/books/calculus-volume-3
       by: OpenStax
     scope:
-      en: '18.02SC covers four units: vectors and matrices, partial derivatives, double and line integrals in the plane, and triple and surface integrals in space. Calculus Volume 3 adds further exercises.'
-      ru: 'Курс 18.02SC состоит из четырех разделов: векторы и матрицы, частные производные, двойные и криволинейные интегралы на плоскости, тройные и поверхностные интегралы в пространстве. Дополнительные упражнения есть в Calculus Volume 3.'
+      en: 'Take 18.02SC in four units: vectors and matrices, partial derivatives, double and line integrals in the plane, and triple and surface integrals in space. Use Calculus Volume 3 for extra exercises.'
+      ru: 'Пройдите 18.02SC из четырех разделов: векторы и матрицы, частные производные, двойные и криволинейные интегралы на плоскости, тройные и поверхностные интегралы в пространстве. Дополнительные упражнения берите из Calculus Volume 3.'
     exit:
       en: The 18.02SC final exam in three hours, graded with MIT's solutions at 80% or higher.
       ru: Итоговый экзамен 18.02SC за три часа, проверенный по решениям MIT, не ниже 80%.
@@ -305,8 +305,8 @@ stages:
     en: 18.06SC final exam at 80% or higher, and the proof and discrete mathematics exercises checked against the books' solutions
     ru: Итоговый экзамен 18.06SC не ниже 80%, упражнения по доказательствам и дискретной математике сверены с решениями из книг
   intro:
-    en: Linear algebra brings vector spaces, matrices and eigenvalues, and the two books that follow teach the methods of mathematical proof and the logic, graphs, counting and sequences of discrete mathematics.
-    ru: Линейная алгебра дает векторные пространства, матрицы и собственные значения, а две следующие книги учат методам математического доказательства, логике, графам, комбинаторике и последовательностям дискретной математики.
+    en: Stage 5 covers linear algebra (vector spaces, matrices and eigenvalues), the methods of mathematical proof, and discrete mathematics (logic, graphs, counting and sequences).
+    ru: Этап 5 охватывает линейную алгебру (векторные пространства, матрицы и собственные значения), методы математического доказательства и дискретную математику (логика, графы, комбинаторика и последовательности).
   steps:
   - name:
       en: Linear algebra
@@ -319,8 +319,8 @@ stages:
       url: https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/
       by: MIT OpenCourseWare
     scope:
-      en: 'Essence of Linear Algebra comes first. 18.06SC, taught by Gilbert Strang, follows in three units: Ax = b and the four subspaces; least squares, determinants and eigenvalues; positive definite matrices and applications. Each unit ends with an exam, and the suggested readings come from Strang''s Introduction to Linear Algebra, a paid textbook.'
-      ru: 'Сначала идет Essence of Linear Algebra. Затем 18.06SC, курс Гилберта Стрэнга из трех разделов: Ax = b и четыре фундаментальных подпространства; метод наименьших квадратов, определители и собственные значения; положительно определенные матрицы и приложения. Каждый раздел заканчивается экзаменом, а рекомендованное чтение взято из платного учебника Стрэнга Introduction to Linear Algebra.'
+      en: 'Start with Essence of Linear Algebra, then take 18.06SC, taught by Gilbert Strang, in three units: Ax = b and the four subspaces; least squares, determinants and eigenvalues; positive definite matrices and applications. Each unit ends with an exam. The suggested readings are from Strang''s Introduction to Linear Algebra, a paid textbook.'
+      ru: 'Начните с Essence of Linear Algebra, затем пройдите 18.06SC, курс Гилберта Стрэнга из трех разделов: Ax = b и четыре фундаментальных подпространства; метод наименьших квадратов, определители и собственные значения; положительно определенные матрицы и приложения. Каждый раздел заканчивается экзаменом. Рекомендованное чтение взято из платного учебника Стрэнга Introduction to Linear Algebra.'
     exit:
       en: The 18.06SC final exam, graded with MIT's solutions at 80% or higher.
       ru: Итоговый экзамен 18.06SC, проверенный по решениям MIT, не ниже 80%.
@@ -333,8 +333,8 @@ stages:
       url: https://richardhammack.github.io/BookOfProof/
       by: Richard Hammack
     scope:
-      en: Chapters 1 to 12 of Book of Proof, third edition, cover sets, logic, counting, direct proof, contrapositive proof, proof by contradiction, non-conditional statements, proofs involving sets, disproof, induction, and relations and functions. The PDF is free under a Creative Commons license, and the paperback costs US$28.18.
-      ru: Главы 1-12 Book of Proof, третье издание, охватывают множества, логику, комбинаторику, прямое доказательство, доказательство через контрапозицию, доказательство от противного, утверждения без условия, доказательства о множествах, опровержение, индукцию, отношения и функции. PDF бесплатен по лицензии Creative Commons, а печатное издание стоит 28,18 доллара США.
+      en: 'Work through chapters 1 to 12 of Book of Proof, third edition: sets, logic, counting, direct proof, contrapositive proof, proof by contradiction, non-conditional statements, proofs involving sets, disproof, induction, relations and functions. The PDF is free under a Creative Commons license; the paperback costs US$28.18.'
+      ru: 'Проработайте главы 1-12 Book of Proof, третье издание: множества, логика, комбинаторика, прямое доказательство, доказательство через контрапозицию, доказательство от противного, утверждения без условия, доказательства о множествах, опровержение, индукция, отношения и функции. PDF бесплатен по лицензии Creative Commons, печатное издание стоит 28,18 доллара США.'
     exit:
       en: The odd-numbered exercises of chapters 4 to 12 written out in full and checked against the solutions at the back of the book.
       ru: Нечетные упражнения глав 4-12 решены полностью и сверены с решениями в конце книги.
@@ -347,8 +347,8 @@ stages:
       url: https://discrete.openmathbooks.org/dmoi4.html
       by: Oscar Levin
     scope:
-      en: The fourth edition is a free, open source textbook for a first or second year undergraduate course for mathematics and computer science majors. It covers logic, graph theory, counting and sequences, together with proof by contradiction, induction and combinatorial proof.
-      ru: Четвертое издание - бесплатный учебник с открытым исходным кодом для первого или второго курса университета по математике и информатике. Он охватывает логику, теорию графов, комбинаторику и последовательности, а также доказательство от противного, индукцию и комбинаторные доказательства.
+      en: 'Levin''s Discrete Mathematics, fourth edition, is a free, open source textbook for first and second year university courses in mathematics and computer science. Work through its four main topics: logic, graph theory, counting and sequences. The book also teaches proof by contradiction, induction and combinatorial proof.'
+      ru: 'Discrete Mathematics Левина, четвертое издание, - бесплатный учебник с открытым исходным кодом для первого и второго курса университета по математике и информатике. Проработайте четыре его основные темы: логику, теорию графов, комбинаторику и последовательности. Книга также учит доказательству от противного, индукции и комбинаторным доказательствам.'
     exit:
       en: Every end-of-chapter exercise set attempted in full and checked against the book's hints and solutions where they are given.
       ru: Все упражнения в конце глав решены полностью и сверены с подсказками и решениями из книги там, где они есть.
@@ -361,8 +361,8 @@ stages:
     en: Final exams of 18.03SC and 18.05 at 80% or higher
     ru: Итоговые экзамены 18.03SC и 18.05 не ниже 80%
   intro:
-    en: The last stage takes in ordinary differential equations, Fourier series and the Laplace transform, then probability, Bayesian updating, hypothesis tests, confidence intervals and regression.
-    ru: Последний этап отведен под обыкновенные дифференциальные уравнения, ряды Фурье и преобразование Лапласа, а затем под теорию вероятностей, байесовское обновление, проверку гипотез, доверительные интервалы и регрессию.
+    en: Stage 6 covers ordinary differential equations, Fourier series and the Laplace transform, then probability, Bayesian updating, hypothesis tests, confidence intervals and regression.
+    ru: Этап 6 охватывает обыкновенные дифференциальные уравнения, ряды Фурье и преобразование Лапласа, затем теорию вероятностей, байесовское обновление, проверку гипотез, доверительные интервалы и регрессию.
   steps:
   - name:
       en: Differential equations
@@ -372,8 +372,8 @@ stages:
       url: https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/
       by: MIT OpenCourseWare
     scope:
-      en: '18.03SC holds 38 sessions in four units: first order differential equations; second order constant coefficient linear equations; Fourier series and the Laplace transform; first order systems. Each unit ends with an exam and a practice exam.'
-      ru: 'Курс 18.03SC состоит из 38 занятий в четырех разделах: уравнения первого порядка; линейные уравнения второго порядка с постоянными коэффициентами; ряды Фурье и преобразование Лапласа; системы уравнений первого порядка. Каждый раздел заканчивается экзаменом и пробным экзаменом.'
+      en: 'Take 18.03SC, 38 sessions in four units: first order differential equations; second order constant coefficient linear equations; Fourier series and the Laplace transform; first order systems. Each unit ends with an exam and a practice exam.'
+      ru: 'Пройдите 18.03SC, 38 занятий в четырех разделах: уравнения первого порядка; линейные уравнения второго порядка с постоянными коэффициентами; ряды Фурье и преобразование Лапласа; системы уравнений первого порядка. Каждый раздел заканчивается экзаменом и пробным экзаменом.'
     exit:
       en: The 18.03SC final exam, graded with MIT's solutions at 80% or higher.
       ru: Итоговый экзамен 18.03SC, проверенный по решениям MIT, не ниже 80%.
@@ -386,8 +386,8 @@ stages:
       url: https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/
       by: MIT OpenCourseWare
     scope:
-      en: The Spring 2022 course has readings before each class, weekly problem sets with solutions, studio problems in R, two midterm exams and a final, with exam solutions. MIT lists 18.02 as its prerequisite and gives no hours figure for it, so the 150 hours here are an AB:E estimate.
-      ru: Курс весны 2022 года включает чтение перед каждым занятием, еженедельные задания с решениями, практические задачи на R, два промежуточных экзамена и итоговый, с решениями экзаменов. По правилам MIT курс идет после 18.02; MIT не указывает для него число часов, поэтому 150 часов здесь - оценка AB:E.
+      en: Take 18.05 from Spring 2022. It has readings before each class, weekly problem sets with solutions, studio problems in R, two midterm exams and a final, with exam solutions. MIT requires 18.02 before it. MIT gives no hours figure for this course, so the 150 hours are an AB:E estimate.
+      ru: Пройдите курс 18.05 весны 2022 года. В нем чтение перед каждым занятием, еженедельные задания с решениями, практические задачи на R, два промежуточных экзамена и итоговый, с решениями экзаменов. По правилам MIT перед ним нужно пройти 18.02. MIT не указывает для курса число часов, поэтому 150 часов здесь - оценка AB:E.
     exit:
       en: The final exam, graded with MIT's solutions at 80% or higher.
       ru: Итоговый экзамен, проверенный по решениям MIT, не ниже 80%.
