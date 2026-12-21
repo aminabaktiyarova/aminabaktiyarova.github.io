@@ -1,13 +1,13 @@
 ---
 title: "Recommendation Letter Toolkit"
-description: "A 30-page guide to the one part of the application someone else writes: what to ask a teacher for, what to give them, and how the letter is submitted."
+description: "30 pages. What to ask a teacher for. What to give them. How the letter is submitted. Templates and a full example."
 area: Admissions
 stage: Cross
 order: 7
 cover_title: "The Recommendation Letter Toolkit"
 cover_sub: "Asking for, preparing and submitting recommendation letters"
-lead: "A 30-page guide to the one part of the application someone else writes: what to ask a teacher for, what to give them, and how the letter is submitted."
-text: "30 pages on the part of the application your teachers write, with templates and a full example letter."
+lead: "30 pages. What to ask a teacher for. What to give them. How the letter is submitted. Templates and a full example."
+text: "30 pages. What to ask a teacher for. What to give them. How the letter is submitted. Templates and a full example."
 pages: 30
 language: English
 audience: "High school students applying to bachelor's programs in the United States"

@@ -1,19 +1,15 @@
 {%- comment -%}
-  The product cover, drawn in CSS. include.p is the product's English file
-  in _products/. Its fields stage, cover_title, cover_sub, cover_lang,
-  cycle and pages fill the cover.
+  The product cover: a drawing with the title over it. include.p is the
+  product's English file in _products/. cover-art.html holds the drawings.
 {%- endcomment -%}
 {%- assign c = include.p -%}
-{%- assign letter = c.stage | slice: 0 -%}
-<div class="cover"{% if c.cover_lang %} lang="{{ c.cover_lang }}"{% endif %} aria-hidden="true">
-  <div class="cover-field">
-    <span class="cover-stage"><span class="cover-letter">{{ letter }}</span><span class="cover-word">{{ c.stage }}</span></span>
-    {% include abc-wordmark.html hidden=true %}
-  </div>
+{%- assign slug = c.url | split: "/" | last -%}
+<div class="cover {{ slug }}"{% if c.cover_lang %} lang="{{ c.cover_lang }}"{% endif %} aria-hidden="true">
+  {% include cover-art.html slug=slug %}
   <div class="cover-body">
     <p class="cover-title">{{ c.cover_title }}</p>
     <p class="cover-sub">{{ c.cover_sub }}</p>
     <span class="cover-rule"></span>
-    <p class="cover-meta"><span>Amina Baktiyarova</span><span>PDF · {{ c.pages }} {% if c.cover_lang == "ru" %}{% include pages-ru.html n=c.pages %}{% else %}pages{% endif %}</span></p>
   </div>
+  <span class="cover-mark">{% include abc-wordmark.html hidden=true %}</span>
 </div>

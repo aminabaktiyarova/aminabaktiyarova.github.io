@@ -3,110 +3,109 @@ layout: default
 lang: ru
 title: AB:C
 description: >-
-  AB:C готовит к поступлению в зарубежные университеты и к исследовательской работе за рубежом: выбор пути, экзамены, языки, исследования, подача документов, финансирование и переезд.
+  План поступления в зарубежный университет. Укажите уровень английского, степень и год начала. План покажет дату IELTS и дедлайны.
 nav: abc
+skin: ab
 permalink: /ru/abc/
 ---
-  <div class="wrap top">
-    <h1 class="brand">{% include abc-wordmark.html %}</h1>
-    <p class="tagline">Achievement Begins with Courage</p>
-    <p class="lede">AB:C готовит к поступлению в зарубежные университеты и к исследовательской работе за рубежом: выбор пути, экзамены, языки, исследования, подача документов, финансирование и переезд.</p>
-    <p class="creds">Академические программы Stanford University, University of Massachusetts и Johns Hopkins University на полном гранте; IELTS 8,5; сертификат TESOL, Arizona State University; менторство абитуриентов с 2021 года.</p>
-    <p class="actions"><a class="btn solid" href="{{ '/ru/shop/' | relative_url }}">Услуги и цены</a><a class="btn" href="{{ site.telegram_direct }}">Написать мне в Telegram</a></p>
-  </div>
-
-  <div class="wrap">
-
-    <section id="what">
-      <h2>Aim, Build, Cross</h2>
-      <p class="intro">Три этапа названы по буквам AB:C.</p>
-      <ol class="path stages">
-        <li>
-          <h3>Aim</h3>
-          <p>Специальность, страны, программы и будущая карьера с учетом текущего профиля ученика и план с конкретными датами.</p>
-        </li>
-        <li>
-          <h3>Build</h3>
-          <p>Вступительные и языковые экзамены, например SAT, ACT, GRE, IELTS и TOEFL, другие языки, исследовательские проекты и портфолио.</p>
-        </li>
-        <li>
-          <h3>Cross</h3>
-          <p>Список университетов, эссе, рекомендательные письма, гранты, виза и первый год за рубежом.</p>
-        </li>
-      </ol>
-      <p class="also">Школы, языковые центры и компании могут заказать <a href="{{ '/ru/shop/schools/' | relative_url }}">семинары, аудит и разработку учебных программ</a>.</p>
-    </section>
-
-    <section id="how">
-      <h2>Порядок работы</h2>
-      <ol class="path">
-        <li>
-          <h3>Первый шаг</h3>
-          <p>IELTS diagnostic consultation, IELTS mock test analysis или Admissions consultation с оплатой при записи.</p>
-        </li>
-        <li>
-          <h3>Заметки и план</h3>
-          <p>Письменные заметки или итоги встречи вместе с планом приходят до конца следующего рабочего дня.</p>
-        </li>
-        <li>
-          <h3>Следующий шаг</h3>
-          <p>Дальше можно выбрать программу IELTS на 4 недели, менторство по поступлению, разовую проверку или самостоятельную работу по плану, который составлен для занятий без преподавателя.</p>
-        </li>
-        <li>
-          <h3>Портал</h3>
-          <p>План, дедлайны, документы, результаты и комментарии собраны на одной общей странице для ученика и родителей, и доступ к ней остается у ученика после окончания работы.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="expect">
-      <h2>Объем работы</h2>
-      <div class="pair">
-        <div>
-          <h3>Входит</h3>
-          <ul class="ticks">
-            <li>Письменные комментарии к каждому проверенному заданию и документу</li>
-            <li>Письменная инструкция после каждого урока, звонка и проверенного задания</li>
-            <li>План, который обновляется каждую неделю</li>
-            <li>Ответ на сообщения до конца следующего рабочего дня</li>
-            <li>Общий портал, который остается у ученика после окончания работы</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Не входит</h3>
-          <ul class="crosses">
-            <li>Гарантия балла или поступления</li>
-            <li>Эссе, письма или анкеты, написанные за ученика</li>
-            <li>Подача документов или вход в аккаунты ученика</li>
-            <li>Юридические и визовые услуги</li>
-            <li>Оплата сборов, переводов или апостиля за ученика</li>
-          </ul>
-        </div>
+<div class="ab-hero">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="ab-in">
+    <h1>Академическая карьера за рубежом</h1>
+    <form class="ab-ask" id="ask" aria-label="План поступления">
+      <div class="ab-fields"><div><span>Английский сейчас</span><span class="pick"><select id="now" aria-label="Английский сейчас"><option value="0">почти с нуля</option><option value="200">A2</option><option value="400" selected>B1</option><option value="600">B2</option><option value="800">C1</option></select></span></div><div><span>Нужен IELTS</span><span class="pick"><select id="band" aria-label="Нужный балл IELTS"><option value="6.0">6,0</option><option value="6.5">6,5</option><option value="7.0" selected>7,0</option><option value="7.5">7,5</option></select></span></div><div><span>Степень</span><span class="pick"><select id="degree" aria-label="Степень"><option value="ba" selected>бакалавриат</option><option value="ma">магистратура или PhD с финансированием</option></select></span></div><div><span>Страна</span><span class="pick"><select id="where" aria-label="Страна"><option value="us" selected>США</option><option value="uk">Великобритания</option></select></span></div><div><span>Начало, осень</span><span class="pick"><select id="year" aria-label="Год начала"></select></span></div></div>
+      <div class="ab-hours">
+        <label for="hours">Занятия английским: <output id="hoursOut" for="hours">10 часов в неделю</output></label>
+        <input type="range" id="hours" min="3" max="25" value="10">
       </div>
-    </section>
-
-    <section id="rules">
-      <h2>Часы работы и правила</h2>
-      <dl class="terms">
-        <dt>Часы работы</dt>
-        <dd>Со вторника по субботу, с 13:00 до 21:00 по времени Астаны (UTC+5). На сообщение, отправленное в другое время, ответ приходит в следующий рабочий день.</dd>
-        <dt>Запись</dt>
-        <dd>Урок или звонок бронируется не позднее чем за 24 часа. Перенос возможен не позднее чем за 6 часов, а занятие, пропущенное без предупреждения, считается проведенным.</dd>
-        <dt>Оплата</dt>
-        <dd>В Казахстане оплата принимается в тенге через Kaspi, в других странах в евро через Tribute. Первые шаги и проверки оплачиваются при записи, программы и менторство до начала периода.</dd>
-        <dt>Пауза</dt>
-        <dd>Любую услугу можно приостановить в любой момент. Неиспользованные дни оплаченного периода действуют еще 4 недели, а портал остается открытым.</dd>
-        <dt>Возврат</dt>
-        <dd>После начала оплаченного периода деньги за него не возвращаются. Если первый урок или звонок первого периода покажет, что формат не подходит, стоимость возвращается за вычетом уже отработанных часов.</dd>
-        <dt>Что нужно от ученика</dt>
-        <dd>На менторство нужно от 5 до 10 часов в неделю, на программы IELTS больше, а на сообщения ученик отвечает в течение 1 рабочего дня. Эссе и письма ученик пишет сам.</dd>
-        <dt>Конфиденциальность</dt>
-        <dd>Данные ученика не передаются третьим лицам. Пример из работы ученика появляется в публичных материалах только с его согласия на этот пример.</dd>
-      </dl>
-    </section>
-
-    <div class="end">
-      <p class="actions"><a class="btn solid" href="{{ '/ru/shop/' | relative_url }}">Услуги и цены</a><a class="btn" href="{{ site.telegram_direct }}">Написать мне в Telegram</a></p>
-    </div>
-
+    </form>
   </div>
+  <div class="ab-in ab-foot">
+    <dl class="ab-read" id="read" role="status"></dl>
+    <button type="button" class="ab-fix" id="fix" hidden></button>
+  </div>
+</div>
+
+{% include planner.html %}
+
+<div class="ab-start" id="how">
+  <div class="ab-in">
+    <h2>Начните с одного звонка или одного теста</h2>
+    <ul class="tickets">
+      <li><a href="{{ site.data.shop.admissions_first[0].tribute }}">
+        <span class="k">Куда поступать</span>
+        <span class="n">{{ site.data.shop.admissions_first[0].name }}</span>
+        <span class="t">Звонок на 90 минут. Университеты, профиль, бюджет, финансирование, даты.</span>
+        <span class="p">{{ site.data.shop.admissions_first[0].eur }} EUR<small>{{ site.data.shop.admissions_first[0].kzt | replace: ",", "&nbsp;" }} KZT</small></span>
+      </a></li>
+      <li><a href="{{ site.data.shop.ielts_first[0].tribute }}">
+        <span class="k">IELTS с нуля</span>
+        <span class="n">{{ site.data.shop.ielts_first[0].name }}</span>
+        <span class="t">Звонок на 90 минут. Простые задания, решаем вслух.</span>
+        <span class="p">{{ site.data.shop.ielts_first[0].eur }} EUR<small>{{ site.data.shop.ielts_first[0].kzt | replace: ",", "&nbsp;" }} KZT</small></span>
+      </a></li>
+      <li><a href="{{ site.data.shop.ielts_first[1].tribute }}">
+        <span class="k">Формат уже знаком</span>
+        <span class="n">{{ site.data.shop.ielts_first[1].name }}</span>
+        <span class="t">Полный пробный тест Academic дома. Результат по каждой части.</span>
+        <span class="p">{{ site.data.shop.ielts_first[1].eur }} EUR<small>{{ site.data.shop.ielts_first[1].kzt | replace: ",", "&nbsp;" }} KZT</small></span>
+      </a></li>
+    </ul>
+    <p>Письменные заметки и план приходят до конца следующего рабочего дня. По плану можно заниматься самостоятельно. Можно продолжить: <a href="{{ '/ru/shop/ielts/' | relative_url }}">занятия IELTS</a> или <a href="{{ '/ru/shop/admissions/' | relative_url }}">менторство по поступлению</a>. В Казахстане оплата через Kaspi. За реквизитами <a href="{{ site.telegram_direct }}">напишите мне в Telegram</a>.</p>
+  </div>
+</div>
+
+<div class="ab-proof">
+  <div class="ab-in">
+    <h2>Амина Бактиярова</h2>
+    <p>Ментор по поступлению и исследованиям с 2021 года. Сертификат TESOL, Arizona State University. <a href="{{ '/ru/blog/2026/how-i-learned-english/' | relative_url }}">Как я выучила английский до C2</a></p>
+    <ol class="ab-line">
+      <li><b>2016</b><span>Летние курсы английского перед 7 классом</span></li>
+      <li><b>2019</b><span>Академическая программа Stanford University. Полный грант.</span></li>
+      <li><b>2020</b><span>Академическая программа University of Massachusetts. Полный грант.</span></li>
+      <li><b>2021</b><span>Академическая программа Johns Hopkins University. Полный грант. IELTS 8,0.</span></li>
+      <li><b>2023</b><span>IELTS 8,5. Reading, Listening, Speaking: по 9,0.</span></li>
+    </ol>
+  </div>
+</div>
+
+<div class="ab-scope" id="expect">
+  <div class="ab-in">
+    <div>
+      <h2>Входит</h2>
+      <ul>
+        <li>Письменные комментарии к каждому проверенному заданию и документу</li>
+        <li>Одна письменная инструкция после каждого урока, звонка и проверенного задания</li>
+        <li>План, обновляется каждую неделю</li>
+        <li>Ответ на сообщения до конца следующего рабочего дня</li>
+        <li>Общая страница для ученика и родителей. Она остается открытой после окончания работы.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Не входит</h2>
+      <ul>
+        <li>Гарантия балла или поступления</li>
+        <li>Эссе, письма или анкеты, написанные за ученика</li>
+        <li>Подача документов или вход в аккаунты ученика</li>
+        <li>Юридические и визовые услуги</li>
+        <li>Оплата сборов, переводов или апостиля за ученика</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="ab-rules" id="rules">
+  <div class="ab-in">
+    <h2>Часы работы и правила</h2>
+    <div>
+      <details open><summary>Часы работы</summary><p>Со вторника по субботу, с 13:00 до 21:00 по времени Астаны (UTC+5). На сообщения в другое время ответ приходит в следующий рабочий день.</p></details>
+      <details><summary>Запись</summary><p>Урок или звонок нужно забронировать минимум за 24 часа. Перенести можно минимум за 6 часов. Пропуск без предупреждения считается проведенным занятием.</p></details>
+      <details><summary>Оплата</summary><p>В Казахстане: в тенге через Kaspi. В других странах: в евро через Tribute. Первые шаги и проверки оплачиваются при записи. Программы и менторство оплачиваются до начала периода.</p></details>
+      <details><summary>Пауза</summary><p>Любую услугу можно приостановить в любой момент. Неиспользованные оплаченные дни действуют еще 4 недели. Портал остается открытым.</p></details>
+      <details><summary>Возврат</summary><p>После начала оплаченного периода деньги не возвращаются. Есть одно исключение: первый урок или звонок первого периода показал, что формат не подходит. Тогда возвращается стоимость за вычетом отработанных часов.</p></details>
+      <details><summary>Что нужно от ученика</summary><p>Менторство занимает от 5 до 10 часов в неделю. Программы IELTS занимают больше. На сообщения нужно отвечать в течение 1 рабочего дня. Эссе и письма ученик пишет сам.</p></details>
+      <details><summary>Конфиденциальность</summary><p>Данные ученика не передаются третьим лицам. Пример из работы ученика публикуется только с его согласия на этот пример.</p></details>
+      <p class="ab-small">Школам и компаниям: <a href="{{ '/ru/shop/schools/' | relative_url }}">семинары и аудит учебных программ</a>.</p>
+    </div>
+  </div>
+</div>

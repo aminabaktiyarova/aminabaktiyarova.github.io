@@ -2,8 +2,9 @@
 layout: default
 title: Admissions mentorship
 description: >-
-  Admissions consultation, mentorship for one or four weeks, and essay and application set reviews for universities abroad, with prices in euros and tenge.
+  Admissions consultation, 4-week mentorship, essay and application reviews. Prices in euros and tenge.
 nav: shop
+skin: ab
 permalink: /shop/admissions/
 ---
 {%- assign shop = site.data.shop -%}
@@ -15,7 +16,7 @@ permalink: /shop/admissions/
   <div class="wrap">
     <section>
       <h2>Start here</h2>
-      <p class="intro">Every mentorship begins with this consultation.</p>
+      <p class="intro">Every mentorship starts with this consultation.</p>
       <ul class="offers">
         {%- for o in shop.admissions_first %}
         {% include shop-row.html item=o %}
@@ -25,19 +26,19 @@ permalink: /shop/admissions/
 
     <section>
       <h2>Mentorship</h2>
-      <p class="intro">Mentorship covers the program list, applications, documents and the first weeks after arrival.</p>
+      <p class="intro">From the program list to the first weeks after arrival.</p>
       <ul class="offers">
         {%- for o in shop.admissions_mentorship %}
         {% include shop-row.html item=o kind="mentorship" %}
         {%- endfor %}
       </ul>
       <ul class="covers">
-        <li><h4>Strategy</h4><p>Profile assessment, a shortlist of programs for your budget and grades, requirements checked on each university's own pages, scholarships.</p></li>
-        <li><h4>Applications</h4><p>Essays and motivation letters over several rounds of edits, a CV, recommendation letters, interviews, application portals.</p></li>
-        <li><h4>Documents and exams</h4><p>A document list for each program, the order of translation, notarization and apostille, and language exam strategy.</p></li>
-        <li><h4>After an offer</h4><p>Offers compared by total cost, the visa steps and timeline, housing, and the first weeks after arrival.</p></li>
+        <li><h4>Strategy</h4><p>Profile assessment. A shortlist for your budget and grades. Requirements checked on each university's website. Scholarships.</p></li>
+        <li><h4>Applications</h4><p>Essays and motivation letters, several rounds of comments. CV. Recommendation letters. Interviews. Application portals.</p></li>
+        <li><h4>Documents and exams</h4><p>A document list for each program. The order of translation, notarization and apostille. A plan for language exams.</p></li>
+        <li><h4>After an offer</h4><p>Offers compared by total cost. Visa steps and dates. Housing. The first weeks after arrival.</p></li>
       </ul>
-      <p class="after">Both lengths include a weekly plan, a dated plan to enrollment, a shared portal for the student and the parents, the <a href="{{ '/shop/essay-toolkit/' | relative_url }}">Essay Toolkit</a> and the <a href="{{ '/shop/recommendation-letter-toolkit/' | relative_url }}">Recommendation Letter Toolkit</a>. Exclusions are listed on the <a href="{{ '/abc/' | relative_url }}#expect">AB:C page</a>.</p>
+      <p class="after">Also included: a plan for every week, a dated plan to enrollment, a shared portal for the student and the parents, the <a href="{{ '/shop/essay-toolkit/' | relative_url }}">Essay Toolkit</a> and the <a href="{{ '/shop/recommendation-letter-toolkit/' | relative_url }}">Recommendation Letter Toolkit</a>. What is not included: see the <a href="{{ '/abc/' | relative_url }}#expect">AB:C page</a>.</p>
     </section>
 
     <section>

@@ -1,13 +1,13 @@
 ---
 title: "IELTS Vocabulary and Grammar Handbook"
-description: "A 59-page handbook on the grammar and vocabulary that Band 7 and 8 answers are built on."
+description: "59 pages. The grammar and vocabulary of Band 7 and 8 answers. Starts with a 10-minute diagnostic."
 area: IELTS
 stage: Build
 order: 5
 cover_title: "The IELTS Vocabulary and Grammar Handbook"
 cover_sub: "Lexical Resource and Grammatical Range"
-lead: "A 59-page handbook on the grammar and vocabulary that Band 7 and 8 answers are built on."
-text: "The grammar and vocabulary the other four handbooks assume, starting with a ten-minute diagnostic."
+lead: "59 pages. The grammar and vocabulary of Band 7 and 8 answers. Starts with a 10-minute diagnostic."
+text: "59 pages. The grammar and vocabulary of Band 7 and 8 answers. Starts with a 10-minute diagnostic."
 pages: 59
 language: English
 eur: "15"

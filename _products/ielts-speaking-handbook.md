@@ -1,13 +1,13 @@
 ---
 title: "IELTS Speaking Handbook"
-description: "A 52-page handbook on IELTS Speaking: the four criteria as an examiner hears them, a method for each part, and sixty task cards, by a teacher with 9.0 in Speaking."
+description: "52 pages. The 4 marking criteria. Model answers at Band 6, 7 and 8. 60 task cards."
 area: IELTS
 stage: Build
 order: 4
 cover_title: "The IELTS Speaking Handbook"
 cover_sub: "Parts 1, 2 and 3, with sixty task cards"
-lead: "A 52-page handbook on IELTS Speaking: the four criteria as an examiner hears them, a method for each part, and sixty task cards, by a teacher with 9.0 in Speaking."
-text: "The four criteria as an examiner hears them, model answers at Band 6, 7 and 8, and sixty task cards."
+lead: "52 pages. The 4 marking criteria. Model answers at Band 6, 7 and 8. 60 task cards."
+text: "52 pages. The 4 marking criteria. Model answers at Band 6, 7 and 8. 60 task cards."
 pages: 52
 language: English
 test: "IELTS Academic and General Training"

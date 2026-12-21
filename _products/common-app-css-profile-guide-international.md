@@ -1,13 +1,13 @@
 ---
 title: "Common App and CSS Profile Guide (International)"
-description: "A 19-page guide to every section of the Common App and the CSS Profile for students applying to US colleges from outside the US, checked for the 2026-27 cycle."
+description: "19 pages, in English. Every section of the Common App and the CSS Profile. For students outside the US. 2026-27 cycle."
 area: Admissions
 stage: Cross
 order: 8
 cover_title: "Common App and CSS Profile Guide for International Applicants"
 cover_sub: "Application cycle 2026-27, entry fall 2027"
-lead: "A 19-page guide to every section of the Common App and the CSS Profile for students applying to US colleges from outside the US, checked for the 2026-27 cycle."
-text: "Every section of the Common App and the CSS Profile for applicants finishing school outside the US, checked for the 2026-27 cycle. In English, 19 pages."
+lead: "19 pages, in English. Every section of the Common App and the CSS Profile. For students outside the US. 2026-27 cycle."
+text: "19 pages, in English. Every section of the Common App and the CSS Profile. For students outside the US. 2026-27 cycle."
 pages: 19
 language: English
 audience: "Students who finish school outside the US and apply to US colleges for need-based aid"

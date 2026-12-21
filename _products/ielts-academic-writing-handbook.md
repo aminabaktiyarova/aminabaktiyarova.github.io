@@ -1,13 +1,13 @@
 ---
 title: "IELTS Academic Writing Handbook"
-description: "A 79-page handbook on how examiners mark IELTS Academic Writing and how to write both tasks at Band 7 and above."
+description: "79 pages. How examiners mark. A method for Task 1. A method for all 5 Task 2 types. Model answers."
 area: IELTS
 stage: Build
 order: 3
 cover_title: "The IELTS Academic Writing Handbook"
 cover_sub: "Task 1 and Task 2 as examiners mark them"
-lead: "A 79-page handbook on how examiners mark IELTS Academic Writing and how to write both tasks at Band 7 and above."
-text: "How the band is calculated, a method for Task 1 and all five Task 2 types, and annotated model answers."
+lead: "79 pages. How examiners mark. A method for Task 1. A method for all 5 Task 2 types. Model answers."
+text: "79 pages. How examiners mark. A method for Task 1. A method for all 5 Task 2 types. Model answers."
 pages: 79
 language: English
 test: "IELTS Academic"

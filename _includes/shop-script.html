@@ -1,7 +1,7 @@
 <script>
 (function () {
   // Links to the old one-page Shop (/shop/#ielts and so on) open the page that now holds those services.
-  var go = { aim: 'admissions/', admissions: 'admissions/', ielts: 'ielts/', sat: 'sat/', schools: 'schools/' };
+  var go = { aim: 'admissions/', admissions: 'admissions/', ielts: 'ielts/', schools: 'schools/' };
   var hash = location.hash.replace('#', '');
   if (go[hash]) { location.replace('{{ include.base }}/shop/' + go[hash]); return; }
 

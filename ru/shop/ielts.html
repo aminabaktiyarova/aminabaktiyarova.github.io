@@ -5,6 +5,7 @@ title: Занятия IELTS
 description: >-
   Консультация и разбор пробного теста IELTS, программы индивидуальных онлайн-уроков на 4 недели и проверка заданий Writing с ценами в евро и тенге.
 nav: shop
+skin: ab
 permalink: /ru/shop/ielts/
 ---
 {%- assign shop = site.data.shop -%}
@@ -16,7 +17,7 @@ permalink: /ru/shop/ielts/
   <div class="wrap">
     <section>
       <h2>Первые шаги</h2>
-      <p class="intro">Каждый новый ученик IELTS начинает с одного из этих двух вариантов, потому что уроки планируются только после того, как определен уровень.</p>
+      <p class="intro">Каждый новый ученик IELTS начинает с одного из этих двух вариантов.</p>
       <ul class="offers">
         {%- for o in shop.ielts_first %}
         {% include shop-row.html item=o %}
@@ -26,7 +27,7 @@ permalink: /ru/shop/ielts/
 
     <section>
       <h2>Программы на 4 недели</h2>
-      <p class="intro">Каждый урок длится 1,5 часа и проходит онлайн, а подходящую программу определяет первый шаг.</p>
+      <p class="intro">Уроки проходят онлайн. Каждый урок длится 1,5 часа. Первый шаг показывает, какая программа подходит.</p>
       <ul class="offers">
         {%- for o in shop.ielts_packages %}
         {% include shop-row.html item=o kind="package" %}

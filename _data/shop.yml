@@ -14,26 +14,26 @@
 
 ielts_first:
   - name: IELTS diagnostic consultation
-    text: A 90-minute call for students new to IELTS, working through beginner tasks out loud. Notes and a rough plan follow by the end of the next working day.
-    text_ru: Звонок на 90 минут для тех, кто только начинает готовиться к IELTS, с разбором заданий начального уровня вслух. Заметки и примерный план подготовки приходят до конца следующего рабочего дня.
+    text: "A 90-minute call. For students new to IELTS. You do beginner tasks out loud. You get notes and a rough plan by the end of the next working day."
+    text_ru: "Звонок на 90 минут. Для тех, кто только начинает готовиться к IELTS. Простые задания решаем вслух. Заметки и примерный план приходят до конца следующего рабочего дня."
     eur: "33"
     kzt: "17,000"
     tribute: "https://t.me/tribute/app?startapp=pI9z"
   - name: IELTS mock test analysis
-    text: A full Academic mock test taken at home, for students who know the format. Results for each section and a study plan follow by the end of the next working day.
-    text_ru: Полный пробный тест Academic дома для тех, кто уже знаком с форматом. Результаты по каждой части и план подготовки приходят до конца следующего рабочего дня.
+    text: "A full Academic mock test at home. For students who know the format. You get results for each section and a study plan by the end of the next working day."
+    text_ru: "Полный пробный тест Academic дома. Для тех, кто знает формат. Результаты по каждой части и план подготовки приходят до конца следующего рабочего дня."
     eur: "40"
     kzt: "20,500"
     tribute: "https://t.me/tribute/app?startapp=pI9C"
 
 ielts_packages:
   - name: Intensive
-    suits: A gap of 1.0 band or more, or an exam within 8 weeks
+    suits: "You need 1.0 band or more. Or your exam is within 8 weeks."
     lessons: 16, four a week
     mocks: 8, two a week
     writing: None
     voice: None
-    suits_ru: Нужно поднять балл на 1,0 и больше или сдать экзамен в ближайшие 8 недель
+    suits_ru: "Нужно поднять балл на 1,0 и больше. Или экзамен в ближайшие 8 недель."
     lessons_ru: 16, по четыре в неделю
     mocks_ru: 8, по два в неделю
     writing_ru: Нет
@@ -42,12 +42,12 @@ ielts_packages:
     kzt: "357,000"
     tribute: "https://t.me/tribute/app?startapp=pI9K"
   - name: Standard
-    suits: A gap of 0.5 band, with the exam 8 or more weeks away
+    suits: "You need 0.5 band. Your exam is 8 or more weeks away."
     lessons: 8, two a week
     mocks: 8, two a week
     writing: "4"
     voice: Up to 6 a week
-    suits_ru: Нужно поднять балл на 0,5, а до экзамена больше 8 недель
+    suits_ru: "Нужно поднять балл на 0,5. До экзамена 8 недель или больше."
     lessons_ru: 8, по два в неделю
     mocks_ru: 8, по два в неделю
     writing_ru: "4"
@@ -56,12 +56,12 @@ ielts_packages:
     kzt: "270,500"
     tribute: "https://t.me/tribute/app?startapp=pI9N"
   - name: One Skill
-    suits: One skill 1.0 band or more below the other three
+    suits: "One skill is 1.0 band or more below the other three."
     lessons: 4, one a week
     mocks: 2, one every two weeks
     writing: 12, three a week
     voice: None
-    suits_ru: Один навык отстает от трех других на 1,0 балла и больше
+    suits_ru: "Один навык ниже трех других на 1,0 балла и больше."
     lessons_ru: 4, по одному в неделю
     mocks_ru: 2, раз в две недели
     writing_ru: 12, по три в неделю
@@ -70,12 +70,12 @@ ielts_packages:
     kzt: "143,000"
     tribute: "https://t.me/tribute/app?startapp=pI9W"
   - name: Voice Only
-    suits: Speaking practice alongside another course
+    suits: "Speaking practice alongside another course."
     lessons: None
     mocks: None
     writing: None
     voice: Up to 6 a week
-    suits_ru: Практика Speaking в дополнение к другой программе
+    suits_ru: "Практика Speaking в дополнение к другой программе."
     lessons_ru: Нет
     mocks_ru: Нет
     writing_ru: Нет
@@ -86,34 +86,67 @@ ielts_packages:
 
 ielts_reviews:
   - name: IELTS writing task review
-    text: One Task 1 or Task 2 response marked against the four IELTS criteria, with written comments, within 2 working days.
-    text_ru: Проверка одной работы Task 1 или Task 2 по четырем критериям IELTS с письменными комментариями за 2 рабочих дня.
+    text: "One Task 1 or Task 2 text. A band for each of the four IELTS criteria. Written comments. 2 working days."
+    text_ru: "Один текст Task 1 или Task 2. Балл по каждому из четырех критериев IELTS. Письменные комментарии. 2 рабочих дня."
     eur: "10"
     kzt: "5,500"
     tribute: "https://t.me/tribute/app?startapp=pIa5"
 
 admissions_first:
   - name: Admissions consultation
-    text: A 90-minute call on target universities, how an admissions committee will read the profile, budget, funding and timeline. A written summary with next steps follows by the end of the next working day.
-    text_ru: Звонок на 90 минут о выбранных университетах, о том, как приемная комиссия прочтет профиль, о бюджете, финансировании и сроках. Письменные итоги и следующие шаги приходят до конца следующего рабочего дня.
+    text: "A 90-minute call. Target universities, how a committee will read your profile, budget, funding, dates. You get a written summary and next steps by the end of the next working day."
+    text_ru: "Звонок на 90 минут. Выбранные университеты, профиль глазами приемной комиссии, бюджет, финансирование, даты. Письменные итоги и следующие шаги приходят до конца следующего рабочего дня."
     eur: "38"
     kzt: "19,500"
     tribute: "https://t.me/tribute/app?startapp=pI9E"
 
 admissions_mentorship:
   - name: 4 weeks
-    suits: Ongoing support, renewed every 4 weeks
+    suits: "Ongoing support. Renews every 4 weeks."
     calls: Up to 8, booked when needed
     review: Up to 8 hours
     chat: Tuesday to Saturday
     name_ru: 4 недели
-    suits_ru: Постоянное сопровождение с продлением каждые 4 недели
+    suits_ru: "Постоянное сопровождение. Продлевается каждые 4 недели."
     calls_ru: До 8, по необходимости
     review_ru: До 8 часов
     chat_ru: Со вторника по субботу
     eur: "300"
     kzt: "153,000"
     tribute: "https://t.me/tribute/app?startapp=pIaa"
+
+admissions_reviews:
+  - name: Essay or document review
+    text: "One text up to 1,000 words: an essay, a personal statement or a motivation letter. One round of written comments. 2 working days."
+    text_ru: "Один текст до 1 000 слов: эссе, personal statement или мотивационное письмо. Один раунд письменных комментариев. 2 рабочих дня."
+    eur: "15"
+    kzt: "8,000"
+    tribute: "https://t.me/tribute/app?startapp=pIa7"
+  - name: Application set review
+    text: "Up to 5 documents read together. Comments on each document. Comments on the whole set. 3 working days."
+    text_ru: "До 5 документов читаются вместе. Комментарии к каждому документу. Комментарии ко всему комплекту. 3 рабочих дня."
+    eur: "50"
+    kzt: "25,500"
+    tribute: "https://t.me/tribute/app?startapp=pIa8"
+
+schools:
+  - name: Workshop or webinar
+    text: "One session on IELTS or admissions. For staff or students."
+    price: 50 EUR per session hour
+    kzt: 25,500 KZT per session hour
+    text_ru: "Одно занятие по IELTS или поступлению. Для сотрудников или учеников."
+    price_ru: 50 EUR за час занятия
+    kzt_ru: 25&nbsp;500 KZT за час занятия
+  - name: Curriculum audit
+    text: "A review of one IELTS or TESOL course program. You get a written report."
+    price: From 245 EUR
+    kzt: From 125,000 KZT
+    text_ru: "Проверка одной программы IELTS или TESOL. Результат: письменный отчет."
+    price_ru: От 245 EUR
+    kzt_ru: От 125&nbsp;000 KZT
+
+# Sold on request, not shown on the website.
+on_request:
   - name: 1 week
     suits: A deadline week, a single task, or a first week before committing to a month
     calls: Up to 2
@@ -127,52 +160,6 @@ admissions_mentorship:
     eur: "75"
     kzt: "38,500"
     tribute: "https://t.me/tribute/app?startapp=pIab"
-
-admissions_reviews:
-  - name: Essay or document review
-    text: One essay, personal statement, supplemental essay or motivation letter of up to 1,000 words, with one round of written comments, within 2 working days.
-    text_ru: Один раунд письменных комментариев к одному тексту до 1 000 слов, будь то personal statement, supplemental essay или мотивационное письмо, за 2 рабочих дня.
-    eur: "15"
-    kzt: "8,000"
-    tribute: "https://t.me/tribute/app?startapp=pIa7"
-  - name: Application set review
-    text: Up to 5 application documents read as a set, with comments on each one and on how they work together, within 3 working days.
-    text_ru: Чтение до 5 документов для поступления как одного комплекта с комментариями к каждому документу и к комплекту в целом за 3 рабочих дня.
-    eur: "50"
-    kzt: "25,500"
-    tribute: "https://t.me/tribute/app?startapp=pIa8"
-
-schools:
-  - name: Workshop or webinar
-    text: One session for staff or students, on IELTS or admissions.
-    price: 50 EUR per session hour
-    kzt: 25,500 KZT per session hour
-    text_ru: Одно занятие по IELTS или поступлению для сотрудников или учеников.
-    price_ru: 50 EUR за час занятия
-    kzt_ru: 25&nbsp;500 KZT за час занятия
-  - name: Curriculum audit
-    text: A review of one IELTS preparation or TESOL course program, with a written report.
-    price: From 245 EUR
-    kzt: From 125,000 KZT
-    text_ru: Аудит одной программы подготовки к IELTS или программы TESOL с письменным отчетом.
-    price_ru: От 245 EUR
-    kzt_ru: От 125&nbsp;000 KZT
-  - name: Curriculum design or coordination
-    text: A new course or program, or a restructured one, priced after a scoping call.
-    price: 15 to 20 EUR per hour
-    kzt: 8,000 to 10,500 KZT per hour
-    text_ru: Разработка новой учебной программы или переработка существующей. Стоимость определяется после первого звонка.
-    price_ru: От 15 до 20 EUR в час
-    kzt_ru: От 8&nbsp;000 до 10&nbsp;500 KZT в час
-  - name: Partnerships
-    text: Referrals, co-branded content or ongoing collaboration.
-    price: Agreed individually
-    kzt: ""
-    text_ru: Реферальное партнерство, совместные материалы или постоянное сотрудничество.
-    price_ru: По договоренности
-    kzt_ru: ""
-
-other_first:
   - name: SAT, AP or A-Level diagnostic
     text: A 90-minute call and a written report, one per subject. Tutoring after it is quoted per subject.
     text_ru: Звонок на 90 минут и письменный отчет по одному предмету. Стоимость занятий после диагностики рассчитывается отдельно для каждого предмета.

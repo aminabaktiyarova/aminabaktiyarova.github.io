@@ -1,14 +1,14 @@
 ---
 title: "Common App and CSS Profile Guide for Kazakhstan"
-description: "Every section of the Common App and the CSS Profile for students in Kazakhstan at NIS, NIS IB and regular schools, checked for the 2026-27 cycle. In Russian."
+description: "18 pages, in Russian. Every section of the Common App and the CSS Profile. For NIS, NIS IB and regular schools in Kazakhstan. 2026-27 cycle."
 area: Admissions
 stage: Cross
 order: 9
 cover_title: "Common App и CSS Profile по разделам для школьников Казахстана"
 cover_sub: "Приемная кампания 2026-27, поступление осенью 2027 года"
 cover_lang: ru
-lead: "Every section of the Common App and the CSS Profile for students in Kazakhstan at NIS, NIS IB and regular schools, checked for the 2026-27 cycle. In Russian."
-text: "Every section of the Common App and the CSS Profile for students in Kazakhstan at NIS, NIS IB and regular schools, checked for the 2026-27 cycle. In Russian."
+lead: "18 pages, in Russian. Every section of the Common App and the CSS Profile. For NIS, NIS IB and regular schools in Kazakhstan. 2026-27 cycle."
+text: "18 pages, in Russian. Every section of the Common App and the CSS Profile. For NIS, NIS IB and regular schools in Kazakhstan. 2026-27 cycle."
 pages: 18
 language: Russian
 audience: "Students who finish school in Kazakhstan in 2027 and apply to US colleges for financial aid"

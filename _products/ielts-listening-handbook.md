@@ -1,13 +1,13 @@
 ---
 title: "IELTS Listening Handbook"
-description: "A 53-page handbook with a method for every IELTS Listening question type, by a teacher with 9.0 in Listening."
+description: "53 pages. A method for all 13 question types. 4 practice sets. Every answer explained."
 area: IELTS
 stage: Build
 order: 1
 cover_title: "The IELTS Listening Handbook"
 cover_sub: "Method and practice for all four parts"
-lead: "A 53-page handbook with a method for every IELTS Listening question type, by a teacher with 9.0 in Listening."
-text: "A method for each of the thirteen question types, the traps that make a wrong answer sound right, and four practice sets with explained keys."
+lead: "53 pages. A method for all 13 question types. 4 practice sets. Every answer explained."
+text: "53 pages. A method for all 13 question types. 4 practice sets. Every answer explained."
 pages: 53
 language: English
 test: "IELTS Academic and General Training"

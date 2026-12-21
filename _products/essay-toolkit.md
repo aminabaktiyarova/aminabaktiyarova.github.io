@@ -1,13 +1,13 @@
 ---
 title: "Essay Toolkit"
-description: "A 43-page guide to the American-style admissions essay for high school students applying to bachelor's programs abroad, with annotated examples and worksheets."
+description: "43 pages. The American admissions essay for bachelor's applicants. Annotated examples. Worksheets."
 area: Admissions
 stage: Cross
 order: 6
 cover_title: "The Essay Toolkit"
 cover_sub: "Personal statement, supplemental essays and the motivation letter"
-lead: "A 43-page guide to the American-style admissions essay for high school students applying to bachelor's programs abroad, with annotated examples and worksheets."
-text: "43 pages for high school students applying to bachelor's programs abroad, with annotated examples and worksheets."
+lead: "43 pages. The American admissions essay for bachelor's applicants. Annotated examples. Worksheets."
+text: "43 pages. The American admissions essay for bachelor's applicants. Annotated examples. Worksheets."
 pages: 43
 language: English
 audience: "High school students applying to bachelor's programs abroad"

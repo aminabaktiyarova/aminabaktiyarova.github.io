@@ -6,7 +6,7 @@
 title: Amina Baktiyarova
 tagline: Achievement Begins with Courage
 description: >-
-  Independent researcher in biomedical data.
+  Student, mentor and tutor.
 author: Amina Baktiyarova
 
 url: "https://aminabaktiyarova.com"
@@ -59,12 +59,14 @@ defaults:
     values:
       layout: "post"
       nav: "blog"
+      skin: "ab"
   - scope:
       path: ""
       type: "ru_posts"
     values:
       layout: "post"
       nav: "blog"
+      skin: "ab"
       lang: "ru"
   - scope:
       path: ""
@@ -72,12 +74,14 @@ defaults:
     values:
       layout: "product"
       nav: "shop"
+      skin: "ab"
   - scope:
       path: ""
       type: "ru_products"
     values:
       layout: "product"
       nav: "shop"
+      skin: "ab"
       lang: "ru"
 
 exclude:

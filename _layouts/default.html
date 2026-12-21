@@ -4,7 +4,7 @@
 <head>
   {% include head.html %}
 </head>
-<body>
+<body{% if page.skin %} class="{{ page.skin }}"{% endif %}>
 <a class="skip" href="#main">{% if ru %}Перейти к содержанию{% else %}Skip to content{% endif %}</a>
 {% include header.html %}
 <main id="main">
