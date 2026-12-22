@@ -1,0 +1,2 @@
+{%- comment -%} The instant checkout address of include.id, or nothing. Codes are in _data/buy.yml. {%- endcomment -%}
+{%- if site.data.buy.live -%}{%- assign key = site.data.buy.keys[include.id] -%}{%- if key and key != "" -%}https://payhip.com/buy?link={{ key }}{%- endif -%}{%- endif -%}

@@ -48,7 +48,7 @@ rules:
 - en: "Study each topic in the course and in the matching textbook chapter. Check the textbook exercises with the answers in the book."
   ru: "Изучайте каждую тему по курсу и по главе учебника. Сверяйте упражнения учебника с ответами в книге."
 - en: "Put every definition, theorem, formula and corrected mistake into [Anki](https://apps.ankiweb.net/). The method is spaced repetition: you remember material longer when you review it at intervals. A [2006 meta-analysis by Cepeda and colleagues](https://pubmed.ncbi.nlm.nih.gov/16719566/) showed this. Anki is free on computers, Android and the web. The iPhone app is paid. Reviews take about 15 minutes a day. They count toward the step hours."
-  ru: "Заносите каждое определение, теорему, формулу и исправленную ошибку в [Anki](https://apps.ankiweb.net/). Метод называется интервальным повторением: материал запоминается дольше, если повторять его с промежутками. Это показал [метаанализ Cepeda и соавторов 2006 года](https://pubmed.ncbi.nlm.nih.gov/16719566/). Anki бесплатен на компьютере, на Android и в браузере. Приложение для iPhone платное. Повторение занимает около 15 минут в день. Оно входит в часы шага."
+  ru: "Заносите каждое определение, теорему, формулу и исправленную ошибку в [Anki](https://apps.ankiweb.net/). Метод называется интервальным повторением: материал запоминается дольше, если повторять его с промежутками. Это показал [метаанализ Cepeda и соавторов 2006 года](https://pubmed.ncbi.nlm.nih.gov/16719566/). Anki бесплатен на компьютере, на Android и в браузере. Приложение для iPhone платное. Повторение занимает около 15 минут в день. Это время входит в часы шага."
 - en: "Keep a log. Write down the date, the hours, the step and the topic."
   ru: "Ведите журнал. Записывайте дату, часы, шаг и тему."
 stages:
@@ -100,7 +100,7 @@ stages:
       by: Khan Academy
     scope:
       en: "19 units. 203 skills. Start at the first unit you have not mastered."
-      ru: "Разделов: 19. Навыков: 203. Начните с первого раздела, который еще не освоен."
+      ru: "В курсе 19 разделов и 203 навыка. Начните с первого раздела, который еще не освоен."
     exit:
       en: "90% or higher in the Arithmetic course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Arithmetic."
@@ -117,7 +117,7 @@ stages:
       by: OpenStax
     scope:
       en: "15 units. 179 skills. Read the matching chapters of Prealgebra 2e."
-      ru: "Разделов: 15. Навыков: 179. Читайте соответствующие главы Prealgebra 2e."
+      ru: "В курсе 15 разделов и 179 навыков. Читайте соответствующие главы Prealgebra 2e."
     exit:
       en: "90% or higher in the Pre-algebra course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Pre-algebra."
@@ -145,7 +145,7 @@ stages:
       by: OpenStax
     scope:
       en: "17 units. 182 skills. Read the matching chapters of Elementary Algebra 2e."
-      ru: "Разделов: 17. Навыков: 182. Читайте соответствующие главы Elementary Algebra 2e."
+      ru: "В курсе 17 разделов и 182 навыка. Читайте соответствующие главы Elementary Algebra 2e."
     exit:
       en: "90% or higher in the Algebra 1 course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Algebra 1."
@@ -162,7 +162,7 @@ stages:
       by: Khan Academy
     scope:
       en: "Take Basic geometry and measurement first: 14 units, 127 skills. Then take High school geometry: 9 units, 90 skills."
-      ru: "Сначала пройдите Basic geometry and measurement: 14 разделов, 127 навыков. Затем High school geometry: 9 разделов, 90 навыков."
+      ru: "Сначала пройдите Basic geometry and measurement (14 разделов, 127 навыков), затем High school geometry (9 разделов, 90 навыков)."
     exit:
       en: "90% or higher in both course challenges."
       ru: "Не ниже 90% в итоговых тестах обоих курсов."
@@ -179,7 +179,7 @@ stages:
       by: OpenStax
     scope:
       en: "12 units. 113 skills. Read the matching chapters of Intermediate Algebra 2e."
-      ru: "Разделов: 12. Навыков: 113. Читайте соответствующие главы Intermediate Algebra 2e."
+      ru: "В курсе 12 разделов и 113 навыков. Читайте соответствующие главы Intermediate Algebra 2e."
     exit:
       en: "90% or higher in the Algebra 2 course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Algebra 2."
@@ -207,7 +207,7 @@ stages:
       by: OpenStax
     scope:
       en: "4 units. 36 skills. Read the trigonometry chapters of Algebra and Trigonometry 2e."
-      ru: "Разделов: 4. Навыков: 36. Читайте главы о тригонометрии в Algebra and Trigonometry 2e."
+      ru: "В курсе 4 раздела и 36 навыков. Читайте главы о тригонометрии в Algebra and Trigonometry 2e."
     exit:
       en: "90% or higher in the Trigonometry course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Trigonometry."
@@ -224,7 +224,7 @@ stages:
       by: OpenStax
     scope:
       en: "10 units. 131 skills. Read the matching chapters of Precalculus 2e."
-      ru: "Разделов: 10. Навыков: 131. Читайте соответствующие главы Precalculus 2e."
+      ru: "В курсе 10 разделов и 131 навык. Читайте соответствующие главы Precalculus 2e."
     exit:
       en: "90% or higher in the Precalculus course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Precalculus."
@@ -241,7 +241,7 @@ stages:
       by: OpenStax
     scope:
       en: "16 units. 152 skills. Read the matching chapters of Introductory Statistics 2e."
-      ru: "Разделов: 16. Навыков: 152. Читайте соответствующие главы Introductory Statistics 2e."
+      ru: "В курсе 16 разделов и 152 навыка. Читайте соответствующие главы Introductory Statistics 2e."
     exit:
       en: "90% or higher in the Statistics and probability course challenge."
       ru: "Не ниже 90% в итоговом тесте курса Statistics and probability."
@@ -255,7 +255,7 @@ stages:
     ru: Итоговые экзамены 18.01SC и 18.02SC не ниже 80%
   intro:
     en: "Derivatives, integrals and series in one variable. Then several variables. From this stage on, the tests are MIT final exams. MIT publishes the solutions."
-    ru: "Производные, интегралы и ряды функций одной переменной. Затем функции нескольких переменных. С этого этапа тесты: итоговые экзамены MIT. Решения публикует MIT."
+    ru: "Производные, интегралы и ряды функций одной переменной. Затем функции нескольких переменных. Начиная с этого этапа, тестами служат итоговые экзамены MIT с решениями от MIT."
   steps:
   - name:
       en: Single-variable calculus
@@ -278,7 +278,7 @@ stages:
       ru: "Сначала посмотрите Essence of Calculus. Там производные, интегралы и пределы показаны наглядно. Затем пройдите 18.01SC. MIT сделал этот курс для самостоятельной учебы. В нем 5 разделов: дифференцирование, его применения, определенный интеграл, методы интегрирования, бесконечные ряды и пределы. Нужны школьная алгебра и тригонометрия из этапов 2 и 3. Дополнительные упражнения берите из Calculus Volumes 1 и 2."
     exit:
       en: "80% or higher in the 18.01SC final exam. Time: 3 hours, as MIT advises. Grade it with MIT's solutions."
-      ru: "Не ниже 80% на итоговом экзамене 18.01SC. Время: 3 часа, как советует MIT. Проверяйте по решениям MIT."
+      ru: "Не ниже 80% на итоговом экзамене 18.01SC. На экзамен отводится 3 часа, как советует MIT. Проверяйте по решениям MIT."
     hours: 150
   - name:
       en: Multivariable calculus
@@ -295,7 +295,7 @@ stages:
       ru: "Пройдите 18.02SC. В нем 4 раздела: векторы и матрицы, частные производные, двойные и криволинейные интегралы на плоскости, тройные и поверхностные интегралы в пространстве. Дополнительные упражнения берите из Calculus Volume 3."
     exit:
       en: "80% or higher in the 18.02SC final exam. Time: 3 hours. Grade it with MIT's solutions."
-      ru: "Не ниже 80% на итоговом экзамене 18.02SC. Время: 3 часа. Проверяйте по решениям MIT."
+      ru: "Не ниже 80% на итоговом экзамене 18.02SC. На экзамен отводится 3 часа. Проверяйте по решениям MIT."
     hours: 150
 - n: 5
   title:
@@ -320,7 +320,7 @@ stages:
       by: MIT OpenCourseWare
     scope:
       en: "Watch Essence of Linear Algebra first. Then take 18.06SC with Gilbert Strang. It has 3 units. Unit 1: Ax = b and the four subspaces. Unit 2: least squares, determinants and eigenvalues. Unit 3: positive definite matrices and applications. Each unit ends with an exam. The suggested readings are from Strang's Introduction to Linear Algebra. That book is paid."
-      ru: "Сначала посмотрите Essence of Linear Algebra. Затем пройдите 18.06SC, лектор Гилберт Стрэнг. В нем 3 раздела. Раздел 1: Ax = b и четыре подпространства. Раздел 2: метод наименьших квадратов, определители, собственные значения. Раздел 3: положительно определенные матрицы и приложения. Каждый раздел заканчивается экзаменом. Чтение к курсу взято из Introduction to Linear Algebra Стрэнга. Эта книга платная."
+      ru: "Сначала посмотрите Essence of Linear Algebra. Затем пройдите 18.06SC, лектор Гилберт Стрэнг. В нем 3 раздела. Раздел 1: Ax = b и четыре подпространства. Раздел 2: метод наименьших квадратов, определители, собственные значения. Раздел 3: положительно определенные матрицы и приложения. Каждый раздел заканчивается экзаменом. Материалы для чтения к курсу взяты из книги Стрэнга Introduction to Linear Algebra. Эта книга платная."
     exit:
       en: "80% or higher in the 18.06SC final exam. Grade it with MIT's solutions."
       ru: "Не ниже 80% на итоговом экзамене 18.06SC. Проверяйте по решениям MIT."
@@ -334,7 +334,7 @@ stages:
       by: Richard Hammack
     scope:
       en: "Work through chapters 1 to 12 of Book of Proof, third edition. Topics: sets, logic, counting, direct and contrapositive proof, contradiction, non-conditional statements, proofs with sets, disproof, induction, relations, functions. The PDF is free. The paperback costs US$28.18."
-      ru: "Пройдите главы 1-12 книги Book of Proof, третье издание. Темы: множества, логика, подсчет, прямое доказательство и доказательство через контрапозицию, от противного, неусловные утверждения, доказательства с множествами, опровержение, индукция, отношения, функции. PDF бесплатный. Бумажная книга стоит 28,18 доллара США."
+      ru: "Пройдите главы 1-12 книги Book of Proof, третье издание. Темы: множества, логика, подсчет, прямое доказательство, доказательство через контрапозицию и от противного, доказательство безусловных утверждений, доказательства с множествами, опровержение, индукция, отношения, функции. PDF бесплатный. Бумажная книга стоит 28,18 доллара США."
     exit:
       en: "You wrote out the odd-numbered exercises of chapters 4 to 12. You checked them with the solutions at the back of the book."
       ru: "Нечетные упражнения глав 4-12 решены письменно. Решения сверены с ответами в конце книги."
@@ -348,7 +348,7 @@ stages:
       by: Oscar Levin
     scope:
       en: "Discrete Mathematics by Levin, fourth edition. A free textbook for first and second year university students. Work through 4 topics: logic, graph theory, counting, sequences. You also learn proof by contradiction, induction and combinatorial proof."
-      ru: "Discrete Mathematics Левина, четвертое издание. Бесплатный учебник для первого и второго курса университета. Пройдите 4 темы: логика, теория графов, подсчет, последовательности. Там же есть доказательство от противного, индукция и комбинаторное доказательство."
+      ru: "Возьмите четвертое издание учебника Discrete Mathematics Левина. Это бесплатный учебник для первого и второго курса университета. Пройдите 4 темы: логика, теория графов, подсчет, последовательности. Там же есть доказательство от противного, индукция и комбинаторное доказательство."
     exit:
       en: "You tried every exercise set at the end of the chapters. You checked it with the hints and solutions in the book, where it gives them."
       ru: "Решены все наборы упражнений в конце глав. Решения сверены с подсказками и ответами книги там, где они есть."
@@ -387,7 +387,7 @@ stages:
       by: MIT OpenCourseWare
     scope:
       en: "Take 18.05, Spring 2022. Read before each class. Do the weekly problem sets. Do the studio problems in R. Take the 2 midterm exams. Solutions are included. MIT requires 18.02 first. MIT does not say how many hours the course takes. The 150 hours are an AB:E estimate."
-      ru: "Пройдите 18.05, весна 2022 года. Читайте материал перед каждым занятием. Делайте недельные наборы задач. Делайте практические задачи в R. Сдайте 2 промежуточных экзамена. Решения есть. MIT требует сначала пройти 18.02. MIT не указывает, сколько часов занимает курс. 150 часов: оценка AB:E."
+      ru: "Пройдите 18.05, весна 2022 года. Читайте материал перед каждым занятием. Делайте недельные наборы задач. Делайте практические задачи в R. Сдайте 2 промежуточных экзамена. Решения есть. MIT требует сначала пройти 18.02. MIT не указывает, сколько часов занимает курс. Оценка AB:E составляет 150 часов."
     exit:
       en: "80% or higher in the final exam. Grade it with MIT's solutions."
       ru: "Не ниже 80% на итоговом экзамене. Проверяйте по решениям MIT."

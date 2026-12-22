@@ -10,12 +10,15 @@
   {%- if kind == "package" or kind == "mentorship" -%}{%- assign text = o.suits_ru -%}{%- else -%}{%- assign text = o.text_ru | default: o.text -%}{%- endif -%}
   {%- assign kzt = o.kzt | replace: ",", "&nbsp;" -%}
   {%- assign book = "Записаться в " -%}
+  {%- assign now = "Записаться" -%}
 {%- else -%}
   {%- assign name = o.name -%}
   {%- if kind == "package" or kind == "mentorship" -%}{%- assign text = o.suits -%}{%- else -%}{%- assign text = o.text -%}{%- endif -%}
   {%- assign kzt = o.kzt -%}
   {%- assign book = "Book on " -%}
+  {%- assign now = "Book now" -%}
 {%- endif -%}
+{%- capture instant -%}{%- include instant.html id=o.id -%}{%- endcapture -%}
 <li>
   <div class="offer-what">
     <h3>{{ name }}</h3>
@@ -58,7 +61,12 @@
     {%- else %}
     <span class="eur">{{ o.eur }} EUR</span>
     <span class="kzt">{{ kzt }} KZT</span>
+    {%- if instant != "" %}
+    <a class="btn buy" href="{{ instant }}">{{ now }}</a>
     {%- if o.tribute and o.tribute != "" %}
+    <a class="also" href="{{ o.tribute }}">{% if page.lang == "ru" %}Оплатить в Tribute{% else %}Pay on Tribute{% endif %}</a>
+    {%- endif %}
+    {%- elsif o.tribute and o.tribute != "" %}
     <a class="btn" href="{{ o.tribute }}">{{ book }}Tribute</a>
     {%- else %}
     <a class="btn" href="{{ site.telegram_direct }}">{{ book }}Telegram</a>

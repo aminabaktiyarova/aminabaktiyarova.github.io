@@ -35,19 +35,19 @@ redirect_from:
   <div class="ab-in">
     <h2>Start with one call or one test</h2>
     <ul class="tickets">
-      <li><a href="{{ site.data.shop.admissions_first[0].tribute }}">
+      {% capture instant -%}{%- include instant.html id="admissions-consultation" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.admissions_first[0].tribute }}{% endif %}">
         <span class="k">Choosing where to apply</span>
         <span class="n">{{ site.data.shop.admissions_first[0].name }}</span>
         <span class="t">A 90-minute call. Universities, profile, budget, funding, dates.</span>
         <span class="p">{{ site.data.shop.admissions_first[0].eur }} EUR<small>{{ site.data.shop.admissions_first[0].kzt }} KZT</small></span>
       </a></li>
-      <li><a href="{{ site.data.shop.ielts_first[0].tribute }}">
+      {% capture instant -%}{%- include instant.html id="ielts-diagnostic" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.ielts_first[0].tribute }}{% endif %}">
         <span class="k">New to IELTS</span>
         <span class="n">{{ site.data.shop.ielts_first[0].name }}</span>
-        <span class="t">A 90-minute call. Beginner tasks, done out loud.</span>
+        <span class="t">A 90-minute call. For students new to IELTS.</span>
         <span class="p">{{ site.data.shop.ielts_first[0].eur }} EUR<small>{{ site.data.shop.ielts_first[0].kzt }} KZT</small></span>
       </a></li>
-      <li><a href="{{ site.data.shop.ielts_first[1].tribute }}">
+      {% capture instant -%}{%- include instant.html id="ielts-mock" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.ielts_first[1].tribute }}{% endif %}">
         <span class="k">You know the format</span>
         <span class="n">{{ site.data.shop.ielts_first[1].name }}</span>
         <span class="t">A full Academic mock test at home. Results for each section.</span>
@@ -103,7 +103,7 @@ redirect_from:
     <div>
       <details open><summary>Hours</summary><p>Tuesday to Saturday, 13:00 to 21:00, Astana time (UTC+5). Messages sent outside these hours get a reply on the next working day.</p></details>
       <details><summary>Booking</summary><p>Book lessons and calls at least 24 hours ahead. Reschedule at least 6 hours ahead. A session missed without notice counts as held.</p></details>
-      <details><summary>Payment</summary><p>In Kazakhstan, pay in tenge through Kaspi. Elsewhere, pay in euros through Tribute. Pay for first steps and reviews when you book. Pay for packages and mentorship before the period starts.</p></details>
+      <details><summary>Payment</summary><p>In Kazakhstan, pay in tenge through Kaspi. {% if site.data.buy.live %}Elsewhere, pay in euros by card or PayPal.{% else %}Elsewhere, pay in euros through Tribute.{% endif %} Pay for first steps and reviews when you book. Pay for packages and mentorship before the period starts.</p></details>
       <details><summary>Pausing</summary><p>You can pause any service at any time. Unused paid days stay valid for 4 weeks. The portal stays open.</p></details>
       <details><summary>Refunds</summary><p>A paid period is not refunded once it has started. There is one exception: the first lesson or call of the first period shows a poor fit. Then you get the price back minus the hours already worked.</p></details>
       <details><summary>Student's part</summary><p>Mentorship takes 5 to 10 hours a week. IELTS packages take more. Reply to messages within 1 working day. Write your own essays and letters.</p></details>

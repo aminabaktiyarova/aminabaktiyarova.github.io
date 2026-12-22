@@ -53,7 +53,7 @@ redirect_from:
       <h2>Payment</h2>
       <div class="pay">
         <p><strong>In Kazakhstan</strong>Pay in tenge with Kaspi. Message me on <a href="{{ site.telegram_direct }}">Telegram</a> for the payment details.</p>
-        <p><strong>Outside Kazakhstan</strong>Pay in euros on Tribute. Tribute adds its own service fee.</p>
+        <p><strong>Outside Kazakhstan</strong>{% if site.data.buy.live %}Pay in euros by card or PayPal. Tax is added at checkout where the law requires it.{% else %}Pay in euros on Tribute. Tribute adds its own service fee.{% endif %}</p>
       </div>
     </section>
   </div>

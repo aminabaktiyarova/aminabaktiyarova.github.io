@@ -54,7 +54,7 @@ redirect_from:
       <h2>Оплата</h2>
       <div class="pay">
         <p><strong>В Казахстане</strong>Оплата в тенге принимается через Kaspi. За реквизитами напишите мне в <a href="{{ site.telegram_direct }}">Telegram</a>.</p>
-        <p><strong>За пределами Казахстана</strong>Оплата в евро через Tribute. Tribute добавляет свою комиссию.</p>
+        <p><strong>За пределами Казахстана</strong>{% if site.data.buy.live %}Оплата принимается в евро картой или через PayPal. Там, где этого требует закон, к цене будет добавлен налог.{% else %}Оплата принимается в евро через Tribute. Tribute добавляет свою комиссию.{% endif %}</p>
       </div>
     </section>
   </div>

@@ -83,7 +83,7 @@ Writing был моей самой слабой секцией, и оба раз
 | C2 | от 1&nbsp;000 до 1&nbsp;200 | C2 Proficiency |
 {: .data}
 
-От A2 до C1 каждый следующий уровень требует на 150-200 часов больше предыдущего, а C2 требует на 300-400 часов больше, чем C1; при 10 часах в неделю 200 часов занимают 20 недель. IELTS [относит band 8,5 и выше к уровню C2](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr), а band 8 считает пограничным между C1 и C2. Чтобы определить свой стартовый уровень, пройдите бесплатную проверку [Test your English](https://www.cambridgeenglish.org/test-your-english/) от Cambridge, которая сразу показывает результат и предлагает экзамен Cambridge. Cambridge называет этот результат только ориентиром по уровню.
+От A2 до C1 каждый следующий уровень требует на 150-200 часов больше предыдущего, а C2 требует на 300-400 часов больше, чем C1; при 10 часах в неделю 200 часов занимают 20 недель. IELTS [относит band 8,5 и выше к уровню C2](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr), а band 8 считает пограничным между C1 и C2. Чтобы определить свой стартовый уровень, пройдите бесплатную проверку [Test your English](https://www.cambridgeenglish.org/test-your-english/) от Cambridge, которая сразу показывает результат и подходящий экзамен Cambridge. Cambridge называет этот результат только ориентиром по уровню.
 
 ## Тест IELTS Academic
 
@@ -117,7 +117,7 @@ Writing был моей самой слабой секцией, и оба раз
 | 8 | 35 | 35 |
 {: .data}
 
-Writing и Speaking экзаменаторы оценивают по открытым band descriptors. [Дескрипторы Writing](https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf) используют четыре критерия: Task Achievement в Task 1 или Task Response в Task 2, Coherence and Cohesion, Lexical Resource и Grammatical Range and Accuracy. По Task Response эссе на band 7 раскрывает основные части задания с ясной и развитой позицией, а эссе на band 9 глубоко исследует задание с полностью развитой позицией. Ответ в Writing из 20 слов или меньше получает band 1, а ответ, полное заучивание которого доказано, получает band 0. [Дескрипторы Speaking](https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf) используют Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy и Pronunciation. На band 9 говорящий делает паузы только для того, чтобы обдумать, что сказать дальше, а акцент никак не влияет на то, насколько легко экзаменатор его понимает. IELTS [составляет задания Speaking так](https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-scores-guide.pdf), чтобы кандидаты не могли отрепетировать готовые ответы.
+Writing и Speaking экзаменаторы оценивают по открытым band descriptors. В [дескрипторах Writing](https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf) четыре критерия: Task Achievement в Task 1 или Task Response в Task 2, Coherence and Cohesion, Lexical Resource и Grammatical Range and Accuracy. По Task Response эссе на band 7 раскрывает основные части задания с ясной и развитой позицией, а эссе на band 9 глубоко исследует задание с полностью развитой позицией. Ответ в Writing из 20 слов или меньше получает band 1, а ответ, полное заучивание которого доказано, получает band 0. [Дескрипторы Speaking](https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf) используют Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy и Pronunciation. На band 9 говорящий делает паузы только для того, чтобы обдумать, что сказать дальше, а акцент никак не влияет на то, насколько легко экзаменатор его понимает. IELTS [составляет задания Speaking так](https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-scores-guide.pdf), чтобы кандидаты не могли отрепетировать готовые ответы.
 
 ## Как заниматься каждым навыком
 
@@ -143,7 +143,7 @@ Writing и Speaking экзаменаторы оценивают по откры�
 
 ### Тренировочные тесты
 
-Пройдите полный тренировочный тест, выпишите типы вопросов и ошибки, на которых вы потеряли баллы, потратьте на них около двух недель, затем пройдите следующий тест и проверьте, ушли ли ошибки. Записывайтесь на экзамен, когда тренировочные тесты дойдут до вашего целевого band в каждой секции. [Бесплатные тренировочные тесты British Council](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests) составлены из вопросов прошлых экзаменов IELTS, а его тест для знакомства с компьютерным форматом позволяет попробовать этот формат до экзамена.
+Пройдите полный тренировочный тест, выпишите типы вопросов и ошибки, на которых вы потеряли баллы, потратьте на них около двух недель, затем пройдите следующий тест и проверьте, ушли ли ошибки. Записывайтесь на экзамен, когда в тренировочных тестах вы стабильно набираете целевой band в каждой секции. [Бесплатные тренировочные тесты British Council](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests) составлены из вопросов прошлых экзаменов IELTS, а его тест для знакомства с компьютерным форматом позволяет попробовать этот формат до экзамена.
 
 ## План занятий по уровням
 
@@ -158,7 +158,7 @@ Writing и Speaking экзаменаторы оценивают по откры�
 
 | Ресурс | Что там есть | Стоимость и доступ |
 |--------|--------------|--------------------|
-| [Test your English](https://www.cambridgeenglish.org/test-your-english/) | Быстрая проверка уровня от Cambridge English с мгновенным результатом и предложением экзамена | Бесплатно; не официальный экзамен |
+| [Test your English](https://www.cambridgeenglish.org/test-your-english/) | Быстрая проверка уровня от Cambridge English с мгновенным результатом и подходящим экзаменом | Бесплатно; не официальный экзамен |
 | [6 Minute English](https://podcasts.apple.com/us/podcast/6-minute-english/id262026947) | Подкаст BBC Learning English, выпуски по 6-7 минут | Бесплатно |
 | [LearnEnglish Podcasts](https://learnenglish.britishcouncil.org/apps/learnenglish-podcasts) | Подкасты British Council для изучающих английский | Бесплатно |
 | [ELLLO](https://www.elllo.org/) | Более 3&nbsp;000 уроков аудирования с аудио или видео, транскриптами, заметками по лексике и тестами | Бесплатно |

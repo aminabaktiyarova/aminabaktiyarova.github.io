@@ -56,6 +56,11 @@ prices in EUR and KZT, and Tribute links) live in `_data/shop.yml`. Handbook
 and guide prices live in their own files in `_products/`. When an item has no
 Tribute link, its button opens a Telegram chat instead.
 
+### Instant checkout
+
+`_data/buy.yml` holds one Payhip code per item. `live: true` shows the instant
+buttons on every page. `live: false` brings back the Tribute buttons.
+
 Telegram, YouTube and email live in `_config.yml`. Change them there and every
 page updates.
 

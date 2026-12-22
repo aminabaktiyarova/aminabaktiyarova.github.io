@@ -17,7 +17,7 @@
       <button type="button" class="ab-btn" id="copy">{% if page.lang == "ru" %}Скопировать план{% else %}Copy the plan{% endif %}</button>
     </div>
     {%- if page.lang == "ru" %}
-    <p class="ab-small">Часы занятий: <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours">оценка Cambridge English</a>, верхняя граница. План добавляет 4 недели практики IELTS и 1 неделю на результат. Дедлайны указаны примерно. Точную дату проверьте на сайте университета.</p>
+    <p class="ab-small">Часы занятий рассчитаны по верхней границе <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours">оценки Cambridge English</a>. В план включены 4 недели практики IELTS и 1 неделя на получение результата. Дедлайны указаны примерно, точную дату проверьте на сайте университета.</p>
     {%- else %}
     <p class="ab-small">Study hours are <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours">Cambridge English estimates</a>, upper figure. The plan adds 4 weeks of IELTS practice. It adds 1 week for results. Deadlines are typical dates. Check the exact date on each university's website.</p>
     {%- endif %}
@@ -130,7 +130,7 @@
     if (!past) cells.push([late ? (RU ? 'Не хватает' : 'Late by') : (RU ? 'Запас' : 'Time to spare'), +p.ready === +p.close ? (RU ? '0 дней' : '0 days') : late ? gap(p.close, p.ready) : gap(p.ready, p.close)]);
     if (late || past) {
       var room = (p.close - today) / WEEK - 5, h = room > 0 ? Math.ceil(p.need / room) : 99;
-      fix = !past && p.need && h <= 25 ? [RU ? 'Заниматься ' + hoursText(h) : 'Study ' + hoursText(h), 'hours', h] : [RU ? 'Осень ' + (p.Y + 1) : 'Move to fall ' + (p.Y + 1), 'year', p.Y + 1];
+      fix = !past && p.need && h <= 25 ? [RU ? 'Заниматься ' + hoursText(h) : 'Study ' + hoursText(h), 'hours', h] : [RU ? 'Перенести на осень ' + (p.Y + 1) : 'Move to fall ' + (p.Y + 1), 'year', p.Y + 1];
       if (fix[1] === 'year' && !$('year').querySelector('option[value="' + fix[2] + '"]')) fix = null;
     }
     var box = $('read'); box.textContent = '';
@@ -196,6 +196,7 @@
     place($('lines'), lines);
     $('chart').style.setProperty('--c', p.close > today ? x(p.close) / 100 : -9);
     $('chart').style.setProperty('--e', p.early > today ? x(p.early) / 100 : -9);
+    $('chart').style.setProperty('--b', (p.early > today ? x(p.early) : x(today)) / 100);
     fitLabels();
     var ticks = [], step = span / DAY > 900 ? 6 : 3;
     for (var t = new Date(p.from); t < end; t = d(t.getFullYear(), t.getMonth() + 2, 1)) if (t.getMonth() % step === 0) ticks.push([x(t), t.getMonth() ? S[t.getMonth()] : '' + t.getFullYear(), '', t.getMonth() ? 'em' : 'b']);

@@ -1,0 +1,33 @@
+# Instant checkout (Payhip). Card and PayPal.
+#
+# live: false hides the instant buttons on the whole site. true shows them.
+# keys: the code at the end of a Payhip product address. For
+#   https://payhip.com/b/AbC12 the code is AbC12. An item with an empty code
+#   keeps its old button.
+
+live: false
+
+keys:
+  # Handbooks and guides (file names in _products/)
+  common-app-css-profile-guide-international: "S39YC"
+  common-app-css-profile-guide-kazakhstan: "8T0zm"
+  essay-toolkit: "cMPF1"
+  ielts-academic-reading-handbook: "S7QD2"
+  ielts-academic-writing-handbook: "b0EyP"
+  ielts-listening-handbook: "NBqX5"
+  ielts-speaking-handbook: "fejsB"
+  ielts-vocabulary-and-grammar-handbook: "ktWfJ"
+  recommendation-letter-toolkit: "8z1gn"
+  # Services (id in _data/shop.yml)
+  ielts-diagnostic: "YCmOW"
+  ielts-mock: "naVcu"
+  ielts-intensive: "ykbdj"
+  ielts-standard: "MP0Sg"
+  ielts-one-skill: "1IShD"
+  ielts-voice: "jXnLw"
+  ielts-writing-review: "K2HAR"
+  admissions-consultation: "ZWGJD"
+  mentorship-4-weeks: "ETzWt"
+  mentorship-1-week: "Pkgf5"
+  essay-review: "MQDiG"
+  application-review: "1wzLZ"

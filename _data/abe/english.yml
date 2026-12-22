@@ -37,7 +37,7 @@ overview:
     ru: Все материалы плана бесплатны. AB:E не выдает сертификатов; их выдают Cambridge English и IELTS по результатам собственных платных экзаменов, перечисленных в разделе «Сертификаты».
 hours_note:
   en: 'Cambridge English publishes [guided learning hours](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours), the hours of study with a teacher needed to reach each level from zero: 90 to 100 for A1, 180 to 200 for A2, 350 to 400 for B1, 500 to 600 for B2, 700 to 800 for C1 and 1,000 to 1,200 for C2. Cambridge calls these figures a guideline, because the number of hours depends on the learner''s background, how intensively they study, their age and how much English they hear outside lessons. Each stage on this page uses the upper Cambridge figure for its level. The hours for individual steps are AB:E estimates.'
-  ru: 'Cambridge English публикует [число часов обучения с преподавателем](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours), которое нужно с нуля до каждого уровня: 90-100 для A1, 180-200 для A2, 350-400 для B1, 500-600 для B2, 700-800 для C1 и 1 000-1 200 для C2. Cambridge называет эти цифры ориентиром, потому что число часов зависит от опыта изучения языков, интенсивности занятий, возраста и того, сколько английского человек слышит вне уроков. Каждый этап на этой странице взят по верхней границе Cambridge для своего уровня. Часы отдельных шагов оценены AB:E.'
+  ru: 'Cambridge English публикует [число часов обучения с преподавателем](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours), которое нужно с нуля до каждого уровня: 90-100 для A1, 180-200 для A2, 350-400 для B1, 500-600 для B2, 700-800 для C1 и 1 000-1 200 для C2. Cambridge называет эти цифры ориентиром, потому что число часов зависит от опыта изучения языков, интенсивности занятий, возраста и того, сколько английского человек слышит вне уроков. Часы каждого этапа на этой странице рассчитаны по верхней границе Cambridge для его уровня. Часы отдельных шагов оценены AB:E.'
 rules:
 - en: "Follow the steps in order. You can do the steps of one stage side by side. A stage ends when you pass its exit test."
   ru: "Проходите шаги по порядку. Шаги одного этапа можно вести параллельно. Этап завершен, когда сдан его итоговый тест."
@@ -46,7 +46,7 @@ rules:
 - en: "Finish every task before you check the key. Use chatbots only after your own attempt."
   ru: "Доделывайте задание до конца. Потом сверяйтесь с ключом. Чат-боты используйте только после своей попытки."
 - en: "Put every new word, phrase and corrected mistake into [Anki](https://apps.ankiweb.net/). Add an example sentence. The method is spaced repetition: you remember material longer when you review it at intervals. A [2006 meta-analysis by Cepeda and colleagues](https://pubmed.ncbi.nlm.nih.gov/16719566/) showed this. Anki is free on computers, Android and the web. The iPhone app is paid. Reviews take about 15 minutes a day. They count toward the step hours."
-  ru: "Заносите каждое новое слово, выражение и исправленную ошибку в [Anki](https://apps.ankiweb.net/). Добавляйте пример. Метод называется интервальным повторением: материал запоминается дольше, если повторять его с промежутками. Это показал [метаанализ Cepeda и соавторов 2006 года](https://pubmed.ncbi.nlm.nih.gov/16719566/). Anki бесплатен на компьютере, на Android и в браузере. Приложение для iPhone платное. Повторение занимает около 15 минут в день. Оно входит в часы шага."
+  ru: "Заносите каждое новое слово, выражение и исправленную ошибку в [Anki](https://apps.ankiweb.net/). Добавляйте пример. Метод называется интервальным повторением: материал запоминается дольше, если повторять его с промежутками. Это показал [метаанализ Cepeda и соавторов 2006 года](https://pubmed.ncbi.nlm.nih.gov/16719566/). Anki бесплатен на компьютере, на Android и в браузере. Приложение для iPhone платное. Повторение занимает около 15 минут в день. Это время входит в часы шага."
 - en: "Listen to or read some English every day."
   ru: "Слушайте или читайте что-нибудь на английском каждый день."
 - en: "Keep a log. Write down the date, the hours, the step and the topic."
@@ -72,7 +72,7 @@ stages:
       by: Cambridge English
     scope:
       en: "No English at all: start at A1. Everyone else: take the free General English test. It suggests a Cambridge exam. Take the Reading and Listening sample tests of that exam. If you reach the score for that stage, start at the next stage. If not, start at that stage."
-      ru: "Совсем без английского начинайте с A1. Остальные проходят бесплатный тест General English. Он предлагает экзамен Cambridge. Пройдите пробные тесты Reading и Listening этого экзамена. Если набран балл этого этапа, начинайте со следующего. Если нет, начинайте с этого этапа."
+      ru: "Совсем без английского начинайте с A1. Остальным нужно пройти бесплатный тест General English. По его результату будет предложен экзамен Cambridge. Пройдите пробные тесты Reading и Listening этого экзамена. Если вы набрали проходной балл этого этапа, начинайте со следующего. Если нет, начинайте с этого этапа."
     exit:
       en: "You know your starting stage."
       ru: "Начальный этап известен."
@@ -99,7 +99,7 @@ stages:
       url: https://youglish.com/
     scope:
       en: "Open the chart of English sounds in the Sounds Right app. Tap a sound to hear it. Tap the arrow to hear 3 words with it. Learn the whole chart. From then on, check every new word on YouGlish. It plays clips of people saying the word."
-      ru: "Откройте таблицу звуков английского в приложении Sounds Right. Нажмите на звук, чтобы услышать его. Нажмите на стрелку, чтобы услышать 3 слова с ним. Выучите всю таблицу. После этого проверяйте каждое новое слово на YouGlish. Там люди произносят его в видео."
+      ru: "Откройте таблицу звуков английского в приложении Sounds Right. Нажмите на звук, чтобы услышать его. Нажмите на стрелку, чтобы услышать 3 слова с ним. Выучите всю таблицу. После этого проверяйте каждое новое слово на YouGlish. Там можно услышать, как его произносят люди в видео."
     exit:
       en: "You can name the symbol and one word for every sound from memory."
       ru: "Для каждого звука вы по памяти называете символ и одно слово."
@@ -357,7 +357,7 @@ stages:
     ru: "B2 First: не ниже 160, чтение, Use of English, письмо, аудирование. Speak & Improve: B2."
   intro:
     en: "State an opinion and defend it. The full grammar reference. Texts written for native speakers."
-    ru: "Высказывать мнение и защищать его. Весь грамматический справочник. Тексты для носителей языка."
+    ru: "Аргументированное мнение. Весь грамматический справочник. Тексты для носителей языка."
   steps:
   - name:
       en: Grammar reference
@@ -414,7 +414,7 @@ stages:
       url: https://theconversation.com/
     scope:
       en: "Do every B2 reading lesson. Read 2 articles a week from The Conversation. Academics write them for the general public. Also read whole books. Choose a book where you know at least 98% of the words. Hu and Nation (2000) found that readers need this much to understand fiction without help, as [Day and Bamford report](https://www2.hawaii.edu/~readfl/rfl/October2002/day/day.html). Keep harder books for a later stage."
-      ru: "Пройдите все уроки чтения B2. Читайте 2 статьи в неделю на The Conversation. Их пишут ученые для широкой аудитории. Читайте и целые книги. Выбирайте книгу, где вы знаете не меньше 98% слов. Столько нужно, чтобы понимать художественный текст без помощи: это данные Hu и Nation (2000), их [приводят Day и Bamford](https://www2.hawaii.edu/~readfl/rfl/October2002/day/day.html). Книги сложнее оставьте на потом."
+      ru: "Пройдите все уроки чтения B2. Читайте 2 статьи в неделю на The Conversation. Их пишут ученые для широкой аудитории. Читайте и целые книги. Выбирайте книгу, где вы знаете не меньше 98% слов. Столько нужно, чтобы понимать художественный текст без помощи, по данным Hu и Nation (2000), которые [приводят Day и Bamford](https://www2.hawaii.edu/~readfl/rfl/October2002/day/day.html). Книги сложнее оставьте на потом."
     exit:
       en: "80% or higher in both tasks of every B2 reading lesson."
       ru: "Не ниже 80% в обоих заданиях каждого урока чтения B2."
@@ -495,7 +495,7 @@ stages:
       by: British Council LearnEnglish
     scope:
       en: "Do the 14 C1 grammar lessons. They start with advanced passives. They end with word order in phrasal verbs."
-      ru: "Пройдите 14 уроков грамматики C1. Они начинаются со сложного пассива. Они заканчиваются порядком слов во фразовых глаголах."
+      ru: "Пройдите 14 уроков грамматики C1, начиная со сложного пассива и заканчивая порядком слов во фразовых глаголах."
     exit:
       en: "80% or higher in the second test of every lesson."
       ru: "Не ниже 80% во втором тесте каждого урока."
@@ -545,7 +545,7 @@ stages:
       url: https://theconversation.com/
     scope:
       en: "Do every C1 reading lesson. Each week, summarize 1 long analysis from The Conversation. Use 150 words."
-      ru: "Пройдите все уроки чтения C1. Каждую неделю пересказывайте 1 большой разбор из The Conversation. Объем: 150 слов."
+      ru: "Пройдите все уроки чтения C1. Каждую неделю пересказывайте в 150 словах 1 большой разбор из The Conversation."
     exit:
       en: "80% or higher in both tasks of every C1 reading lesson."
       ru: "Не ниже 80% в обоих заданиях каждого урока чтения C1."

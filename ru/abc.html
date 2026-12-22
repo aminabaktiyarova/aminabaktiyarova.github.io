@@ -32,26 +32,26 @@ permalink: /ru/abc/
   <div class="ab-in">
     <h2>Начните с одного звонка или одного теста</h2>
     <ul class="tickets">
-      <li><a href="{{ site.data.shop.admissions_first[0].tribute }}">
+      {% capture instant -%}{%- include instant.html id="admissions-consultation" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.admissions_first[0].tribute }}{% endif %}">
         <span class="k">Куда поступать</span>
         <span class="n">{{ site.data.shop.admissions_first[0].name }}</span>
         <span class="t">Звонок на 90 минут. Университеты, профиль, бюджет, финансирование, даты.</span>
         <span class="p">{{ site.data.shop.admissions_first[0].eur }} EUR<small>{{ site.data.shop.admissions_first[0].kzt | replace: ",", "&nbsp;" }} KZT</small></span>
       </a></li>
-      <li><a href="{{ site.data.shop.ielts_first[0].tribute }}">
+      {% capture instant -%}{%- include instant.html id="ielts-diagnostic" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.ielts_first[0].tribute }}{% endif %}">
         <span class="k">IELTS с нуля</span>
         <span class="n">{{ site.data.shop.ielts_first[0].name }}</span>
-        <span class="t">Звонок на 90 минут. Простые задания, решаем вслух.</span>
+        <span class="t">Звонок на 90 минут. Для тех, кто только начинает готовиться к IELTS.</span>
         <span class="p">{{ site.data.shop.ielts_first[0].eur }} EUR<small>{{ site.data.shop.ielts_first[0].kzt | replace: ",", "&nbsp;" }} KZT</small></span>
       </a></li>
-      <li><a href="{{ site.data.shop.ielts_first[1].tribute }}">
+      {% capture instant -%}{%- include instant.html id="ielts-mock" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.ielts_first[1].tribute }}{% endif %}">
         <span class="k">Формат уже знаком</span>
         <span class="n">{{ site.data.shop.ielts_first[1].name }}</span>
         <span class="t">Полный пробный тест Academic дома. Результат по каждой части.</span>
         <span class="p">{{ site.data.shop.ielts_first[1].eur }} EUR<small>{{ site.data.shop.ielts_first[1].kzt | replace: ",", "&nbsp;" }} KZT</small></span>
       </a></li>
     </ul>
-    <p>Письменные заметки и план приходят до конца следующего рабочего дня. По плану можно заниматься самостоятельно. Можно продолжить: <a href="{{ '/ru/shop/ielts/' | relative_url }}">занятия IELTS</a> или <a href="{{ '/ru/shop/admissions/' | relative_url }}">менторство по поступлению</a>. В Казахстане оплата через Kaspi. За реквизитами <a href="{{ site.telegram_direct }}">напишите мне в Telegram</a>.</p>
+    <p>Письменные заметки и план будут отправлены до конца следующего рабочего дня. По плану можно заниматься самостоятельно. Дальше можно записаться на <a href="{{ '/ru/shop/ielts/' | relative_url }}">занятия IELTS</a> или на <a href="{{ '/ru/shop/admissions/' | relative_url }}">менторство по поступлению</a>. В Казахстане оплата принимается через Kaspi. За реквизитами <a href="{{ site.telegram_direct }}">напишите мне в Telegram</a>.</p>
   </div>
 </div>
 
@@ -76,9 +76,9 @@ permalink: /ru/abc/
       <ul>
         <li>Письменные комментарии к каждому проверенному заданию и документу</li>
         <li>Одна письменная инструкция после каждого урока, звонка и проверенного задания</li>
-        <li>План, обновляется каждую неделю</li>
+        <li>План, который обновляется каждую неделю</li>
         <li>Ответ на сообщения до конца следующего рабочего дня</li>
-        <li>Общая страница для ученика и родителей. Она остается открытой после окончания работы.</li>
+        <li>Общая страница для ученика и родителей. Она останется открытой и после окончания работы.</li>
       </ul>
     </div>
     <div>
@@ -98,13 +98,13 @@ permalink: /ru/abc/
   <div class="ab-in">
     <h2>Часы работы и правила</h2>
     <div>
-      <details open><summary>Часы работы</summary><p>Со вторника по субботу, с 13:00 до 21:00 по времени Астаны (UTC+5). На сообщения в другое время ответ приходит в следующий рабочий день.</p></details>
+      <details open><summary>Часы работы</summary><p>Со вторника по субботу, с 13:00 до 21:00 по времени Астаны (UTC+5). На сообщения в другое время ответ будет отправлен в следующий рабочий день.</p></details>
       <details><summary>Запись</summary><p>Урок или звонок нужно забронировать минимум за 24 часа. Перенести можно минимум за 6 часов. Пропуск без предупреждения считается проведенным занятием.</p></details>
-      <details><summary>Оплата</summary><p>В Казахстане: в тенге через Kaspi. В других странах: в евро через Tribute. Первые шаги и проверки оплачиваются при записи. Программы и менторство оплачиваются до начала периода.</p></details>
-      <details><summary>Пауза</summary><p>Любую услугу можно приостановить в любой момент. Неиспользованные оплаченные дни действуют еще 4 недели. Портал остается открытым.</p></details>
-      <details><summary>Возврат</summary><p>После начала оплаченного периода деньги не возвращаются. Есть одно исключение: первый урок или звонок первого периода показал, что формат не подходит. Тогда возвращается стоимость за вычетом отработанных часов.</p></details>
+      <details><summary>Оплата</summary><p>В Казахстане оплата принимается в тенге через Kaspi. {% if site.data.buy.live %}В других странах можно оплатить в евро картой или через PayPal.{% else %}В других странах можно оплатить в евро через Tribute.{% endif %} Первые шаги и проверки оплачиваются при записи. Программы и менторство оплачиваются до начала периода.</p></details>
+      <details><summary>Пауза</summary><p>Любую услугу можно приостановить в любой момент. Неиспользованные оплаченные дни сохранятся еще на 4 недели. Портал останется открытым.</p></details>
+      <details><summary>Возврат</summary><p>После начала оплаченного периода деньги не возвращаются. Но если на первом уроке или звонке первого периода стало ясно, что формат не подходит, стоимость будет возвращена за вычетом отработанных часов.</p></details>
       <details><summary>Что нужно от ученика</summary><p>Менторство занимает от 5 до 10 часов в неделю. Программы IELTS занимают больше. На сообщения нужно отвечать в течение 1 рабочего дня. Эссе и письма ученик пишет сам.</p></details>
-      <details><summary>Конфиденциальность</summary><p>Данные ученика не передаются третьим лицам. Пример из работы ученика публикуется только с его согласия на этот пример.</p></details>
+      <details><summary>Конфиденциальность</summary><p>Данные ученика не передаются третьим лицам. Пример из работы ученика может быть опубликован только с его согласия на этот конкретный пример.</p></details>
       <p class="ab-small">Школам и компаниям: <a href="{{ '/ru/shop/schools/' | relative_url }}">семинары и аудит учебных программ</a>.</p>
     </div>
   </div>
