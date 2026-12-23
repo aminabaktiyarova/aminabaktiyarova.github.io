@@ -5,43 +5,38 @@ title: Занятия IELTS
 description: >-
   Консультация и разбор пробного теста IELTS, программы индивидуальных онлайн-уроков на 4 недели и проверка заданий Writing с ценами в евро и тенге.
 nav: shop
-skin: ab
 permalink: /ru/shop/ielts/
 ---
-{%- assign shop = site.data.shop -%}
-  <p class="wrap crumbs"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
-  <div class="wrap top">
-    <h1>Занятия IELTS</h1>
-  </div>
+<div class="wrap top">
+  <p class="up"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
+  <h1>Занятия IELTS</h1>
 
-  <div class="wrap">
-    <section>
-      <h2>Первые шаги</h2>
-      <p class="intro">Каждый новый ученик IELTS начинает с одного из этих двух вариантов.</p>
-      <ul class="offers">
-        {%- for o in shop.ielts_first %}
-        {% include shop-row.html item=o %}
-        {%- endfor %}
-      </ul>
-    </section>
+  <section class="sec">
+    <h2>Первые шаги</h2>
+    <p class="intro">Каждый новый ученик IELTS начинает с одного из этих двух вариантов.</p>
+    <ul class="offers" style="margin-top:28px">
+      {%- for o in site.data.shop.ielts_first %}
+      {% include shop-row.html item=o %}
+      {%- endfor %}
+    </ul>
+  </section>
 
-    <section>
-      <h2>Программы на 4 недели</h2>
-      <p class="intro">Уроки проходят онлайн. Каждый урок длится 1,5 часа. Первый шаг покажет, какая программа подходит.</p>
-      <ul class="offers">
-        {%- for o in shop.ielts_packages %}
-        {% include shop-row.html item=o kind="package" %}
-        {%- endfor %}
-      </ul>
-      <p class="after">Каждая программа начинается с индивидуального плана подготовки и включает папку с ресурсами. В программы с уроками также входят слайды и материалы к каждому уроку, проверка каждого пробного теста по всем четырем частям с письменным разбором, еженедельное обновление плана и пять <a href="{{ '/ru/shop/' | relative_url }}">пособий по IELTS</a>.</p>
-    </section>
+  <section class="sec">
+    <h2>Программы на 4 недели</h2>
+    <div style="margin-top:32px">{% include packages.html items=site.data.shop.ielts_packages kind="package" %}</div>
+    <p class="after">Уроки проходят онлайн. Каждый урок длится 1,5 часа. Первый шаг покажет, какая программа подходит.</p>
+    <dl class="def" style="margin-top:32px">
+      <div><dt>В каждой программе</dt><dd>Индивидуальный план подготовки и папка с ресурсами.</dd></div>
+      <div><dt>В программах с уроками</dt><dd>Слайды и материалы к каждому уроку, проверка каждого пробного теста по всем четырем частям с письменным разбором, еженедельное обновление плана и пять <a href="{{ '/ru/shop/' | relative_url }}#handbooks">пособий по IELTS</a>.</dd></div>
+    </dl>
+  </section>
 
-    <section>
-      <h2>Разовая проверка</h2>
-      <ul class="offers">
-        {%- for o in shop.ielts_reviews %}
-        {% include shop-row.html item=o %}
-        {%- endfor %}
-      </ul>
-    </section>
-  </div>
+  <section class="sec">
+    <h2>Разовая проверка</h2>
+    <ul class="offers" style="margin-top:28px">
+      {%- for o in site.data.shop.ielts_reviews %}
+      {% include shop-row.html item=o %}
+      {%- endfor %}
+    </ul>
+  </section>
+</div>

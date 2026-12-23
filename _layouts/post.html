@@ -9,15 +9,13 @@ layout: default
   {%- assign blog_url = "/blog/" -%}
 {%- endif %}
 <div class="wrap top">
-  <h1>{{ page.title }}</h1>
-  <p class="meta">
-    <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.lang == "ru" %}{{ page.date | date: "%-d" }} {{ months[m] }} {{ page.date | date: "%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time>
-    {% for t in page.tags %}<a class="tag" href="{{ blog_url | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}
-  </p>
+  <p class="up"><a href="{{ blog_url | relative_url }}">{% if page.lang == "ru" %}Блог{% else %}Blog{% endif %}</a></p>
+  <h1 class="long">{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% if page.lang == "ru" %}{{ page.date | date: "%-d" }} {{ months[m] }} {{ page.date | date: "%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time></p>
+  <div class="article">
+    <article class="prose">
+      {{ content }}
+    </article>
+  </div>
 </div>
-<div class="wrap">
-  <article class="prose">
-    {{ content }}
-  </article>
-  <p class="post-end"><a class="more" href="{{ blog_url | relative_url }}">{% if page.lang == "ru" %}Все посты{% else %}All posts{% endif %}</a></p>
-</div>
+<script src="{{ '/assets/contents.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

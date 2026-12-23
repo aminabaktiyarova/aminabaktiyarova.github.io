@@ -4,7 +4,7 @@
   {%- assign p = "" -%}
 {%- endif -%}
 <header class="site-head">
-  <div class="wrap bar">
+  <div class="wrap">
     <a class="name" href="{{ p | append: '/' | relative_url }}"{% if page.nav == 'about' %} aria-current="page"{% endif %}>Amina Baktiyarova</a>
     <nav class="nav" aria-label="{% if ru %}Меню{% else %}Main{% endif %}">
       <a href="{{ p | append: '/research/' | relative_url }}"{% if page.nav == 'research' %} aria-current="page"{% endif %}>{% if ru %}Исследования{% else %}Research{% endif %}</a>

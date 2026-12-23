@@ -11,11 +11,11 @@
   {%- assign t = c -%}
   {%- assign kzt = c.kzt -%}
 {%- endif -%}
-<li class="item" data-area="{{ c.area | slugify }}">
+<li>
   <a href="{{ t.url | relative_url }}">
     {% include cover.html p=c %}
-    <h3 class="item-name">{{ c.title }}</h3>
-    <p class="item-text">{{ t.text }}</p>
-    <p class="item-price"><span class="eur">{{ c.eur }} EUR</span><span class="kzt">{{ kzt }} KZT</span></p>
+    <h4>{{ c.title }}</h4>
+    <p>{{ t.text }}</p>
+    <p class="price">{{ c.eur }} EUR<small>{{ kzt }} KZT</small></p>
   </a>
 </li>

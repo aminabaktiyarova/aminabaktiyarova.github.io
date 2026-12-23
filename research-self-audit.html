@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 title: "Purification of Wastewater from Dye Production: A Methodological Review"
 description: >-
@@ -7,12 +6,11 @@ description: >-
 nav: research
 permalink: /research/self-audit/
 ---
-  <div class="wrap top">
-    <h1>Purification of Wastewater from Dye Production: A Methodological Review</h1>
-    <p class="meta">Project 2019, review completed September 2026</p>
-  </div>
-
-  <div class="wrap">
+<div class="wrap top">
+  <p class="up"><a href="{{ '/research/' | relative_url }}">Research</a></p>
+  <h1 class="long">Purification of Wastewater from Dye Production: A Methodological Review</h1>
+  <p class="meta">Project 2019, review completed September 2026</p>
+  <div class="article">
     <article class="prose">
       <h2>The 2019 project</h2>
       <p>The project was an experimental study of dye removal from wastewater, carried out in grade 10 at Nazarbayev Intellectual School in Oskemen under two supervisors, the school chemistry teacher and an associate professor of chemistry at a regional university. Four model waters were prepared, each mixing two or three commercial dyes from one application class (direct, acid, disperse or reactive). Each water was treated in three ways: coagulation with an iron(III) or an aluminum salt, filtration through a bed of sulfonated coal, and the two processes in sequence. A photometer followed the color of each sample, and the pH was recorded before and after treatment.</p>
@@ -67,23 +65,23 @@ permalink: /research/self-audit/
       <p>The full review and the 2019 diploma follow. The thirteen criteria in Section 3 and the practices in Section 8 of the review serve as a checklist for a first project.</p>
     </article>
 
-    <div class="doc-link">
+    <div class="file">
       <h3>Methodological Review and Redesign of My First Research Project</h3>
       <p class="meta">PDF, 19 pages, 286&nbsp;KB</p>
       <a class="btn" href="{{ '/assets/research/methodological-review-2019.pdf' | relative_url }}">Open the review</a>
     </div>
 
-    <figure class="doc-figure">
+    <figure class="scan">
       <img src="{{ '/assets/research/start-in-science-diploma-2019.jpg' | relative_url }}" width="924" height="1307" loading="lazy"
            alt="Diploma of the Second Degree awarded to Baktiyarova A.E., chemistry category, international student research competition, May 15, 2019">
-      <figcaption>Diploma of the Second Degree, chemistry category, May 15, 2019.</figcaption>
+      <figcaption class="cap">Diploma of the Second Degree, chemistry category, May 15, 2019.</figcaption>
     </figure>
   </div>
-
-
+</div>
 <script>
-document.querySelectorAll('.doc-figure').forEach(function (n) {
+document.querySelectorAll('.scan').forEach(function (n) {
   n.addEventListener('contextmenu', function (e) { e.preventDefault(); });
   n.addEventListener('dragstart', function (e) { e.preventDefault(); });
 });
 </script>
+<script src="{{ '/assets/contents.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

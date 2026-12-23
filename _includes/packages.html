@@ -1,0 +1,30 @@
+{%- comment -%}
+  The comparison table of 4-week services. include.items is a list from
+  _data/shop.yml. include.kind: package (IELTS) or mentorship.
+{%- endcomment -%}
+{%- assign ru = false -%}{%- if page.lang == "ru" -%}{%- assign ru = true -%}{%- endif -%}
+{%- if include.kind == "package" -%}
+  {%- if ru -%}{%- assign heads = "Уроки|Пробные тесты|Проверка работ Writing|Разбор голосовых сообщений" | split: "|" -%}
+  {%- else -%}{%- assign heads = "Lessons|Full mock tests|Writing task reviews|Voice note feedback" | split: "|" -%}{%- endif -%}
+  {%- assign keys = "lessons|mocks|writing|voice" | split: "|" -%}
+{%- else -%}
+  {%- if ru -%}{%- assign heads = "Звонки по 60 минут|Проверка документов|Поддержка в чате" | split: "|" -%}
+  {%- else -%}{%- assign heads = "Calls of 60 minutes|Written review|Chat support" | split: "|" -%}{%- endif -%}
+  {%- assign keys = "calls|review|chat" | split: "|" -%}
+{%- endif -%}
+<table class="table">
+  <thead><tr><th scope="col">{% if ru %}Программа{% elsif include.kind == "package" %}Package{% else %}Mentorship{% endif %}</th>{% for h in heads %}<th scope="col">{{ h }}</th>{% endfor %}<th scope="col">{% if ru %}Цена{% else %}Price{% endif %}</th><th><span class="sr">{% if ru %}Запись{% else %}Booking{% endif %}</span></th></tr></thead>
+  <tbody>
+    {%- for o in include.items %}
+    <tr id="{{ o.id }}">
+      <th scope="row">{% if ru %}{{ o.name_ru | default: o.name }}<span>{{ o.suits_ru }}</span>{% else %}{{ o.name }}<span>{{ o.suits }}</span>{% endif %}</th>
+      {%- for k in keys %}
+      {%- assign f = k %}{% if ru %}{% assign f = k | append: "_ru" %}{% endif %}
+      <td data-l="{{ heads[forloop.index0] }}"{% if o[f] == "None" or o[f] == "Нет" %} class="none"{% endif %}>{{ o[f] }}</td>
+      {%- endfor %}
+      <td class="price">{{ o.eur }} EUR<small>{% if ru %}{{ o.kzt | replace: ",", "&nbsp;" }}{% else %}{{ o.kzt }}{% endif %} KZT</small></td>
+      <td>{% include book.html item=o %}</td>
+    </tr>
+    {%- endfor %}
+  </tbody>
+</table>

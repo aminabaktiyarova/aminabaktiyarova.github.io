@@ -27,14 +27,14 @@ overview:
     en: Start
     ru: Начало
   text:
-    en: The path can be started at any level, and the placement test in Stage 0 shows which step to start at.
-    ru: Начать можно с любого уровня; входной тест на этапе 0 показывает, с какого шага начинать.
+    en: You can start at any level. The placement test shows your starting step.
+    ru: Начать можно с любого уровня. Входной тест покажет, с какого шага начинать.
 - term:
     en: Cost
     ru: Стоимость
   text:
-    en: All materials on this path are free to use, and the printed textbooks are optional.
-    ru: Все материалы плана бесплатны, а печатные учебники не обязательны.
+    en: All materials on this path are free to use. The printed textbooks are optional.
+    ru: Все материалы плана бесплатны. Печатные учебники не обязательны.
 hours_note:
   en: 'MIT states that it expects its students to spend about 150 hours on each of the four OCW Scholar courses in this path: 18.01SC, 18.02SC, 18.03SC and 18.06SC. The other figures are AB:E estimates for a learner working alone.'
   ru: 'MIT указывает, что ожидает от своих студентов около 150 часов работы над каждым из четырех курсов OCW Scholar в этом плане: 18.01SC, 18.02SC, 18.03SC и 18.06SC. Остальные цифры оценены AB:E для самостоятельной работы.'

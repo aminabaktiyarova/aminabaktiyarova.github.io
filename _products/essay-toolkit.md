@@ -17,8 +17,8 @@ kzt: "8,000"
 tribute: "https://web.tribute.tg/p/I7D"
 youtube: ""
 inside:
-  - "How the American-style admissions essay differs from school essays"
+  - "How the American admissions essay differs from a school essay"
   - "How to find a topic of your own"
-  - "How to draft and then cut"
+  - "How to draft the essay, then cut it"
   - "How to answer supplemental prompts without repeating the main essay"
 ---

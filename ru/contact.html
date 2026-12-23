@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 lang: ru
 title: Контакты
@@ -8,37 +7,17 @@ description: >-
 nav: contact
 permalink: /ru/contact/
 ---
-  <div class="wrap top">
-    <h1>Контакты</h1>
-    <p class="lede">Надежнее всего написать мне на почту.</p>
-  </div>
-
-  <div class="wrap">
-    <section>
-      <h2>Каналы связи</h2>
-      <table>
-        <tbody>
-          <tr><th scope="row">Email</th><td><a href="mailto:{{ site.email }}">{{ site.email }}</a></td></tr>
-          <tr><th scope="row">Telegram</th><td><a href="{{ site.telegram_direct }}">Личное сообщение</a></td></tr>
-          <tr><th scope="row">Канал</th><td><a href="{{ site.telegram_channel }}">AB:C в Telegram</a></td></tr>
-          <tr><th scope="row">YouTube</th><td><a href="{{ site.youtube }}">Видео</a></td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section>
-      <h2>Консультации</h2>
-      <p>Новый клиент начинает с одного платного шага: IELTS diagnostic consultation, IELTS mock test analysis или Admissions consultation. Заметки и план будут отправлены до конца следующего рабочего дня.</p>
-      <p><a class="more" href="{{ '/ru/shop/' | relative_url }}">Первые шаги в Shop</a></p>
-    </section>
-
-    <section>
-      <h2>Часы работы</h2>
-      <p>Со вторника по субботу, с 13:00 до 21:00 по времени Астаны (UTC+5). Воскресенье и понедельник выходные. Перед звонком напишите сообщение с темой разговора.</p>
-    </section>
-
-    <section>
-      <h2>Организациям</h2>
-      <p>Семинары и аудит учебных программ. Пишите на {{ site.email }} или в Telegram.</p>
-    </section>
-  </div>
+<div class="wrap top">
+  <h1>Контакты</h1>
+  <section class="sec">
+    <p class="big" style="margin:0"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <dl class="def">
+      <div><dt>Telegram</dt><dd><a href="{{ site.telegram_direct }}">Личное сообщение</a></dd></div>
+      <div><dt>Канал</dt><dd><a href="{{ site.telegram_channel }}">AB:C в Telegram</a></dd></div>
+      <div><dt>YouTube</dt><dd><a href="{{ site.youtube }}">Видео</a></dd></div>
+      <div><dt>Часы работы</dt><dd>Со вторника по субботу, с 13:00 до 21:00 по времени Астаны (UTC+5). Воскресенье и понедельник выходные. Перед звонком напишите сообщение с темой разговора.</dd></div>
+      <div><dt>Консультации</dt><dd>Новый клиент начинает с одного платного шага: <a href="{{ '/ru/shop/ielts/' | relative_url }}#ielts-diagnostic">IELTS diagnostic consultation</a>, <a href="{{ '/ru/shop/ielts/' | relative_url }}#ielts-mock">IELTS mock test analysis</a> или <a href="{{ '/ru/shop/admissions/' | relative_url }}#admissions-consultation">Admissions consultation</a>. Заметки и план будут отправлены до конца следующего рабочего дня.</dd></div>
+      <div><dt>Школам и компаниям</dt><dd><a href="{{ '/ru/shop/schools/' | relative_url }}">Семинары и аудит учебных программ</a></dd></div>
+    </dl>
+  </section>
+</div>

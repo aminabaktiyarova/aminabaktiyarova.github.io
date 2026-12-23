@@ -18,7 +18,8 @@ tribute: "https://web.tribute.tg/p/L6f"
 youtube: ""
 inside:
   - "How to map an 11-, 12- or 13-year school system to US grades 9 to 12"
-  - "What to enter for marks, GPA, class rank and leaving examinations, without converting to a 4.0 scale"
-  - "Activities, honors and the three writing sections within their limits"
-  - "The CSS Profile for international families, and the colleges that are need-blind for international applicants"
+  - "What to enter for marks, GPA, class rank and leaving exams, without converting to a 4.0 scale"
+  - "Activities, honors and the 3 writing sections within their limits"
+  - "The CSS Profile for international families"
+  - "Colleges that are need-blind for international applicants"
 ---

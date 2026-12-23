@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 lang: ru
 title: "Очистка сточных вод красильного производства: методологический разбор"
@@ -8,12 +7,11 @@ description: >-
 nav: research
 permalink: /ru/research/self-audit/
 ---
-  <div class="wrap top">
-    <h1>Очистка сточных вод красильного производства: методологический разбор</h1>
-    <p class="meta">Проект 2019 года, разбор завершен в сентябре 2026 года</p>
-  </div>
-
-  <div class="wrap">
+<div class="wrap top">
+  <p class="up"><a href="{{ '/ru/research/' | relative_url }}">Исследования</a></p>
+  <h1 class="long">Очистка сточных вод красильного производства: методологический разбор</h1>
+  <p class="meta">Проект 2019 года, разбор завершен в сентябре 2026 года</p>
+  <div class="article">
     <article class="prose">
       <h2>Проект 2019 года</h2>
       <p>Проект был экспериментальным исследованием удаления красителей из сточных вод. Работа выполнена в 10 классе Назарбаев Интеллектуальной школы в Усть-Каменогорске под руководством школьного учителя химии и доцента кафедры химии регионального университета. Для эксперимента приготовили четыре модельные воды, в каждой из которых смешали два или три промышленных красителя одного класса применения (прямые, кислотные, дисперсные или активные). Каждую воду обработали тремя способами: коагуляцией солью железа(III) или алюминия, фильтрацией через слой сульфоугля и обоими процессами последовательно. Цвет каждой пробы отслеживали фотометром, а pH записывали до и после обработки.</p>
@@ -68,23 +66,23 @@ permalink: /ru/research/self-audit/
       <p>Ниже приведены полный разбор и диплом 2019 года. Тринадцать критериев из раздела 3 и практики из раздела 8 разбора служат чек-листом для первого проекта.</p>
     </article>
 
-    <div class="doc-link">
+    <div class="file">
       <h3 lang="en">Methodological Review and Redesign of My First Research Project</h3>
       <p class="meta">PDF на английском языке, 19 страниц, 286&nbsp;КБ</p>
       <a class="btn" href="{{ '/assets/research/methodological-review-2019.pdf' | relative_url }}">Открыть разбор</a>
     </div>
 
-    <figure class="doc-figure">
+    <figure class="scan">
       <img src="{{ '/assets/research/start-in-science-diploma-2019.jpg' | relative_url }}" width="924" height="1307" loading="lazy"
            alt="Диплом II степени, Бактиярова А.Е., категория «химия», международный конкурс исследовательских работ учащихся, 15 мая 2019 года">
-      <figcaption>Диплом II степени, категория «химия», 15 мая 2019 года.</figcaption>
+      <figcaption class="cap">Диплом II степени, категория «химия», 15 мая 2019 года.</figcaption>
     </figure>
   </div>
-
-
+</div>
 <script>
-document.querySelectorAll('.doc-figure').forEach(function (n) {
+document.querySelectorAll('.scan').forEach(function (n) {
   n.addEventListener('contextmenu', function (e) { e.preventDefault(); });
   n.addEventListener('dragstart', function (e) { e.preventDefault(); });
 });
 </script>
+<script src="{{ '/assets/contents.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

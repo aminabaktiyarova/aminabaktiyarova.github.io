@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 110">
-  <line x1="25" y1="15" x2="25" y2="90" stroke="#0E254E" stroke-width="1.75" stroke-linecap="round"/>
-  <line x1="25" y1="15" x2="75" y2="15" stroke="#0E254E" stroke-width="1.75" stroke-linecap="round"/>
-  <line x1="75" y1="15" x2="75" y2="90" stroke="#0E254E" stroke-width="1.75" stroke-linecap="round"/>
-  <line x1="18" y1="93" x2="82" y2="93" stroke="#0E254E" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M25,15 L59,26 L59,79 L25,90" fill="none" stroke="#0E254E" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-335 -230 2200 2200"><path fill="#0d1e3c" d="M-335-230h2200v2200h-2200z"/><path fill="#f4f2ed" d="M361.4 940.3V877.9H1068.1V940.3ZM1372.6 1412.5 1528.6 1456.4V1486.1H948.7V1456.4L1129.4 1414.5L633.9 289.8L663.4 286L221.7 1408.6L410.4 1456.5V1486.1H0V1456.5L153 1405.6L698.4 37.7H758.5Z"/></svg>

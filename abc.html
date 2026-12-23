@@ -4,111 +4,57 @@ title: AB:C
 description: >-
   Plan an application to a university abroad. Set your English level, the degree and the start date. The planner shows the IELTS date and the deadlines.
 nav: abc
-skin: ab
 permalink: /abc/
 redirect_from:
   - /abc/services/
   - /abc/process/
   - /abc/products/
 ---
-<div class="ab-hero">
-  <canvas id="scene" aria-hidden="true"></canvas>
-  <div class="ab-in">
-    <h1>Building academic careers abroad</h1>
-    <form class="ab-ask" id="ask" aria-label="Application planner">
-      <p>A student with <span class="pick"><select id="now" aria-label="English level now"><option value="0">almost no English</option><option value="200">A2 English</option><option value="400" selected>B1 English</option><option value="600">B2 English</option><option value="800">C1 English</option></select></span> needs IELTS <span class="pick"><select id="band" aria-label="IELTS band needed"><option value="6.0">6.0</option><option value="6.5">6.5</option><option value="7.0" selected>7.0</option><option value="7.5">7.5</option></select></span> for a <span class="pick"><select id="degree" aria-label="Degree"><option value="ba" selected>bachelor's degree</option><option value="ma">funded master's or PhD</option></select></span> in <span class="pick"><select id="where" aria-label="Country"><option value="us" selected>the United States</option><option value="uk">the United Kingdom</option></select></span> from fall <span class="pick"><select id="year" aria-label="Year of entry"></select></span>.</p>
-      <div class="ab-hours">
-        <label for="hours">English study: <output id="hoursOut" for="hours">10 hours a week</output></label>
-        <input type="range" id="hours" min="3" max="25" value="10">
-      </div>
-    </form>
-  </div>
-  <div class="ab-in ab-foot">
-    <dl class="ab-read" id="read" role="status"></dl>
-    <button type="button" class="ab-fix" id="fix" hidden></button>
-  </div>
-</div>
+{%- assign o1 = site.data.shop.admissions_first[0] -%}
+{%- assign o2 = site.data.shop.ielts_first[0] -%}
+{%- assign o3 = site.data.shop.ielts_first[1] -%}
+<div class="wrap top">
+  {% include abc-wordmark.html class="abc-mark" %}
+  <h1>Building academic careers abroad</h1>
+  {% include planner.html %}
 
-{% include planner.html %}
-
-<div class="ab-start" id="how">
-  <div class="ab-in">
+  <section class="sec" id="how">
     <h2>Start with one call or one test</h2>
-    <ul class="tickets">
-      {% capture instant -%}{%- include instant.html id="admissions-consultation" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.admissions_first[0].tribute }}{% endif %}">
-        <span class="k">Choosing where to apply</span>
-        <span class="n">{{ site.data.shop.admissions_first[0].name }}</span>
-        <span class="t">A 90-minute call. Universities, profile, budget, funding, dates.</span>
-        <span class="p">{{ site.data.shop.admissions_first[0].eur }} EUR<small>{{ site.data.shop.admissions_first[0].kzt }} KZT</small></span>
-      </a></li>
-      {% capture instant -%}{%- include instant.html id="ielts-diagnostic" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.ielts_first[0].tribute }}{% endif %}">
-        <span class="k">New to IELTS</span>
-        <span class="n">{{ site.data.shop.ielts_first[0].name }}</span>
-        <span class="t">A 90-minute call. For students new to IELTS.</span>
-        <span class="p">{{ site.data.shop.ielts_first[0].eur }} EUR<small>{{ site.data.shop.ielts_first[0].kzt }} KZT</small></span>
-      </a></li>
-      {% capture instant -%}{%- include instant.html id="ielts-mock" -%}{%- endcapture -%}<li><a href="{% if instant != "" %}{{ instant }}{% else %}{{ site.data.shop.ielts_first[1].tribute }}{% endif %}">
-        <span class="k">You know the format</span>
-        <span class="n">{{ site.data.shop.ielts_first[1].name }}</span>
-        <span class="t">A full Academic mock test at home. Results for each section.</span>
-        <span class="p">{{ site.data.shop.ielts_first[1].eur }} EUR<small>{{ site.data.shop.ielts_first[1].kzt }} KZT</small></span>
-      </a></li>
+    <ul class="cols3 first">
+      <li><h3>{{ o1.name }}</h3><p>A 90-minute call. Universities, profile, budget, funding, dates.</p><div class="buyline"><p class="price" style="margin:0">{{ o1.eur }} EUR<small>{{ o1.kzt }} KZT</small></p>{% include book.html item=o1 %}</div></li>
+      <li><h3>{{ o2.name }}</h3><p>A 90-minute call. For students new to IELTS.</p><div class="buyline"><p class="price" style="margin:0">{{ o2.eur }} EUR<small>{{ o2.kzt }} KZT</small></p>{% include book.html item=o2 %}</div></li>
+      <li><h3>{{ o3.name }}</h3><p>A full Academic mock test at home. For students who know the format.</p><div class="buyline"><p class="price" style="margin:0">{{ o3.eur }} EUR<small>{{ o3.kzt }} KZT</small></p>{% include book.html item=o3 %}</div></li>
     </ul>
-    <p>You get written notes and a plan by the end of the next working day. You can follow the plan alone. You can also book <a href="{{ '/shop/ielts/' | relative_url }}">IELTS lessons</a> or <a href="{{ '/shop/admissions/' | relative_url }}">admissions mentorship</a>. In Kazakhstan, pay with Kaspi. <a href="{{ site.telegram_direct }}">Message me on Telegram</a> for the details.</p>
-  </div>
-</div>
+    <p class="after">You get written notes and a plan by the end of the next working day. You can follow the plan alone. You can also book <a href="{{ '/shop/ielts/' | relative_url }}">IELTS lessons</a> or <a href="{{ '/shop/admissions/' | relative_url }}">admissions mentorship</a>. In Kazakhstan, pay with Kaspi. Write on <a href="{{ site.telegram_direct }}">Telegram</a> for the payment details.</p>
+  </section>
 
-<div class="ab-proof">
-  <div class="ab-in">
-    <h2>Amina Baktiyarova</h2>
-    <p>Admissions and research mentor since 2021. TESOL Certificate, Arizona State University. <a href="{{ '/blog/2026/how-i-learned-english/' | relative_url }}">How I reached C2 in English</a></p>
-    <ol class="ab-line">
-      <li><b>2016</b><span>Summer English classes before grade 7</span></li>
-      <li><b>2019</b><span>Academic program at Stanford University. Full scholarship.</span></li>
-      <li><b>2020</b><span>Academic program at the University of Massachusetts. Full scholarship.</span></li>
-      <li><b>2021</b><span>Academic program at Johns Hopkins University. Full scholarship. IELTS 8.0.</span></li>
-      <li><b>2023</b><span>IELTS 8.5. Reading, Listening, Speaking: 9.0 each.</span></li>
-    </ol>
-  </div>
-</div>
+  <section class="sec">
+    <div class="sec-head"><h2>Amina Baktiyarova</h2><p>Admissions and research mentor since 2021</p></div>
+    <dl class="def">
+      <div><dt>IELTS</dt><dd>8.5 overall. Reading 9.0, Listening 9.0, Speaking 9.0. <a href="{{ '/blog/2026/how-i-learned-english/' | relative_url }}">How I Reached C2 in English</a></dd></div>
+      <div><dt>Full scholarships</dt><dd>Academic programs at Stanford University, the University of Massachusetts and Johns Hopkins University</dd></div>
+      <div><dt>Teaching</dt><dd>TESOL Certificate, Arizona State University</dd></div>
+      <div><dt>Research</dt><dd>Independent research in biomedical data. <a href="{{ '/research/' | relative_url }}">Projects</a></dd></div>
+      <div><dt>Languages</dt><dd>Russian, English and German</dd></div>
+    </dl>
+  </section>
 
-<div class="ab-scope" id="expect">
-  <div class="ab-in">
-    <div>
-      <h2>Included</h2>
-      <ul>
-        <li>Written feedback on every marked task and document</li>
-        <li>One written instruction after every lesson, call and marked task</li>
-        <li>A plan updated every week</li>
-        <li>Replies by the end of the next working day</li>
-        <li>One shared page for the student and the parents. It stays open after the work ends.</li>
-      </ul>
-    </div>
-    <div>
-      <h2>Not included</h2>
-      <ul>
-        <li>A guaranteed band score or admission</li>
-        <li>Essays, letters or applications written for you</li>
-        <li>Submitting applications for you or using your logins</li>
-        <li>Legal or visa services</li>
-        <li>Paying your fees, translations or apostilles</li>
-      </ul>
-    </div>
+  <div class="cols2" id="expect">
+    <section class="sec"><h2>Included</h2><ul class="lines"><li>Written feedback on every marked task and document</li><li>One written instruction after every lesson, call and marked task</li><li>A plan updated every week</li><li>Replies by the end of the next working day</li><li>One shared page for the student and the parents. It stays open after the work ends.</li></ul></section>
+    <section class="sec"><h2>Not included</h2><ul class="lines"><li>A guaranteed band score or admission</li><li>Essays, letters or applications written for you</li><li>Submitting applications for you or using your logins</li><li>Legal or visa services</li><li>Paying your fees, translations or apostilles</li></ul></section>
   </div>
-</div>
 
-<div class="ab-rules" id="rules">
-  <div class="ab-in">
+  <section class="sec" id="rules">
     <h2>Hours and policies</h2>
-    <div>
-      <details open><summary>Hours</summary><p>Tuesday to Saturday, 13:00 to 21:00, Astana time (UTC+5). Messages sent outside these hours get a reply on the next working day.</p></details>
-      <details><summary>Booking</summary><p>Book lessons and calls at least 24 hours ahead. Reschedule at least 6 hours ahead. A session missed without notice counts as held.</p></details>
-      <details><summary>Payment</summary><p>In Kazakhstan, pay in tenge through Kaspi. {% if site.data.buy.live %}Elsewhere, pay in euros by card or PayPal.{% else %}Elsewhere, pay in euros through Tribute.{% endif %} Pay for first steps and reviews when you book. Pay for packages and mentorship before the period starts.</p></details>
-      <details><summary>Pausing</summary><p>You can pause any service at any time. Unused paid days stay valid for 4 weeks. The portal stays open.</p></details>
-      <details><summary>Refunds</summary><p>A paid period is not refunded once it has started. There is one exception: the first lesson or call of the first period shows a poor fit. Then you get the price back minus the hours already worked.</p></details>
-      <details><summary>Student's part</summary><p>Mentorship takes 5 to 10 hours a week. IELTS packages take more. Reply to messages within 1 working day. Write your own essays and letters.</p></details>
-      <details><summary>Privacy</summary><p>Student information stays private. An example from a student's work is published only if the student agrees to that example.</p></details>
-      <p class="ab-small">Schools and companies: <a href="{{ '/shop/schools/' | relative_url }}">workshops and curriculum audits</a>.</p>
-    </div>
-  </div>
+    <dl class="def">
+      <div><dt>Hours</dt><dd>Tuesday to Saturday, 13:00 to 21:00, Astana time (UTC+5). Messages sent outside these hours get a reply on the next working day.</dd></div>
+      <div><dt>Booking</dt><dd>Book lessons and calls at least 24 hours ahead. Reschedule at least 6 hours ahead. A session missed without notice counts as held.</dd></div>
+      <div><dt>Payment</dt><dd>In Kazakhstan, pay in tenge through Kaspi. {% if site.data.buy.live %}Elsewhere, pay in euros by card or PayPal.{% else %}Elsewhere, pay in euros through Tribute.{% endif %} Pay for first steps and reviews when you book. Pay for packages and mentorship before the period starts.</dd></div>
+      <div><dt>Pausing</dt><dd>You can pause any service at any time. Unused paid days stay valid for 4 weeks. The portal stays open.</dd></div>
+      <div><dt>Refunds</dt><dd>A paid period is not refunded once it has started. There is one exception: the first lesson or call of the first period shows a poor fit. Then you get the price back minus the hours already worked.</dd></div>
+      <div><dt>Student's part</dt><dd>Mentorship takes 5 to 10 hours a week. IELTS packages take more. Reply to messages within 1 working day. Write your own essays and letters.</dd></div>
+      <div><dt>Privacy</dt><dd>Student information stays private. An example from a student's work is published only if the student agrees to that example.</dd></div>
+      <div><dt>Schools and companies</dt><dd><a href="{{ '/shop/schools/' | relative_url }}">Workshops and curriculum audits</a></dd></div>
+    </dl>
+  </section>
 </div>

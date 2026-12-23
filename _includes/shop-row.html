@@ -1,76 +1,18 @@
 {%- comment -%}
-  One service row on a Shop service page. include.item is an entry from
-  _data/shop.yml. include.kind: package (IELTS 4-week package), mentorship,
-  school (no booking button), or empty for a single service.
+  One service on a Shop service page. include.item is an entry from
+  _data/shop.yml. include.kind: school (a quoted price and no button), or empty.
 {%- endcomment -%}
+{%- assign ru = false -%}{%- if page.lang == "ru" -%}{%- assign ru = true -%}{%- endif -%}
 {%- assign o = include.item -%}
-{%- assign kind = include.kind -%}
-{%- if page.lang == "ru" -%}
-  {%- assign name = o.name_ru | default: o.name -%}
-  {%- if kind == "package" or kind == "mentorship" -%}{%- assign text = o.suits_ru -%}{%- else -%}{%- assign text = o.text_ru | default: o.text -%}{%- endif -%}
-  {%- assign kzt = o.kzt | replace: ",", "&nbsp;" -%}
-  {%- assign book = "Записаться в " -%}
-  {%- assign now = "Записаться" -%}
-{%- else -%}
-  {%- assign name = o.name -%}
-  {%- if kind == "package" or kind == "mentorship" -%}{%- assign text = o.suits -%}{%- else -%}{%- assign text = o.text -%}{%- endif -%}
-  {%- assign kzt = o.kzt -%}
-  {%- assign book = "Book on " -%}
-  {%- assign now = "Book now" -%}
-{%- endif -%}
-{%- capture instant -%}{%- include instant.html id=o.id -%}{%- endcapture -%}
-<li>
-  <div class="offer-what">
-    <h3>{{ name }}</h3>
-    <p>{{ text }}</p>
-    {%- if kind == "package" %}
-    <dl class="specs">
-      {%- if page.lang == "ru" %}
-      <dt>Уроки</dt><dd>{{ o.lessons_ru }}</dd>
-      <dt>Пробные тесты</dt><dd>{{ o.mocks_ru }}</dd>
-      <dt>Проверка работ Writing</dt><dd>{{ o.writing_ru }}</dd>
-      <dt>Разбор голосовых сообщений</dt><dd>{{ o.voice_ru }}</dd>
-      {%- else %}
-      <dt>Lessons</dt><dd>{{ o.lessons }}</dd>
-      <dt>Full mock tests</dt><dd>{{ o.mocks }}</dd>
-      <dt>Writing task reviews</dt><dd>{{ o.writing }}</dd>
-      <dt>Voice note feedback</dt><dd>{{ o.voice }}</dd>
-      {%- endif %}
-    </dl>
-    {%- elsif kind == "mentorship" %}
-    <dl class="specs">
-      {%- if page.lang == "ru" %}
-      <dt>Звонки по 60 минут</dt><dd>{{ o.calls_ru }}</dd>
-      <dt>Проверка документов</dt><dd>{{ o.review_ru }}</dd>
-      <dt>Поддержка в чате</dt><dd>{{ o.chat_ru }}</dd>
-      {%- else %}
-      <dt>Calls of 60 minutes</dt><dd>{{ o.calls }}</dd>
-      <dt>Written review</dt><dd>{{ o.review }}</dd>
-      <dt>Chat support</dt><dd>{{ o.chat }}</dd>
-      {%- endif %}
-    </dl>
-    {%- endif %}
-  </div>
-  <div class="offer-buy">
-    {%- if kind == "school" %}
-    {%- if page.lang == "ru" %}
-    <span class="eur">{{ o.price_ru }}</span>{% if o.kzt_ru != "" %}<span class="kzt">{{ o.kzt_ru }}</span>{% endif %}
+<li{% if o.id %} id="{{ o.id }}"{% endif %}>
+  <h3>{% if ru %}{{ o.name_ru | default: o.name }}{% else %}{{ o.name }}{% endif %}</h3>
+  <p class="what">{% if ru %}{{ o.text_ru }}{% else %}{{ o.text }}{% endif %}</p>
+  <div class="buyline">
+    {%- if include.kind == "school" %}
+    <p class="price">{% if ru %}{{ o.price_ru }}<small>{{ o.kzt_ru }}</small>{% else %}{{ o.price }}<small>{{ o.kzt }}</small>{% endif %}</p>
     {%- else %}
-    <span class="eur">{{ o.price }}</span>{% if o.kzt != "" %}<span class="kzt">{{ o.kzt }}</span>{% endif %}
-    {%- endif %}
-    {%- else %}
-    <span class="eur">{{ o.eur }} EUR</span>
-    <span class="kzt">{{ kzt }} KZT</span>
-    {%- if instant != "" %}
-    <a class="btn buy" href="{{ instant }}">{{ now }}</a>
-    {%- if o.tribute and o.tribute != "" %}
-    <a class="also" href="{{ o.tribute }}">{% if page.lang == "ru" %}Оплатить в Tribute{% else %}Pay on Tribute{% endif %}</a>
-    {%- endif %}
-    {%- elsif o.tribute and o.tribute != "" %}
-    <a class="btn" href="{{ o.tribute }}">{{ book }}Tribute</a>
-    {%- else %}
-    <a class="btn" href="{{ site.telegram_direct }}">{{ book }}Telegram</a>
-    {%- endif %}
+    <p class="price">{{ o.eur }} EUR<small>{% if ru %}{{ o.kzt | replace: ",", "&nbsp;" }}{% else %}{{ o.kzt }}{% endif %} KZT</small></p>
+    {% include book.html item=o %}
     {%- endif %}
   </div>
 </li>

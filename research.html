@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 title: Research
 description: >-
@@ -7,33 +6,27 @@ description: >-
 nav: research
 permalink: /research/
 ---
-  <div class="wrap top">
-    <h1>Research</h1>
-    <p class="lede">Two open projects in biomedical data are underway.</p>
-  </div>
+<div class="wrap top">
+  <h1>Research</h1>
+  <p class="lede">Two open projects in biomedical data are underway.</p>
 
-  <div class="wrap">
-    <section>
-      <h2>Current projects</h2>
-      <ul class="entries">
-        <li>
-          <h3><a href="{{ '/research/tb-drug-resistance/' | relative_url }}">Bedaquiline and clofazimine resistance in tuberculosis</a></h3>
-          <p>An open, versioned resource that measures how mutations in <i>Rv0678</i>, <i>pepQ</i> and <i>atpE</i> shift bedaquiline and clofazimine MICs, computed from the CRyPTIC Consortium dataset. Data tables and software released on October 6, 2026.</p>
-        </li>
-        <li>
-          <h3>Central Asian medicinal plants</h3>
-          <p>A computable knowledge base of the chemistry and traditional use of medicinal plants from Central Asia, a region that global databases cover poorly.</p>
-        </li>
-      </ul>
-    </section>
+  <section class="sec">
+    <h2>Current projects</h2>
+    <div class="work">
+      <h3><a href="{{ '/research/tb-drug-resistance/' | relative_url }}">Bedaquiline and clofazimine resistance in tuberculosis</a></h3>
+      <div><p style="margin-top:0">An open, versioned resource. It measures how mutations in <i>Rv0678</i>, <i>pepQ</i> and <i>atpE</i> shift the minimum inhibitory concentration (MIC) of bedaquiline and clofazimine. It is computed from the CRyPTIC Consortium dataset. Data tables and software were released on October 6, 2026.</p><div style="margin-top:36px">{% include mic-figure.html %}</div></div>
+    </div>
+    <div class="work">
+      <h3>Central Asian medicinal plants</h3>
+      <p style="margin-top:0">A computable knowledge base of the chemistry and traditional use of medicinal plants from Central Asia. Global databases cover the region poorly.</p>
+    </div>
+  </section>
 
-    <section>
-      <h2>Earlier work</h2>
-      <ul class="entries">
-        <li>
-          <h3><a href="{{ '/research/self-audit/' | relative_url }}">Purification of Wastewater from Dye Production</a></h3>
-          <p>A grade 10 chemistry project on dye removal from textile wastewater, with the public review of its methods written in 2026.</p>
-        </li>
-      </ul>
-    </section>
-  </div>
+  <section class="sec">
+    <h2>Earlier work</h2>
+    <div class="work">
+      <h3><a href="{{ '/research/self-audit/' | relative_url }}">Purification of Wastewater from Dye Production</a></h3>
+      <p style="margin-top:0">A grade 10 chemistry project on dye removal from textile wastewater. A public review of its methods was written in 2026.</p>
+    </div>
+  </section>
+</div>

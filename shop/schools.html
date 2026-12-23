@@ -2,26 +2,22 @@
 layout: default
 title: Schools and companies
 description: >-
-  Workshops, webinars, curriculum audits, curriculum design and partnerships for schools, language centers and education companies.
+  Workshops, webinars and curriculum audits for schools, language centers and education companies.
 nav: shop
-skin: ab
 permalink: /shop/schools/
 ---
-{%- assign shop = site.data.shop -%}
-  <p class="wrap crumbs"><a href="{{ '/shop/' | relative_url }}">Shop</a></p>
-  <div class="wrap top">
-    <h1>Schools and companies</h1>
-    <p class="lede">You get a written quote. Work starts after payment.</p>
-  </div>
+<div class="wrap top">
+  <p class="up"><a href="{{ '/shop/' | relative_url }}">Shop</a></p>
+  <h1>Schools and companies</h1>
+  <p class="lede">You get a written quote. Work starts after payment.</p>
 
-  <div class="wrap">
-    <section>
-      <h2>Services</h2>
-      <ul class="offers">
-        {%- for o in shop.schools %}
-        {% include shop-row.html item=o kind="school" %}
-        {%- endfor %}
-      </ul>
-      <p class="actions after"><a class="btn" href="mailto:{{ site.email }}">Email me</a><a class="btn" href="{{ site.telegram_direct }}">Message on Telegram</a></p>
-    </section>
-  </div>
+  <section class="sec">
+    <h2>Services</h2>
+    <ul class="offers" style="margin-top:28px">
+      {%- for o in site.data.shop.schools %}
+      {% include shop-row.html item=o kind="school" %}
+      {%- endfor %}
+    </ul>
+    <div class="btns" style="margin-top:32px"><a class="btn" href="mailto:{{ site.email }}">Email</a><a class="btn" href="{{ site.telegram_direct }}">Telegram</a></div>
+  </section>
+</div>

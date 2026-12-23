@@ -17,7 +17,7 @@ tribute: "https://web.tribute.tg/p/I7E"
 youtube: ""
 inside:
   - "What to ask a teacher for, and when"
-  - "What to give them so the letter says something specific"
-  - "How submission works"
+  - "What to give a teacher before the letter is written"
+  - "How the letter is submitted"
   - "What to do when the letter is written in Russian"
 ---

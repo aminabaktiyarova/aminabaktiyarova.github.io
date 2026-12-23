@@ -4,43 +4,38 @@ title: IELTS lessons
 description: >-
   IELTS diagnostic consultation, mock test analysis, 4-week lesson packages and writing task reviews. Prices in euros and tenge.
 nav: shop
-skin: ab
 permalink: /shop/ielts/
 ---
-{%- assign shop = site.data.shop -%}
-  <p class="wrap crumbs"><a href="{{ '/shop/' | relative_url }}">Shop</a></p>
-  <div class="wrap top">
-    <h1>IELTS lessons</h1>
-  </div>
+<div class="wrap top">
+  <p class="up"><a href="{{ '/shop/' | relative_url }}">Shop</a></p>
+  <h1>IELTS lessons</h1>
 
-  <div class="wrap">
-    <section>
-      <h2>First steps</h2>
-      <p class="intro">Every new IELTS student starts with one of these two.</p>
-      <ul class="offers">
-        {%- for o in shop.ielts_first %}
-        {% include shop-row.html item=o %}
-        {%- endfor %}
-      </ul>
-    </section>
+  <section class="sec">
+    <h2>First steps</h2>
+    <p class="intro">Every new IELTS student starts with one of these two.</p>
+    <ul class="offers" style="margin-top:28px">
+      {%- for o in site.data.shop.ielts_first %}
+      {% include shop-row.html item=o %}
+      {%- endfor %}
+    </ul>
+  </section>
 
-    <section>
-      <h2>4-week packages</h2>
-      <p class="intro">Lessons are online. Each lesson is 1.5 hours. The first step shows which package fits.</p>
-      <ul class="offers">
-        {%- for o in shop.ielts_packages %}
-        {% include shop-row.html item=o kind="package" %}
-        {%- endfor %}
-      </ul>
-      <p class="after">Every package starts with an individual learning plan. Every package includes a resources folder. Packages with lessons also include: slides for every lesson, every mock test marked in all four sections, written feedback on each mock test, a plan update every week, the five <a href="{{ '/shop/' | relative_url }}">IELTS handbooks</a>.</p>
-    </section>
+  <section class="sec">
+    <h2>4-week packages</h2>
+    <div style="margin-top:32px">{% include packages.html items=site.data.shop.ielts_packages kind="package" %}</div>
+    <p class="after">Lessons are online. Each lesson is 1.5 hours. The first step shows which package fits.</p>
+    <dl class="def" style="margin-top:32px">
+      <div><dt>In every package</dt><dd>An individual learning plan. A resources folder.</dd></div>
+      <div><dt>In packages with lessons</dt><dd>Slides for every lesson. Every mock test marked in all 4 sections. Written feedback on each mock test. A plan update every week. The 5 <a href="{{ '/shop/' | relative_url }}#handbooks">IELTS handbooks</a>.</dd></div>
+    </dl>
+  </section>
 
-    <section>
-      <h2>Single review</h2>
-      <ul class="offers">
-        {%- for o in shop.ielts_reviews %}
-        {% include shop-row.html item=o %}
-        {%- endfor %}
-      </ul>
-    </section>
-  </div>
+  <section class="sec">
+    <h2>Single review</h2>
+    <ul class="offers" style="margin-top:28px">
+      {%- for o in site.data.shop.ielts_reviews %}
+      {% include shop-row.html item=o %}
+      {%- endfor %}
+    </ul>
+  </section>
+</div>

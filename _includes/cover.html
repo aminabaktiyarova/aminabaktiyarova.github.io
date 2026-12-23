@@ -1,15 +1,12 @@
 {%- comment -%}
-  The product cover: a drawing with the title over it. include.p is the
-  product's English file in _products/. cover-art.html holds the drawings.
+  The product cover. include.p is the product's English file in _products/.
+  cover-art.html holds the drawings. IELTS covers are navy, admissions covers
+  burgundy. Longer titles get a smaller size.
 {%- endcomment -%}
 {%- assign c = include.p -%}
 {%- assign slug = c.url | split: "/" | last -%}
-<div class="cover {{ slug }}"{% if c.cover_lang %} lang="{{ c.cover_lang }}"{% endif %} aria-hidden="true">
+<div class="cover{% if c.area != 'IELTS' %} adm{% endif %}{% if c.cover_title.size > 50 %} xl{% endif %}"{% if c.cover_lang %} lang="{{ c.cover_lang }}"{% endif %} aria-hidden="true">
   {% include cover-art.html slug=slug %}
-  <div class="cover-body">
-    <p class="cover-title">{{ c.cover_title }}</p>
-    <p class="cover-sub">{{ c.cover_sub }}</p>
-    <span class="cover-rule"></span>
-  </div>
-  <span class="cover-mark">{% include abc-wordmark.html hidden=true %}</span>
+  <p>{{ c.cover_title }}</p>
+  {% include abc-wordmark.html hidden=true %}
 </div>

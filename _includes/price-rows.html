@@ -1,0 +1,19 @@
+{%- comment -%}
+  Rows of the price list on /shop/. include.items is a list from
+  _data/shop.yml, include.url the page that describes it, include.after words
+  added to each name.
+{%- endcomment -%}
+{%- assign ru = false -%}{%- if page.lang == "ru" -%}{%- assign ru = true -%}{%- endif -%}
+{%- for o in include.items %}
+<tr>
+  <th scope="row"><a href="{{ include.url | relative_url }}{% if o.id %}#{{ o.id }}{% endif %}">{{ include.before }}{% unless include.noname %}{% if ru %}{{ o.name_ru | default: o.name }}{% else %}{{ o.name }}{% endif %}{% endunless %}{{ include.after }}</a></th>
+  <td>{% if ru %}{{ o.short_ru | default: o.suits_ru | default: o.text_ru }}{% else %}{{ o.short | default: o.suits | default: o.text }}{% endif %}</td>
+  {%- if o.price %}
+  <td class="eur">{% if ru %}{{ o.price_ru }}{% else %}{{ o.price }}{% endif %}</td>
+  <td class="kzt">{% if ru %}{{ o.kzt_ru }}{% else %}{{ o.kzt }}{% endif %}</td>
+  {%- else %}
+  <td class="eur">{{ o.eur }} EUR</td>
+  <td class="kzt">{% if ru %}{{ o.kzt | replace: ",", "&nbsp;" }}{% else %}{{ o.kzt }}{% endif %} KZT</td>
+  {%- endif %}
+</tr>
+{%- endfor %}

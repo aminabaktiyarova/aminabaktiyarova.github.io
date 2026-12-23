@@ -3,7 +3,7 @@ layout: default
 ---
 {%- comment -%}
   One AB:E learning path. The page sets path: <name>; everything shown comes
-  from _data/abe/<name>.yml. assets/abe.js turns the step list into the map.
+  from _data/abe/<name>.yml. assets/abe.js turns the step list into the scale, the dates and the progress.
 {%- endcomment -%}
 {%- if page.lang == "ru" -%}{%- assign L = "ru" -%}{%- assign ru = true -%}{%- else -%}{%- assign L = "en" -%}{%- assign ru = false -%}{%- endif -%}
 {%- assign d = site.data.abe[page.path] -%}
@@ -15,114 +15,110 @@ layout: default
 {%- else -%}
   {%- capture checked -%}{{ d.checked | date: "%B %-d, %Y" }}{%- endcapture -%}
 {%- endif -%}
-<div class="path-hero" id="abe-path" data-path="{{ page.path }}">
-  <div class="ab-in path-head">
+<div class="wrap top" id="abe-path" data-path="{{ page.path }}">
+  <p class="up"><a href="{% if ru %}{{ '/ru/abe/' | relative_url }}{% else %}{{ '/abe/' | relative_url }}{% endif %}">AB:E</a></p>
+  <div class="path-head">
     <div>
-      <p class="path-up"><a href="{% if ru %}{{ '/ru/abe/' | relative_url }}{% else %}{{ '/abe/' | relative_url }}{% endif %}">AB:E</a></p>
       <h1>{{ d.title[L] }}</h1>
-      <p class="path-lead">{{ page.lead }}</p>
+      <p class="lede">{{ page.lead }}</p>
     </div>
     <form class="path-set" onsubmit="return false">
-      <label for="start">{% if ru %}Начать с{% else %}Start from{% endif %}</label>
-      <span class="pick"><select id="start">
-        <option value="">{% if ru %}входного теста{% else %}the placement test{% endif %}</option>
+      <div><label for="start">{% if ru %}Начать с{% else %}Start from{% endif %}</label>
+      <select id="start">
+        <option value="">{% if ru %}входного теста{% else %}Placement test{% endif %}</option>
         {%- for st in d.stages %}{% if st.n > 0 %}
         {%- if page.start_by == "step" %}{% for s in st.steps %}
         <option value="step-{{ st.n }}-{{ forloop.index }}">{{ s.name[L] }}</option>{% endfor %}
         {%- else %}
         <option value="step-{{ st.n }}-1">{{ st.title[L] }}</option>{% endif %}
         {%- endif %}{% endfor %}
-      </select></span>
-      <label for="week">{% if ru %}Занятия{% else %}Study time{% endif %} <output id="weekOut" for="week">10</output></label>
-      <input type="range" id="week" min="3" max="30" value="10">
+      </select></div>
+      <div><label for="week">{% if ru %}Занятия{% else %}Study time{% endif %} <output id="weekOut" for="week">10</output></label>
+      <input type="range" id="week" min="3" max="30" value="10"></div>
     </form>
   </div>
-  <div class="map" id="map" tabindex="0" aria-label="{% if ru %}Карта плана{% else %}Map of the path{% endif %}">
-    <svg id="map-art" aria-hidden="true" focusable="false"></svg>
-    <div class="pins" id="pins"></div>
-  </div>
-  <div class="path-now">
-    <div class="ab-in">
-      <dl class="ab-read" role="status">
-        <div class="main"><dt>{% if ru %}Сдано{% else %}Passed{% endif %}</dt><dd id="r-done"></dd></div>
-        <div><dt>{% if ru %}Осталось{% else %}Left{% endif %}</dt><dd id="r-left"></dd></div>
-        <div><dt>{% if ru %}Последний тест{% else %}Last test{% endif %}</dt><dd id="r-end"></dd></div>
-        <button type="button" id="reset">{% if ru %}Начать заново{% else %}Start over{% endif %}</button>
-      </dl>
-      <div class="panel" id="panel">
-        <div class="panel-top">
-          <p id="panel-stage"></p>
-          <h2 id="panel-name"></h2>
-          <p id="panel-hours"></p>
-        </div>
-        <div class="panel-body" id="panel-body"></div>
-        <div class="panel-go">
-          <button type="button" class="ab-fix" id="toggle"></button>
-          <button type="button" class="step-nav" id="prev" aria-label="{% if ru %}Предыдущий шаг{% else %}Previous step{% endif %}">&#8592;</button>
-          <button type="button" class="step-nav" id="next" aria-label="{% if ru %}Следующий шаг{% else %}Next step{% endif %}">&#8594;</button>
-        </div>
-      </div>
-      <p class="path-note">{% if ru %}Отметки хранятся только в этом браузере.{% else %}Your progress is saved in this browser only.{% endif %}</p>
-    </div>
-  </div>
-</div>
 
-<div class="path-stages" id="stages">
-  <div class="ab-in">
-    <h2>{% if ru %}Все шаги{% else %}All steps{% endif %}</h2>
+  <div class="scale" id="scale" aria-hidden="true">
+    {%- for st in d.stages %}
+    {%- assign sh = 0 -%}{%- for s in st.steps -%}{%- assign sh = sh | plus: s.hours -%}{%- endfor -%}
+    {%- assign ci = forloop.index0 %}
+    <div class="scale-stage" style="--h:{{ sh }}"><div class="scale-bars">{% for s in st.steps %}<button type="button" tabindex="-1" style="--h:{{ s.hours }}" title="{{ s.name[L] | escape }}, {{ s.hours }} {% if ru %}ч{% else %}h{% endif %}"></button>{% endfor %}</div><p>{{ codes[ci] | strip }}<small></small></p></div>
+    {%- endfor %}
   </div>
+
+  <div class="read-row">
+    <dl class="read" role="status">
+      <div><dt>{% if ru %}Сдано{% else %}Passed{% endif %}</dt><dd id="r-done"></dd></div>
+      <div><dt>{% if ru %}Осталось{% else %}Left{% endif %}</dt><dd id="r-left"></dd></div>
+      <div><dt>{% if ru %}Последний тест{% else %}Last test{% endif %}</dt><dd id="r-end"></dd></div>
+    </dl>
+    <p class="cap">{% if ru %}Отметки хранятся только в этом браузере.{% else %}Your progress is saved in this browser only.{% endif %} <button type="button" class="link" id="reset">{% if ru %}Начать заново{% else %}Start over{% endif %}</button></p>
+  </div>
+
+  <div class="panel" id="panel">
+    <div>
+      <p class="cap" id="panel-stage"></p>
+      <h2 id="panel-name"></h2>
+      <div class="go">
+        <button type="button" class="btn" id="toggle"></button>
+        <button type="button" class="btn" id="prev" aria-label="{% if ru %}Предыдущий шаг{% else %}Previous step{% endif %}">&#8592;</button>
+        <button type="button" class="btn" id="next" aria-label="{% if ru %}Следующий шаг{% else %}Next step{% endif %}">&#8594;</button>
+      </div>
+    </div>
+    <div class="step-body" id="panel-body"></div>
+  </div>
+
+  <section class="sec" id="rules" style="margin-bottom:clamp(72px,9.5vw,128px)">
+    <h2>{% if ru %}Правила{% else %}Rules{% endif %}</h2>
+    <ol class="prose lines" style="max-width:none">{% for r in d.rules %}<li>{{ r[L] | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ol>
+  </section>
+
+  <h2 class="sr" id="stages">{% if ru %}Все шаги{% else %}All steps{% endif %}</h2>
   {%- for st in d.stages %}
   {%- assign sh = 0 -%}{%- for s in st.steps -%}{%- assign sh = sh | plus: s.hours -%}{%- endfor -%}
   {%- assign ci = forloop.index0 %}
-  <section class="stage s{{ st.n }}" id="stage-{{ st.n }}" data-title="{{ st.title[L] | escape }}" data-code="{{ codes[ci] | strip }}">
-    <div class="ab-in">
-      <div class="stage-head">
-        <p class="stage-code" aria-hidden="true">{{ codes[ci] | strip }}</p>
-        {%- assign code = codes[ci] | strip %}
-        <h3{% if code == st.title[L] %} class="sr-only"{% endif %}>{{ st.title[L] }}</h3>
-        <p>{% include abe-num.html n=sh ru=ru %} {% if ru %}ч{% else %}hours{% endif %}</p>
-        <p class="stage-exit"><b>{% if ru %}Итоговый тест{% else %}Exit test{% endif %}</b>{{ st.exit[L] }}</p>
-        <div class="stage-intro">{{ st.intro[L] | markdownify }}</div>
-      </div>
-      <ol>
-        {%- for s in st.steps %}
-        <li class="step" id="step-{{ st.n }}-{{ forloop.index }}" data-stage="{{ st.n }}" data-hours="{{ s.hours }}" data-name="{{ s.name[L] | escape }}">
-          <button type="button" class="check" aria-pressed="false" aria-label="{% if ru %}Тест сдан{% else %}Test passed{% endif %}: {{ s.name[L] | escape }}"></button>
-          <details>
-            <summary><span>{{ s.name[L] }}</span><small>{{ s.hours }} {% if ru %}ч{% else %}h{% endif %}</small></summary>
-            <div class="step-body">
-              <div class="step-do">
-                {{ s.scope[L] | markdownify }}
-                <ul class="step-links">{% for k in s.links %}<li><a href="{{ k.url }}"><b>{{ k.title }}</b>{% if k.by %}<span>{{ k.by }}</span>{% endif %}</a></li>{% endfor %}</ul>
-              </div>
-              <div class="step-test"><b>{% if ru %}Тест{% else %}Test{% endif %}</b>{{ s.exit[L] | markdownify }}</div>
-            </div>
-          </details>
-        </li>
-        {%- endfor %}
-      </ol>
+  {%- assign code = codes[ci] | strip %}
+  <section class="stagebox" id="stage-{{ st.n }}" data-title="{{ st.title[L] | escape }}">
+    <div class="side">
+      <p class="code" aria-hidden="true">{{ code }}</p>
+      <h3{% if code == st.title[L] %} class="sr"{% endif %}>{{ st.title[L] }}</h3>
+      <p class="cap">{% include abe-num.html n=sh ru=ru %} {% if ru %}ч{% else %}hours{% endif %}</p>
+      <div>{{ st.intro[L] | markdownify }}</div>
+      <p><b>{% if ru %}Итоговый тест{% else %}Exit test{% endif %}</b>{{ st.exit[L] }}</p>
     </div>
+    <ol>
+      {%- for s in st.steps %}
+      <li class="step" id="step-{{ st.n }}-{{ forloop.index }}" data-stage="{{ st.n }}" data-hours="{{ s.hours }}" data-name="{{ s.name[L] | escape }}">
+        <button type="button" class="check" aria-pressed="false" aria-label="{% if ru %}Тест сдан{% else %}Test passed{% endif %}: {{ s.name[L] | escape }}"></button>
+        <details>
+          <summary><span>{{ s.name[L] }}</span><small>{{ s.hours }} {% if ru %}ч{% else %}h{% endif %}</small></summary>
+          <div class="step-body">
+            <div class="step-do">
+              {{ s.scope[L] | markdownify }}
+              <ul class="step-links">{% for k in s.links %}<li><a href="{{ k.url }}">{{ k.title }}</a>{% if k.by %}<span>{{ k.by }}</span>{% endif %}</li>{% endfor %}</ul>
+            </div>
+            <div class="step-test"><b>{% if ru %}Тест{% else %}Test{% endif %}</b>{{ s.exit[L] | markdownify }}</div>
+          </div>
+        </details>
+      </li>
+      {%- endfor %}
+    </ol>
   </section>
   {%- endfor %}
-</div>
 
-<div class="path-info">
-  <div class="ab-in">
-    <details open id="rules"><summary>{% if ru %}Правила{% else %}Rules{% endif %}</summary>
-      <ol>{% for r in d.rules %}<li>{{ r[L] | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ol></details>
-    <details id="overview"><summary>{% if ru %}О плане{% else %}About this path{% endif %}</summary>
-      <dl class="terms">
-        {%- for row in d.overview %}
-        <dt>{{ row.term[L] }}</dt><dd>{{ row.text[L] | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd>
-        {%- endfor %}
-        <dt>{% if ru %}Проверено{% else %}Checked{% endif %}</dt><dd>{{ checked }}</dd>
-      </dl></details>
-    <details><summary>{% if ru %}Часы{% else %}Hours{% endif %}</summary>{{ d.hours_note[L] | markdownify }}</details>
-    {%- for x in d.extra %}
-    <details><summary>{{ x.heading[L] }}</summary>{{ x.body[L] | markdownify }}</details>
-    {%- endfor %}
-    <details id="sources"><summary>{% if ru %}Источники{% else %}Sources{% endif %}</summary>
-      <ul>{% for s in d.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a>, {{ s.by }}</li>{% endfor %}</ul></details>
-  </div>
+  <section class="sec" id="overview" style="margin-top:40px">
+    <h2>{% if ru %}О плане{% else %}About this path{% endif %}</h2>
+    <dl class="def">
+      {%- for row in d.overview %}
+      <div><dt>{{ row.term[L] }}</dt><dd>{{ row.text[L] | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>
+      {%- endfor %}
+      <div><dt>{% if ru %}Часы{% else %}Hours{% endif %}</dt><dd>{{ d.hours_note[L] | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>
+      {%- for x in d.extra %}
+      <div id="{{ x.heading.en | slugify }}"><dt>{{ x.heading[L] }}</dt><dd class="prose">{{ x.body[L] | markdownify }}</dd></div>
+      {%- endfor %}
+      <div id="sources"><dt>{% if ru %}Источники{% else %}Sources{% endif %}</dt><dd class="prose"><ul>{% for s in d.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a>, {{ s.by }}</li>{% endfor %}</ul></dd></div>
+      <div><dt>{% if ru %}Проверено{% else %}Checked{% endif %}</dt><dd>{{ checked }}</dd></div>
+    </dl>
+  </section>
 </div>
 <script src="{{ '/assets/abe.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

@@ -1,45 +1,37 @@
 ---
-skin: ab
 layout: default
 lang: ru
 title: AB:E
 description: >-
-  AB:E публикует пошаговые планы изучения предметов по бесплатным открытым материалам, с итоговым тестом на каждом шаге; опубликованы планы по английскому и математике.
+  Бесплатные пошаговые планы изучения английского и математики. У каждого шага есть открытый материал, часы и тест.
 nav: abe
 permalink: /ru/abe/
 ---
-<div class="abe-hero">
-  <div class="ab-in">
-    <h1>{% include abe-wordmark.html %}</h1>
-    <p>Бесплатные планы изучения предметов. У каждого шага есть материал, часы и тест.</p>
-  </div>
-</div>
-{%- assign paths = "" | split: "" -%}
-{%- for p in site.data.abe -%}{%- assign paths = paths | push: p[1] -%}{%- endfor -%}
-{%- assign paths = paths | sort: "order" -%}
-<div class="abe-cards">
-  {%- for d in paths %}
-  {%- include abe-totals.html d=d %}
-  <a href="{{ '/ru/abe/' | append: d.slug | append: '/' | relative_url }}" data-path="{{ d.slug }}" data-steps="{%- for st in d.stages -%}{%- for s in st.steps -%}{{ st.n }}:{{ s.hours }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}">
-    <svg aria-hidden="true" preserveAspectRatio="xMidYMid slice"></svg>
-    <span class="abe-card"><b>{{ d.title.ru }}</b><span>{% include abe-num.html n=abe_hours ru=true %} ч<br>{{ d.stages.size }} этапов<br>{{ abe_steps }} шагов</span><em>Открыть план</em></span>
-  </a>
-  {%- endfor %}
-</div>
-<div class="abe-how">
-  <div class="ab-in">
+<div class="wrap top">
+  <h1>{% include abe-wordmark.html class="abe-mark" %}</h1>
+  <p class="lede">Бесплатные планы изучения предметов. У каждого шага есть материал, часы и тест.</p>
+  {%- assign paths = "" | split: "" -%}
+  {%- for p in site.data.abe -%}{%- assign paths = paths | push: p[1] -%}{%- endfor -%}
+  {%- assign paths = paths | sort: "order" -%}
+  <ul class="paths" style="margin-top:clamp(40px,5vw,72px)">
+    {%- for d in paths %}
+    {%- include abe-totals.html d=d %}
+    <li><a href="{{ '/ru/abe/' | append: d.slug | append: '/' | relative_url }}">
+      <div class="line"><h2>{{ d.title.ru }}</h2><p>{% include abe-num.html n=abe_hours ru=true %} ч, {{ d.stages.size }} этапов, {{ abe_steps }} шагов</p></div>
+      <div class="scale" aria-hidden="true">
+        {%- for st in d.stages %}
+        {%- assign sh = 0 -%}{%- for s in st.steps -%}{%- assign sh = sh | plus: s.hours -%}{%- endfor %}
+        <div class="scale-stage" style="--h:{{ sh }}"><div class="scale-bars">{% for s in st.steps %}<i style="--h:{{ s.hours }}"></i>{% endfor %}</div><p>{% if d.slug == "english" %}{% if st.n == 0 %}&nbsp;{% else %}{{ st.title.en | split: " " | last }}{% endif %}{% elsif st.n == 0 %}&nbsp;{% else %}{{ st.n }}{% endif %}</p></div>
+        {%- endfor %}
+      </div>
+    </a></li>
+    {%- endfor %}
+  </ul>
+  <p class="cap" style="margin-top:36px">Полосы нарисованы в масштабе. Один блок соответствует одному шагу, а его ширина показывает число часов.</p>
+
+  <section class="sec">
     <h2>Как это устроено</h2>
-    <dl><div><dt>Материалы</dt><dd>Все материалы бесплатны. Их выпускают университеты, экзаменационные центры, телерадиокомпании и открытые проекты.</dd></div><div><dt>Порядок</dt><dd>Входной тест показывает, с какого шага начать. Дальше шаги идут по порядку.</dd></div><div><dt>Тесты</dt><dd>Каждый шаг заканчивается тестом с ключом, решениями или автоматической оценкой. Шаг пройден, когда тест сдан без записей и помощи.</dd></div><div><dt>Часы</dt><dd>Часы указывает автор материала. Если автор их не указал, AB:E дает свою оценку и отмечает это.</dd></div></dl>
-    <p>Новые планы появляются сначала в Telegram. <a href="{{ site.telegram_channel }}">Канал AB:C</a></p>
-  </div>
+    <dl class="cols4 stack"><div><dt>Материалы</dt><dd>Все материалы бесплатны. Их выпускают университеты, экзаменационные центры, телерадиокомпании и открытые проекты.</dd></div><div><dt>Порядок</dt><dd>Входной тест показывает, с какого шага начать. Дальше шаги идут по порядку.</dd></div><div><dt>Тесты</dt><dd>Каждый шаг заканчивается тестом с ключом, решениями или автоматической оценкой. Шаг пройден, когда тест сдан без записей и помощи.</dd></div><div><dt>Часы</dt><dd>Часы указывает автор материала. Если автор их не указал, AB:E дает свою оценку и отмечает это.</dd></div></dl>
+    <p class="after" style="margin-top:44px">Новые планы появляются сначала в Telegram. <a href="{{ site.telegram_channel }}">Канал AB:C</a></p>
+  </section>
 </div>
-<script src="{{ '/assets/abe.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-<script>
-document.querySelectorAll('.abe-cards a').forEach(function (a) {
-  var steps = a.dataset.steps.split(',').map(function (s) { s = s.split(':'); return { st: +s[0], h: +s[1] }; });
-  steps.forEach(function (s, i) { s.first = !i || steps[i - 1].st !== s.st; s.last = i === steps.length - 1 || steps[i + 1].st !== s.st; });
-  var svg = a.querySelector('svg'), W = 1000, H = 620;
-  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-  svg.innerHTML = AbeScene.scene(AbeScene.route(steps, W, H, a.dataset.path), W, H, a.dataset.path, true);
-});
-</script>

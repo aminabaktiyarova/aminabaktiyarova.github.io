@@ -3,26 +3,22 @@ layout: default
 lang: ru
 title: Школы и компании
 description: >-
-  Семинары и вебинары, аудит и разработка учебных программ, партнерство для школ, языковых центров и образовательных компаний.
+  Семинары, вебинары и аудит учебных программ для школ, языковых центров и образовательных компаний.
 nav: shop
-skin: ab
 permalink: /ru/shop/schools/
 ---
-{%- assign shop = site.data.shop -%}
-  <p class="wrap crumbs"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
-  <div class="wrap top">
-    <h1>Школы и компании</h1>
-    <p class="lede">Стоимость будет сообщена письменно. Работа начнется после оплаты.</p>
-  </div>
+<div class="wrap top">
+  <p class="up"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
+  <h1>Школы и компании</h1>
+  <p class="lede">Стоимость будет сообщена письменно. Работа начнется после оплаты.</p>
 
-  <div class="wrap">
-    <section>
-      <h2>Услуги</h2>
-      <ul class="offers">
-        {%- for o in shop.schools %}
-        {% include shop-row.html item=o kind="school" %}
-        {%- endfor %}
-      </ul>
-      <p class="actions after"><a class="btn" href="mailto:{{ site.email }}">Написать на почту</a><a class="btn" href="{{ site.telegram_direct }}">Написать в Telegram</a></p>
-    </section>
-  </div>
+  <section class="sec">
+    <h2>Услуги</h2>
+    <ul class="offers" style="margin-top:28px">
+      {%- for o in site.data.shop.schools %}
+      {% include shop-row.html item=o kind="school" %}
+      {%- endfor %}
+    </ul>
+    <div class="btns" style="margin-top:32px"><a class="btn" href="mailto:{{ site.email }}">Написать на почту</a><a class="btn" href="{{ site.telegram_direct }}">Написать в Telegram</a></div>
+  </section>
+</div>

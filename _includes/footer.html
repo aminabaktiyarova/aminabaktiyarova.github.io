@@ -1,16 +1,10 @@
-{%- if ru -%}
-  {%- assign p = "/ru" -%}
-{%- else -%}
-  {%- assign p = "" -%}
-{%- endif -%}
 <footer class="site-foot">
   <div class="wrap">
-    <p class="who"><b>Amina Baktiyarova</b>{% if ru %}Астана, Казахстан{% else %}Astana, Kazakhstan{% endif %}</p>
-    <div class="flinks">
+    <div class="in">
+      <p class="who"><b>Amina Baktiyarova</b>{% if ru %}Астана, Казахстан{% else %}Astana, Kazakhstan{% endif %}</p>
       <a href="{{ site.telegram_channel }}">Telegram</a>
       <a href="{{ site.youtube }}">YouTube</a>
       <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-      <a href="{{ p | append: '/abe/' | relative_url }}">AB:E</a>
     </div>
   </div>
 </footer>

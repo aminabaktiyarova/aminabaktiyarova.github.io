@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 title: Contact
 description: >-
@@ -9,37 +8,17 @@ permalink: /contact/
 redirect_from:
   - /abc/contact/
 ---
-  <div class="wrap top">
-    <h1>Contact</h1>
-    <p class="lede">Email is the most reliable way to reach me.</p>
-  </div>
-
-  <div class="wrap">
-    <section>
-      <h2>Channels</h2>
-      <table>
-        <tbody>
-          <tr><th scope="row">Email</th><td><a href="mailto:{{ site.email }}">{{ site.email }}</a></td></tr>
-          <tr><th scope="row">Telegram</th><td><a href="{{ site.telegram_direct }}">Direct message</a></td></tr>
-          <tr><th scope="row">Channel</th><td><a href="{{ site.telegram_channel }}">AB:C on Telegram</a></td></tr>
-          <tr><th scope="row">YouTube</th><td><a href="{{ site.youtube }}">Videos</a></td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section>
-      <h2>Consultations</h2>
-      <p>Every new client starts with one paid step: an IELTS diagnostic consultation, an IELTS mock test analysis or an admissions consultation. You get notes and a plan by the end of the next working day.</p>
-      <p><a class="more" href="{{ '/shop/' | relative_url }}">First steps in the Shop</a></p>
-    </section>
-
-    <section>
-      <h2>Hours</h2>
-      <p>Tuesday to Saturday, 13:00 to 21:00, Astana time (UTC+5). Sunday and Monday are days off. Send a message before you call. Say what the call is about.</p>
-    </section>
-
-    <section>
-      <h2>Institutions</h2>
-      <p>Workshops and curriculum audits. Write to {{ site.email }} or on Telegram.</p>
-    </section>
-  </div>
+<div class="wrap top">
+  <h1>Contact</h1>
+  <section class="sec">
+    <p class="big" style="margin:0"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <dl class="def">
+      <div><dt>Telegram</dt><dd><a href="{{ site.telegram_direct }}">Direct message</a></dd></div>
+      <div><dt>Channel</dt><dd><a href="{{ site.telegram_channel }}">AB:C on Telegram</a></dd></div>
+      <div><dt>YouTube</dt><dd><a href="{{ site.youtube }}">Videos</a></dd></div>
+      <div><dt>Hours</dt><dd>Tuesday to Saturday, 13:00 to 21:00, Astana time (UTC+5). Sunday and Monday are days off. Send a message before you call. Say what the call is about.</dd></div>
+      <div><dt>Consultations</dt><dd>Every new client starts with one paid step: an <a href="{{ '/shop/ielts/' | relative_url }}#ielts-diagnostic">IELTS diagnostic consultation</a>, an <a href="{{ '/shop/ielts/' | relative_url }}#ielts-mock">IELTS mock test analysis</a> or an <a href="{{ '/shop/admissions/' | relative_url }}#admissions-consultation">admissions consultation</a>. You get notes and a plan by the end of the next working day.</dd></div>
+      <div><dt>Schools and companies</dt><dd><a href="{{ '/shop/schools/' | relative_url }}">Workshops and curriculum audits</a></dd></div>
+    </dl>
+  </section>
+</div>

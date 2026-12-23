@@ -1,0 +1,20 @@
+{%- comment -%}
+  The booking buttons of one service. include.item is an entry from
+  _data/shop.yml. The first button opens the instant checkout when it is on,
+  otherwise Tribute, otherwise a Telegram chat.
+{%- endcomment -%}
+{%- assign ru = false -%}{%- if page.lang == "ru" -%}{%- assign ru = true -%}{%- endif -%}
+{%- assign o = include.item -%}
+{%- capture instant -%}{%- include instant.html id=o.id -%}{%- endcapture -%}
+<div class="act">
+{%- if instant != "" -%}
+  <a class="btn buy" href="{{ instant }}">{% if ru %}Записаться{% else %}Book{% endif %}<span class="sr">: {{ o.name }}</span></a>
+  {%- if o.tribute and o.tribute != "" -%}
+  <a class="also" href="{{ o.tribute }}">{% if ru %}или в Tribute{% else %}or on Tribute{% endif %}</a>
+  {%- endif -%}
+{%- elsif o.tribute and o.tribute != "" -%}
+  <a class="btn buy" href="{{ o.tribute }}">{% if ru %}Записаться в Tribute{% else %}Book on Tribute{% endif %}</a>
+{%- else -%}
+  <a class="btn" href="{{ site.telegram_direct }}">{% if ru %}Записаться в Telegram{% else %}Book on Telegram{% endif %}</a>
+{%- endif -%}
+</div>

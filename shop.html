@@ -4,59 +4,63 @@ title: Shop
 description: >-
   IELTS handbooks, admissions guides, lessons, mentorship and reviews. Prices in euros and tenge.
 nav: shop
-skin: ab
 permalink: /shop/
 redirect_from:
   - /shop/sat/
 ---
 {%- assign shop = site.data.shop -%}
 {%- assign products = site.products | sort: "order" -%}
-{%- assign areas = products | map: "area" | uniq -%}
-{%- assign ielts_min = 100000 -%}
-{%- assign groups = shop.ielts_first | concat: shop.ielts_packages | concat: shop.ielts_reviews -%}
-{%- for o in groups -%}{%- assign v = o.eur | plus: 0 -%}{%- if v < ielts_min -%}{%- assign ielts_min = v -%}{%- endif -%}{%- endfor -%}
-{%- assign adm_min = 100000 -%}
-{%- assign groups = shop.admissions_first | concat: shop.admissions_mentorship | concat: shop.admissions_reviews -%}
-{%- for o in groups -%}{%- assign v = o.eur | plus: 0 -%}{%- if v < adm_min -%}{%- assign adm_min = v -%}{%- endif -%}{%- endfor -%}
-  <div class="wrap top">
-    <h1>Shop</h1>
-  </div>
+<div class="wrap top">
+  <h1>Shop</h1>
 
-  <div class="wrap">
-    <div class="shelf-head" id="handbooks">
-      <h2>Handbooks and guides</h2>
-      {%- if areas.size > 1 %}
-      <div class="tagbar" id="filter" role="group" aria-label="Show handbooks and guides by subject">
-        <button type="button" class="tag on" data-area="" aria-pressed="true">All</button>
-        {%- for a in areas %}
-        <button type="button" class="tag" data-area="{{ a | slugify }}" aria-pressed="false">{{ a }}</button>
-        {%- endfor %}
-      </div>
-      {%- endif %}
-    </div>
-    <ul class="items" id="items">
-      {%- for p in products %}
+  <section class="sec" id="handbooks">
+    <h2>IELTS handbooks</h2>
+    <ul class="shelf">
+      {%- for p in products %}{% if p.area == "IELTS" %}
       {% include product-card.html p=p %}
-      {%- endfor %}
+      {%- endif %}{% endfor %}
     </ul>
+  </section>
 
-    <div class="shelf-head" id="lessons">
-      <h2>Lessons and mentorship</h2>
-    </div>
-    <ul class="services">
-      <li id="ielts"><a href="{{ '/shop/ielts/' | relative_url }}"><span class="svc-name">IELTS lessons</span><span class="svc-text">Mock test analysis, 4-week packages, writing task reviews.</span><span class="svc-price">From {{ ielts_min }} EUR</span></a></li>
-      <li id="admissions"><a href="{{ '/shop/admissions/' | relative_url }}"><span class="svc-name">Admissions mentorship</span><span class="svc-text">Consultation, 4-week mentorship, essay and application reviews.</span><span class="svc-price">From {{ adm_min }} EUR</span></a></li>
-      <li id="schools"><a href="{{ '/shop/schools/' | relative_url }}"><span class="svc-name">Schools and companies</span><span class="svc-text">Workshops and curriculum audits.</span><span class="svc-price">Quote in writing</span></a></li>
+  <section class="sec">
+    <h2>Admissions guides</h2>
+    <ul class="shelf">
+      {%- for p in products %}{% if p.area != "IELTS" %}
+      {% include product-card.html p=p %}
+      {%- endif %}{% endfor %}
     </ul>
+  </section>
 
-    <section id="payment">
-      <h2>Payment</h2>
-      <div class="pay">
-        <p><strong>In Kazakhstan</strong>Pay in tenge with Kaspi. Message me on <a href="{{ site.telegram_direct }}">Telegram</a> for the payment details.</p>
-        <p><strong>Outside Kazakhstan</strong>{% if site.data.buy.live %}Pay in euros by card or PayPal. Tax is added at checkout where the law requires it.{% else %}Pay in euros on Tribute. Tribute adds its own service fee.{% endif %}</p>
-      </div>
-    </section>
-  </div>
+  <section class="sec" id="ielts">
+    <div class="sec-head"><h2><a href="{{ '/shop/ielts/' | relative_url }}">IELTS lessons</a></h2></div>
+    <table class="plist"><tbody>
+      {% include price-rows.html items=shop.ielts_first url="/shop/ielts/" %}
+      {% include price-rows.html items=shop.ielts_packages url="/shop/ielts/" after=", 4 weeks" %}
+      {% include price-rows.html items=shop.ielts_reviews url="/shop/ielts/" %}
+    </tbody></table>
+  </section>
 
-  {% include shop-script.html base="" %}
-  {% include cover-fit.html %}
+  <section class="sec" id="admissions">
+    <div class="sec-head"><h2><a href="{{ '/shop/admissions/' | relative_url }}">Admissions mentorship</a></h2></div>
+    <table class="plist"><tbody>
+      {% include price-rows.html items=shop.admissions_first url="/shop/admissions/" %}
+      {% include price-rows.html items=shop.admissions_mentorship url="/shop/admissions/" before="Mentorship, 4 weeks" noname=true %}
+      {% include price-rows.html items=shop.admissions_reviews url="/shop/admissions/" %}
+    </tbody></table>
+  </section>
+
+  <section class="sec" id="schools">
+    <div class="sec-head"><h2><a href="{{ '/shop/schools/' | relative_url }}">Schools and companies</a></h2></div>
+    <table class="plist"><tbody>
+      {% include price-rows.html items=shop.schools url="/shop/schools/" %}
+    </tbody></table>
+  </section>
+
+  <section class="sec" id="payment">
+    <h2>Payment</h2>
+    <dl class="def">
+      <div><dt>In Kazakhstan</dt><dd>Pay in tenge with Kaspi. Write on <a href="{{ site.telegram_direct }}">Telegram</a> for the payment details.</dd></div>
+      <div><dt>Outside Kazakhstan</dt><dd>{% if site.data.buy.live %}Pay in euros by card or PayPal. Tax is added at checkout where the law requires it.{% else %}Pay in euros on Tribute. Tribute adds its own service fee.{% endif %}</dd></div>
+    </dl>
+  </section>
+</div>

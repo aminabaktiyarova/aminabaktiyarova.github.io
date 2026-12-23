@@ -18,8 +18,8 @@ kzt: "6,000"
 tribute: "https://web.tribute.tg/p/L6k"
 youtube: ""
 inside:
-  - "How to map Kazakhstan's 11-year system to US grades 9 to 12"
+  - "How to map the 11-year system of Kazakhstan to US grades 9 to 12"
   - "What to enter for marks, GPA and class rank, without converting to a 4.0 scale"
-  - "Activities and honors within the character limits, with a before-and-after example"
-  - "The CSS Profile for families in Kazakhstan, including parents' tax return status and IDOC documents"
+  - "Activities and honors within the character limits, before and after editing"
+  - "The CSS Profile for families in Kazakhstan: tax return status and IDOC documents"
 ---

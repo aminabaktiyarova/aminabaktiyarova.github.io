@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 lang: ru
 title: Устойчивость к бедаквилину и клофазимину при туберкулезе
@@ -8,12 +7,11 @@ description: >-
 nav: research
 permalink: /ru/research/tb-drug-resistance/
 ---
-  <div class="wrap top">
-    <h1>Устойчивость к бедаквилину и клофазимину при туберкулезе</h1>
-    <p class="meta">Amina Baktiyarova, независимый исследователь, ORCID <a href="https://orcid.org/0009-0007-6265-6493">0009-0007-6265-6493</a></p>
-  </div>
-
-  <div class="wrap">
+<div class="wrap top">
+  <p class="up"><a href="{{ '/ru/research/' | relative_url }}">Исследования</a></p>
+  <h1 class="long">Устойчивость к бедаквилину и клофазимину при туберкулезе</h1>
+  <p class="meta">Amina Baktiyarova, независимый исследователь, ORCID <a href="https://orcid.org/0009-0007-6265-6493">0009-0007-6265-6493</a></p>
+  <div class="article">
     <article class="prose">
       <h2>Ресурс</h2>
       <p>Бедаквилин и клофазимин входят в число препаратов для лечения лекарственно-устойчивого туберкулеза. У <i>Mycobacterium tuberculosis</i> мутации в генах <i>Rv0678</i> и <i>pepQ</i> связаны с устойчивостью к обоим препаратам, а мутации в <i>atpE</i> связаны с устойчивостью к бедаквилину. В этом открытом ресурсе с нумерацией версий оценено, насколько каждый тип мутаций в этих генах повышает или понижает минимальную подавляющую концентрацию (МПК) каждого препарата. МПК соответствует самой низкой концентрации препарата, при которой бактерии перестают расти в лабораторном тесте.</p>
@@ -35,6 +33,7 @@ permalink: /ru/research/tb-drug-resistance/
 
       <h2>Оценки сдвигов</h2>
       <p>Следующие сдвиги оценены на ранней половине, с 95% интервалами.</p>
+      {% include mic-figure.html %}
       <ul>
         <li>Замены в <i>Rv0678</i> повышают МПК бедаквилина на 1,31 удвоения (от 0,67 до 1,81) и МПК клофазимина на 1,13 удвоения (от 0,59 до 1,77).</li>
         <li>Мутации с потерей функции в <i>Rv0678</i> повышают МПК клофазимина на 1,71 удвоения (от 1,17 до 2,19).</li>
@@ -61,15 +60,17 @@ permalink: /ru/research/tb-drug-resistance/
       </ul>
     </article>
 
-    <div class="doc-link">
+    <div class="file">
       <h3>Таблицы данных, версия 1.0.0</h3>
       <p class="meta">12 таблиц и 17 отчетов, опубликованы 6 октября 2026 года, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.23194535">doi:10.5281/zenodo.23194535</a></p>
       <a class="btn" href="https://doi.org/10.5281/zenodo.23194535">Открыть данные на Zenodo</a>
     </div>
 
-    <div class="doc-link">
+    <div class="file">
       <h3>Программный код, версия 0.1.0</h3>
       <p class="meta">Пайплайн для воспроизведения таблиц опубликован 6 октября 2026 года, лицензия MIT, <a href="https://doi.org/10.5281/zenodo.23196270">doi:10.5281/zenodo.23196270</a></p>
       <a class="btn" href="https://github.com/aminabaktiyarova/bdq-cfz-mic-atlas">Открыть репозиторий на GitHub</a>
     </div>
   </div>
+</div>
+<script src="{{ '/assets/contents.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

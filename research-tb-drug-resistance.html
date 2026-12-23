@@ -1,5 +1,4 @@
 ---
-skin: ab
 layout: default
 title: Bedaquiline and Clofazimine Resistance in Tuberculosis
 description: >-
@@ -7,12 +6,11 @@ description: >-
 nav: research
 permalink: /research/tb-drug-resistance/
 ---
-  <div class="wrap top">
-    <h1>Bedaquiline and Clofazimine Resistance in Tuberculosis</h1>
-    <p class="meta">Amina Baktiyarova, Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-6265-6493">0009-0007-6265-6493</a></p>
-  </div>
-
-  <div class="wrap">
+<div class="wrap top">
+  <p class="up"><a href="{{ '/research/' | relative_url }}">Research</a></p>
+  <h1 class="long">Bedaquiline and Clofazimine Resistance in Tuberculosis</h1>
+  <p class="meta">Amina Baktiyarova, Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-6265-6493">0009-0007-6265-6493</a></p>
+  <div class="article">
     <article class="prose">
       <h2>The resource</h2>
       <p>Bedaquiline and clofazimine are two of the drugs used to treat drug-resistant tuberculosis. In <i>Mycobacterium tuberculosis</i>, mutations in the genes <i>Rv0678</i> and <i>pepQ</i> are linked to resistance to both drugs, and mutations in <i>atpE</i> to resistance to bedaquiline. This open, versioned resource measures how much each kind of mutation in these genes raises or lowers the minimum inhibitory concentration (MIC) of each drug. The MIC is the lowest drug concentration that stops the bacteria growing in a laboratory test.</p>
@@ -34,6 +32,7 @@ permalink: /research/tb-drug-resistance/
 
       <h2>Estimated shifts</h2>
       <p>The following shifts are estimates from the earlier half with 95% intervals.</p>
+      {% include mic-figure.html %}
       <ul>
         <li>Substitutions in <i>Rv0678</i> raise the bedaquiline MIC by 1.31 doublings (0.67 to 1.81) and the clofazimine MIC by 1.13 doublings (0.59 to 1.77).</li>
         <li>Loss-of-function mutations in <i>Rv0678</i> raise the clofazimine MIC by 1.71 doublings (1.17 to 2.19).</li>
@@ -60,15 +59,17 @@ permalink: /research/tb-drug-resistance/
       </ul>
     </article>
 
-    <div class="doc-link">
+    <div class="file">
       <h3>Data tables, version 1.0.0</h3>
       <p class="meta">12 tables and 17 reports, published October 6, 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.23194535">doi:10.5281/zenodo.23194535</a></p>
       <a class="btn" href="https://doi.org/10.5281/zenodo.23194535">Open the data on Zenodo</a>
     </div>
 
-    <div class="doc-link">
+    <div class="file">
       <h3>Software, version 0.1.0</h3>
       <p class="meta">The pipeline that rebuilds the tables, published October 6, 2026, MIT license, <a href="https://doi.org/10.5281/zenodo.23196270">doi:10.5281/zenodo.23196270</a></p>
       <a class="btn" href="https://github.com/aminabaktiyarova/bdq-cfz-mic-atlas">Open the repository on GitHub</a>
     </div>
   </div>
+</div>
+<script src="{{ '/assets/contents.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
