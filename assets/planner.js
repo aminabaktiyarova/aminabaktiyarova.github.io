@@ -29,12 +29,12 @@
   var ROUTES = {
     'ba-us': [[11, 1], [1, 1], RU ? ['Ранний дедлайн', 'Основной дедлайн'] : ['Early deadline', 'Regular deadline'], RU ? ['Ранний, 1 ноября', 'Основной, с 1 января'] : ['Early, Nov 1', 'Regular, from Jan 1']],
     'ba-uk': [[10, 15], [1, 13], RU ? ['Октябрьский дедлайн', 'Январский дедлайн'] : ['October deadline', 'January deadline'], RU ? ['Oxbridge, медицина, 15 окт', 'UCAS, середина января'] : ['Oxbridge, medicine, Oct 15', 'UCAS, mid-January']],
-    'ma-us': [[12, 1], [12, 15], RU ? ['Первые дедлайны', 'Дедлайны декабря'] : ['First deadlines', 'December deadlines'], RU ? ['Первые, 1 декабря', 'PhD, 15 декабря'] : ['First, Dec 1', 'PhD, Dec 15']],
+    'ma-us': [[12, 1], [12, 15], RU ? ['Первые дедлайны', 'Декабрьские дедлайны'] : ['First deadlines', 'December deadlines'], RU ? ['Первые, 1 декабря', 'PhD, 15 декабря'] : ['First, Dec 1', 'PhD, Dec 15']],
     'ma-uk': [[10, 6], [12, 8], ['Chevening', RU ? 'Гранты Cambridge' : 'Cambridge funding'], RU ? ['Chevening, начало окт', 'Cambridge, с 8 декабря'] : ['Chevening, early Oct', 'Cambridge, from Dec 8']]
   };
   // Row: id, stage, name for a bachelor's degree, name for a master's or PhD.
   var ROWS = RU ? [
-    ['aim', 'a', 'Специальность, страны, бюджет', 'Область, программы, финансирование'], ['list', 'a', 'Список университетов', 'Список программ'],
+    ['aim', 'a', 'Специальность, страны, бюджет', 'Направление, программы, финансирование'], ['list', 'a', 'Список университетов', 'Список программ'],
     ['eng', 'b', '', ''], ['res', 'b', 'Исследовательский проект', 'Исследовательский опыт'], ['test', 'b', 'SAT или ACT, если нужен', 'GRE, если нужен'],
     ['ess', 'c', 'Эссе', 'Statement of purpose'], ['rec', 'c', 'Рекомендательные письма', 'Рекомендательные письма'], ['app', 'c', 'Common App и CSS Profile', 'Заявки на программы и гранты'],
     ['off', 'c', 'Ответы и финансирование', 'Ответы и финансирование'], ['visa', 'c', 'Виза и переезд', 'Виза и переезд']
@@ -48,7 +48,7 @@
   function link(id, ba, us) {
     var T = {
       aim: ['Admissions consultation', '/shop/admissions/'],
-      eng: [RU ? 'Занятия IELTS' : 'IELTS lessons', '/shop/ielts/'],
+      eng: [RU ? 'Занятия по IELTS' : 'IELTS lessons', '/shop/ielts/'],
       res: ba ? [RU ? 'Статья: исследования в школе' : 'Guide: research in high school', '/blog/2026/research-in-high-school/'] : [RU ? 'Статья: исследования в университете' : 'Guide: research as an undergraduate', '/blog/2026/research-as-an-undergraduate/'],
       ess: ba && us ? ['Essay Toolkit', '/shop/essay-toolkit/'] : ['Essay review', '/shop/admissions/'],
       rec: ba && us ? ['Recommendation Letter Toolkit', '/shop/recommendation-letter-toolkit/'] : null,
@@ -165,7 +165,7 @@
     if (p.ba && !p.us) {
       el.app.h.textContent = RU ? 'Заявка UCAS' : 'UCAS application';
       el.ess.h.textContent = 'Personal statement';
-      el.rec.h.textContent = RU ? 'Рекомендация школы' : 'School reference';
+      el.rec.h.textContent = RU ? 'Рекомендация от школы' : 'School reference';
     }
     var lines = [[x(today), RU ? 'Сегодня' : 'Today', 'now']];
     if (p.early > today) lines.push([x(p.early), p.R[3][0], 'early']);

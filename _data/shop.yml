@@ -17,14 +17,14 @@ ielts_first:
   - name: IELTS diagnostic consultation
     id: ielts-diagnostic
     text: "A 90-minute call. For students new to IELTS. You get notes and a rough plan by the end of the next working day."
-    text_ru: "Звонок на 90 минут. Для тех, кто только начинает готовиться к IELTS. Заметки и примерный план будут отправлены до конца следующего рабочего дня."
+    text_ru: "90-минутная консультация для тех, кто только начинает готовиться к IELTS. Заметки и примерный план будут отправлены до конца следующего рабочего дня."
     eur: "33"
     kzt: "17,000"
     tribute: "https://t.me/tribute/app?startapp=pI9z"
   - name: IELTS mock test analysis
     id: ielts-mock
     text: "A full Academic mock test at home. For students who know the format. You get results for each section and a study plan by the end of the next working day."
-    text_ru: "Полный пробный тест Academic дома. Для тех, кто знает формат. Результаты по каждой части и план подготовки будут отправлены до конца следующего рабочего дня."
+    text_ru: "Полный пробный тест Academic, который пишется дома, для тех, кто уже знаком с форматом экзамена. Результаты по каждой части и план подготовки будут отправлены до конца следующего рабочего дня."
     eur: "40"
     kzt: "20,500"
     tribute: "https://t.me/tribute/app?startapp=pI9C"
@@ -82,7 +82,7 @@ ielts_packages:
     mocks: None
     writing: None
     voice: Up to 6 a week
-    suits_ru: "Практика Speaking в дополнение к другой программе."
+    suits_ru: "Если нужна только практика Speaking в дополнение к другой программе."
     lessons_ru: Нет
     mocks_ru: Нет
     writing_ru: Нет
@@ -95,7 +95,7 @@ ielts_reviews:
   - name: IELTS writing task review
     id: ielts-writing-review
     text: "One Task 1 or Task 2 text. A band for each of the four IELTS criteria. Written comments. 2 working days."
-    text_ru: "Один текст Task 1 или Task 2. Балл по каждому из четырех критериев IELTS. Письменные комментарии. 2 рабочих дня."
+    text_ru: "Один текст Task 1 или Task 2 будет оценен по каждому из четырех критериев IELTS. Баллы и письменные комментарии будут отправлены в течение 2 рабочих дней."
     eur: "10"
     kzt: "5,500"
     tribute: "https://t.me/tribute/app?startapp=pIa5"
@@ -104,7 +104,7 @@ admissions_first:
   - name: Admissions consultation
     id: admissions-consultation
     text: "A 90-minute call. Target universities, how a committee will read your profile, budget, funding, dates. You get a written summary and next steps by the end of the next working day."
-    text_ru: "Звонок на 90 минут. Выбранные университеты, профиль глазами приемной комиссии, бюджет, финансирование, даты. Письменные итоги и следующие шаги будут отправлены до конца следующего рабочего дня."
+    text_ru: "На 90-минутной консультации будут рассмотрены выбор университетов, ваш профиль с точки зрения приемной комиссии, бюджет, финансирование и сроки. Письменные итоги и следующие шаги будут отправлены до конца следующего рабочего дня."
     eur: "38"
     kzt: "19,500"
     tribute: "https://t.me/tribute/app?startapp=pI9E"
@@ -117,7 +117,7 @@ admissions_mentorship:
     review: Up to 8 hours
     chat: Tuesday to Saturday
     name_ru: 4 недели
-    suits_ru: "Постоянное сопровождение. Продлевается каждые 4 недели."
+    suits_ru: "Если нужно постоянное сопровождение с продлением каждые 4 недели."
     calls_ru: До 8, по необходимости
     review_ru: До 8 часов
     chat_ru: Со вторника по субботу
@@ -129,14 +129,14 @@ admissions_reviews:
   - name: Essay or document review
     id: essay-review
     text: "One text up to 1,000 words: an essay, a personal statement or a motivation letter. One round of written comments. 2 working days."
-    text_ru: "Один текст до 1 000 слов: эссе, personal statement или мотивационное письмо. Один раунд письменных комментариев. 2 рабочих дня."
+    text_ru: "Один текст объемом до 1 000 слов: эссе, personal statement или мотивационное письмо. Текст будет проверен один раз, и письменные комментарии будут отправлены в течение 2 рабочих дней."
     eur: "15"
     kzt: "8,000"
     tribute: "https://t.me/tribute/app?startapp=pIa7"
   - name: Application set review
     id: application-review
     text: "Up to 5 documents read together. Comments on each document. Comments on the whole set. 3 working days."
-    text_ru: "До 5 документов будут проанализированы вместе. Комментарии к каждому документу. Комментарии ко всему комплекту. 3 рабочих дня."
+    text_ru: "До 5 документов будут проанализированы вместе. Комментарии к каждому документу и ко всему комплекту будут отправлены в течение 3 рабочих дней."
     eur: "50"
     kzt: "25,500"
     tribute: "https://t.me/tribute/app?startapp=pIa8"
@@ -146,7 +146,7 @@ schools:
     text: "One session on IELTS or admissions. For staff or students."
     price: 50 EUR per session hour
     kzt: 25,500 KZT per session hour
-    text_ru: "Одно занятие по IELTS или по подготовке к поступлению для сотрудников или учеников."
+    text_ru: "Одно занятие по IELTS или поступлению за рубеж для сотрудников или учеников."
     price_ru: 50 EUR за час занятия
     kzt_ru: 25&nbsp;500 KZT за час занятия
   - name: Curriculum audit

@@ -1,7 +1,7 @@
 ---
 layout: default
 lang: ru
-title: Занятия IELTS
+title: Занятия по IELTS
 description: >-
   Консультация и разбор пробного теста IELTS, программы индивидуальных онлайн-уроков на 4 недели и проверка заданий Writing с ценами в евро и тенге.
 nav: shop
@@ -9,11 +9,11 @@ permalink: /ru/shop/ielts/
 ---
 <div class="wrap top">
   <p class="up"><a href="{{ '/ru/shop/' | relative_url }}">Shop</a></p>
-  <h1>Занятия IELTS</h1>
+  <h1>Занятия по IELTS</h1>
 
   <section class="sec">
-    <h2>Первые шаги</h2>
-    <p class="intro">Каждый новый ученик IELTS начинает с одного из этих двух вариантов.</p>
+    <h2>С чего начать</h2>
+    <p class="intro">Новые ученики начинают с диагностической консультации или с разбора пробного теста.</p>
     <ul class="offers" style="margin-top:28px">
       {%- for o in site.data.shop.ielts_first %}
       {% include shop-row.html item=o %}
@@ -24,15 +24,15 @@ permalink: /ru/shop/ielts/
   <section class="sec">
     <h2>Программы на 4 недели</h2>
     <div style="margin-top:32px">{% include packages.html items=site.data.shop.ielts_packages kind="package" %}</div>
-    <p class="after">Уроки проходят онлайн. Каждый урок длится 1,5 часа. Первый шаг покажет, какая программа подходит.</p>
+    <p class="after">Уроки проходят онлайн и длятся 1,5 часа. После консультации или пробного теста станет понятно, какая программа вам подходит.</p>
     <dl class="def" style="margin-top:32px">
-      <div><dt>В каждой программе</dt><dd>Индивидуальный план подготовки и папка с ресурсами.</dd></div>
-      <div><dt>В программах с уроками</dt><dd>Слайды и материалы к каждому уроку, проверка каждого пробного теста по всем четырем частям с письменным разбором, еженедельное обновление плана и пять <a href="{{ '/ru/shop/' | relative_url }}#handbooks">пособий по IELTS</a>.</dd></div>
+      <div><dt>В каждой программе</dt><dd>Индивидуальный план подготовки и папка с учебными материалами.</dd></div>
+      <div><dt>В программах с уроками</dt><dd>Слайды и материалы к каждому уроку, проверка всех четырех частей каждого пробного теста с письменным разбором, еженедельное обновление плана и пять <a href="{{ '/ru/shop/' | relative_url }}#handbooks">пособий по IELTS</a>.</dd></div>
     </dl>
   </section>
 
   <section class="sec">
-    <h2>Разовая проверка</h2>
+    <h2>Разовая проверка Writing</h2>
     <ul class="offers" style="margin-top:28px">
       {%- for o in site.data.shop.ielts_reviews %}
       {% include shop-row.html item=o %}

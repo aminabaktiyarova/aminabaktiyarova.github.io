@@ -3,7 +3,7 @@ layout: default
 lang: ru
 title: Shop
 description: >-
-  Пособия, уроки, менторство и проверки с ценами в евро и тенге.
+  Пособия, уроки, менторство и проверка работ с ценами в евро и тенге.
 nav: shop
 permalink: /ru/shop/
 redirect_from:
@@ -33,7 +33,7 @@ redirect_from:
   </section>
 
   <section class="sec" id="ielts">
-    <div class="sec-head"><h2><a href="{{ '/ru/shop/ielts/' | relative_url }}">Занятия IELTS</a></h2></div>
+    <div class="sec-head"><h2><a href="{{ '/ru/shop/ielts/' | relative_url }}">Занятия по IELTS</a></h2></div>
     <table class="plist"><tbody>
       {% include price-rows.html items=shop.ielts_first url="/ru/shop/ielts/" %}
       {% include price-rows.html items=shop.ielts_packages url="/ru/shop/ielts/" after=", 4 недели" %}
@@ -60,8 +60,8 @@ redirect_from:
   <section class="sec" id="payment">
     <h2>Оплата</h2>
     <dl class="def">
-      <div><dt>В Казахстане</dt><dd>Оплата в тенге принимается через Kaspi. За реквизитами напишите в <a href="{{ site.telegram_direct }}">Telegram</a>.</dd></div>
-      <div><dt>За пределами Казахстана</dt><dd>{% if site.data.buy.live %}Оплата принимается в евро картой или через PayPal. Там, где этого требует закон, к цене будет добавлен налог.{% else %}Оплата принимается в евро через Tribute. Tribute добавляет свою комиссию.{% endif %}</dd></div>
+      <div><dt>В Казахстане</dt><dd>Оплата принимается в тенге через Kaspi. Чтобы получить реквизиты, напишите в <a href="{{ site.telegram_direct }}">Telegram</a>.</dd></div>
+      <div><dt>За пределами Казахстана</dt><dd>{% if site.data.buy.live %}Оплата принимается в евро картой или через PayPal. В странах, где этого требует закон, к цене будет добавлен налог.{% else %}Оплата принимается в евро через Tribute, который добавляет свою комиссию.{% endif %}</dd></div>
     </dl>
   </section>
 </div>

@@ -2,11 +2,11 @@
 {%- assign ru = false -%}{%- if page.lang == "ru" -%}{%- assign ru = true -%}{%- endif -%}
 <form class="ask" id="ask" data-telegram="{{ site.telegram_direct }}" aria-label="{% if ru %}План поступления{% else %}Application planner{% endif %}">
   {%- if ru %}
-  <div><label for="degree">Степень</label><select id="degree"><option value="ba" selected>бакалавриат</option><option value="ma">магистратура, PhD на гранте</option></select></div>
+  <div><label for="degree">Степень</label><select id="degree"><option value="ba" selected>бакалавриат</option><option value="ma">магистратура или PhD на гранте</option></select></div>
   <div><label for="where">Страна</label><select id="where"><option value="us" selected>США</option><option value="uk">Великобритания</option></select></div>
-  <div><label for="year">Начало, осень</label><select id="year"></select></div>
+  <div><label for="year">Год начала</label><select id="year"></select></div>
   <div><label for="now">Английский</label><select id="now"><option value="0">с нуля</option><option value="200">A2</option><option value="400" selected>B1</option><option value="600">B2</option><option value="800">C1</option></select></div>
-  <div><label for="band">Нужен IELTS</label><select id="band"><option value="6.0">6,0</option><option value="6.5">6,5</option><option value="7.0" selected>7,0</option><option value="7.5">7,5</option></select></div>
+  <div><label for="band">Балл IELTS</label><select id="band"><option value="6.0">6,0</option><option value="6.5">6,5</option><option value="7.0" selected>7,0</option><option value="7.5">7,5</option></select></div>
   <div><label for="hours">Занятия английским <output id="hoursOut" for="hours">10 часов в неделю</output></label><input type="range" id="hours" min="3" max="25" value="10"></div>
   {%- else %}
   <div><label for="degree">Degree</label><select id="degree"><option value="ba" selected>Bachelor's degree</option><option value="ma">Funded master's or PhD</option></select></div>
@@ -34,7 +34,7 @@
   <button type="button" class="btn" id="copy">{% if ru %}Скопировать план{% else %}Copy the plan{% endif %}</button>
 </div>
 {%- if ru %}
-<p class="note">Часы занятий рассчитаны по верхней границе <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours">оценки Cambridge English</a>. В план включены 4 недели практики IELTS и 1 неделя на получение результата. Дедлайны указаны примерно, точную дату проверьте на сайте университета.</p>
+<p class="note">Количество часов рассчитано по верхней границе <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours">оценки Cambridge English</a>. В план также включены 4 недели практики IELTS и 1 неделя ожидания результата. Дедлайны указаны примерно, поэтому точные даты нужно проверить на сайте каждого университета.</p>
 {%- else %}
 <p class="note">Study hours are <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours">Cambridge English estimates</a>, upper figure. The plan adds 4 weeks of IELTS practice. It adds 1 week for results. Deadlines are typical dates. Check the exact date on each university's website.</p>
 {%- endif %}

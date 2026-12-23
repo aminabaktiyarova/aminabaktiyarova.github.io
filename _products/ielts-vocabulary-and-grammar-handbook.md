@@ -1,26 +1,25 @@
 ---
 title: "IELTS Vocabulary and Grammar Handbook"
-description: "59 pages. The grammar and vocabulary of Band 7 and 8 answers. Starts with a 10-minute diagnostic."
+description: "48 pages. Grammar and vocabulary for all 4 parts of IELTS. Starts with a 10-minute diagnostic."
 area: IELTS
 stage: Build
 order: 5
 cover_title: "The IELTS Vocabulary and Grammar Handbook"
 cover_sub: "Lexical Resource and Grammatical Range"
-lead: "59 pages. The grammar and vocabulary of Band 7 and 8 answers. Starts with a 10-minute diagnostic."
-text: "59 pages. The grammar and vocabulary of Band 7 and 8 answers. Starts with a 10-minute diagnostic."
-pages: 59
+lead: "48 pages. Grammar and vocabulary for all 4 parts of IELTS. Starts with a 10-minute diagnostic."
+text: "48 pages. Grammar and vocabulary for all 4 parts of IELTS. Starts with a 10-minute diagnostic."
+pages: 48
 language: English
 eur: "15"
 kzt: "8,000"
 tribute: "https://web.tribute.tg/p/I7s"
 youtube: ""
 inside:
-  - "The grammar and vocabulary behind the other 4 handbooks"
-  - "A 10-minute diagnostic that shows how much grammar review you need"
-  - "Band 8 structures: subordination, relative clauses, all 5 conditionals, participle clauses, inversion and nominalization"
-  - "41 academic words"
-  - "Topic vocabulary for 12 subject areas"
-  - "Collocations and word families"
-  - "Easily confused words and false friends"
-  - "The most common mistakes of Russian and Kazakh speakers"
+  - "A 10-minute diagnostic with 30 items. The key names the section to read for each mistake"
+  - "Tenses, articles, prepositions, modal verbs, clauses, 5 types of conditionals, passive, inversion"
+  - "41 academic words with collocations and examples"
+  - "Vocabulary for 12 topics"
+  - "Confusable words, phrasal verbs, and false friends for Russian speakers"
+  - "The common errors of Russian and Kazakh speakers"
+  - "An 8-week program and a 4-week program"
 ---
