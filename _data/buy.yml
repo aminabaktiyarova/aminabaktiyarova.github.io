@@ -5,7 +5,7 @@
 #   https://payhip.com/b/AbC12 the code is AbC12. An item with an empty code
 #   keeps its old button.
 
-live: false
+live: true
 
 keys:
   # Handbooks and guides (file names in _products/)
