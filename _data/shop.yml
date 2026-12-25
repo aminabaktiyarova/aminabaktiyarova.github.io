@@ -133,6 +133,22 @@ admissions_reviews:
     eur: "15"
     kzt: "8,000"
     tribute: "https://t.me/tribute/app?startapp=pIa7"
+  - name: "Essay or document review, 2 texts"
+    name_ru: "Essay or document review, 2 текста"
+    id: essay-review-2
+    text: "2 texts up to 1,000 words each: essays, personal statements or motivation letters. One round of written comments on each text. 3 working days."
+    text_ru: "2 текста объемом до 1 000 слов каждый: эссе, personal statement или мотивационные письма. Каждый текст будет проверен один раз, и письменные комментарии к обоим текстам будут отправлены в течение 3 рабочих дней."
+    eur: "30"
+    kzt: "15,500"
+    tribute: ""
+  - name: "Essay or document review, 3 texts"
+    name_ru: "Essay or document review, 3 текста"
+    id: essay-review-3
+    text: "3 texts up to 1,000 words each: essays, personal statements or motivation letters. One round of written comments on each text. 3 working days."
+    text_ru: "3 текста объемом до 1 000 слов каждый: эссе, personal statement или мотивационные письма. Каждый текст будет проверен один раз, и письменные комментарии ко всем текстам будут отправлены в течение 3 рабочих дней."
+    eur: "45"
+    kzt: "23,000"
+    tribute: ""
   - name: Application set review
     id: application-review
     text: "Up to 5 documents read together. Comments on each document. Comments on the whole set. 3 working days."
@@ -140,6 +156,22 @@ admissions_reviews:
     eur: "50"
     kzt: "25,500"
     tribute: "https://t.me/tribute/app?startapp=pIa8"
+  - name: "Essay or document review, 10 texts"
+    name_ru: "Essay or document review, 10 текстов"
+    id: essay-review-10
+    text: "10 texts up to 1,000 words each: essays, personal statements or motivation letters. One round of written comments on each text. 10 working days."
+    text_ru: "10 текстов объемом до 1 000 слов каждый: эссе, personal statement или мотивационные письма. Каждый текст будет проверен один раз, и письменные комментарии ко всем текстам будут отправлены в течение 10 рабочих дней."
+    eur: "150"
+    kzt: "76,500"
+    tribute: ""
+  - name: "Essay or document review, 15 texts"
+    name_ru: "Essay or document review, 15 текстов"
+    id: essay-review-15
+    text: "15 texts up to 1,000 words each: essays, personal statements or motivation letters. One round of written comments on each text. 15 working days."
+    text_ru: "15 текстов объемом до 1 000 слов каждый: эссе, personal statement или мотивационные письма. Каждый текст будет проверен один раз, и письменные комментарии ко всем текстам будут отправлены в течение 15 рабочих дней."
+    eur: "225"
+    kzt: "115,000"
+    tribute: ""
 
 schools:
   - name: Workshop or webinar
